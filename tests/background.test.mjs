@@ -93,6 +93,7 @@ test('quem já recebeu pacotes: nada some, atualização chega e trilha nova nã
   await env.bg.syncPacks();
   assert.deepEqual(plain(env.local.modules.map((m) => m.id)), antes.map((m) => m.id));
   assert.equal(env.local.modules.find((m) => m.id === old.id).title, 'Versão nova');
+  assert.deepEqual(Object.keys(env.local.packState), got.map((m) => m.id), 'trilha não pedida não mexe nos seus dados');
   // adicionar uma trilha é escolha: entra, e o que já havia continua
   await env.bg.choosePacks(['Trilha nova']);
   assert.deepEqual(plain(env.local.modules.map((m) => m.id)), [...antes.map((m) => m.id), 'novo-outro']);

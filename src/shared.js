@@ -749,11 +749,11 @@ var YTK = (() => {
       if (!pm || !pm.id || !pm.title || !Array.isArray(pm.lessons)) continue;
       const h = packModuleHash(pm);
       const prev = next[pm.id];
-      next[pm.id] = h;
       if (prev === h) continue;
       const exists = list.some((m) => m.id === pm.id);
       if (!exists && prev !== undefined) continue; // o usuário excluiu (ou não escolheu a trilha)
-      if (!exists && Array.isArray(tracks) && !tracks.includes(trackOf(pm))) continue;
+      if (!exists && Array.isArray(tracks) && !tracks.includes(trackOf(pm))) continue; // fica sem registro: não mexe nos dados
+      next[pm.id] = h;
       const r = mergeModules(list, [pm], now);
       list = r.modules;
       added += r.added;
