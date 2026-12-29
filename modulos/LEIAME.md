@@ -1,6 +1,6 @@
-# Pacotes de módulos (opcional)
+# Pacotes de módulos
 
-O Focoruja vem sem módulos prontos. Esta pasta existe para quem quer montar uma versão que já traz os seus.
+Aqui ficam as trilhas prontas da extensão, uma por arquivo. Quem quer montar uma versão com as próprias também usa esta pasta.
 
 Só quer passar um módulo para alguém? Não precisa mexer aqui: mande um arquivo no formato abaixo, e a pessoa importa em **Ajustes**, **Importar módulos**.
 
@@ -10,7 +10,7 @@ Só quer passar um módulo para alguém? Não precisa mexer aqui: mande um arqui
 2. Liste o nome dele em `index.json`: `{ "packs": ["exemplo.json"] }`
 3. Rode `npm run check`
 
-Numa instalação nova, a pessoa escolhe quais trilhas entram. Depois disso, mudanças no arquivo chegam sozinhas, sem apagar progresso, anotações ou aulas que ela adicionou. Módulo que ela excluir não volta.
+A pessoa escolhe quais trilhas entram, nas boas-vindas ou em **Trilhas prontas**. Trilha nova nunca entra sozinha. Depois da escolha, mudanças nos módulos dela chegam sozinhas, sem apagar progresso, anotações ou aulas que a pessoa adicionou. Módulo excluído não volta.
 
 ## Formato
 

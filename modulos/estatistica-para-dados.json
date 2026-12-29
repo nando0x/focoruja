@@ -1,0 +1,115 @@
+{
+  "app": "focoruja",
+  "version": 1,
+  "modules": [
+    {
+      "id": "trilha-est",
+      "title": "Estatística para dados",
+      "description": "Para quem sabe a matemática básica e quer ler e analisar dados; as aulas de prática usam Python.",
+      "track": "Estatística para dados",
+      "channelName": "Téo Me Why",
+      "channelUrl": "https://www.youtube.com/channel/UC-Xa9J9-B4jBOoBNIHkMMKA",
+      "channelAvatar": "",
+      "lessons": [
+        {
+          "id": "trilha-est-01",
+          "videoId": "4CcgZXXIl7o",
+          "title": "População e amostra",
+          "section": "Descrever dados",
+          "d": 3517
+        },
+        {
+          "id": "trilha-est-02",
+          "videoId": "FPZBAp8QSRM",
+          "title": "Tipos de variáveis",
+          "section": "Descrever dados",
+          "d": 1265
+        },
+        {
+          "id": "trilha-est-03",
+          "videoId": "qca5fOJ2TTg",
+          "title": "Tabela de frequência",
+          "section": "Descrever dados",
+          "d": 1173
+        },
+        {
+          "id": "trilha-est-04",
+          "videoId": "D0hlGcAmc94",
+          "title": "Somatórios e média",
+          "section": "Descrever dados",
+          "d": 2377
+        },
+        {
+          "id": "trilha-est-05",
+          "videoId": "sL5tbdc2rCE",
+          "title": "Mediana e quartis",
+          "section": "Descrever dados",
+          "d": 2293
+        },
+        {
+          "id": "trilha-est-06",
+          "videoId": "9D_c_22lRL8",
+          "title": "Medidas de resumo na prática (Python)",
+          "section": "Descrever dados",
+          "d": 1047
+        },
+        {
+          "id": "trilha-est-07",
+          "videoId": "0kdgO0E4Rg8",
+          "title": "Medidas de dispersão",
+          "section": "Descrever dados",
+          "d": 1361
+        },
+        {
+          "id": "trilha-est-08",
+          "videoId": "aZ7ufhnsblY",
+          "title": "Medidas de dispersão (Python)",
+          "section": "Descrever dados",
+          "d": 654
+        },
+        {
+          "id": "trilha-est-09",
+          "videoId": "BAhz7OgJyAQ",
+          "title": "Gráficos",
+          "section": "Descrever dados",
+          "d": 3302
+        },
+        {
+          "id": "trilha-est-10",
+          "videoId": "cZyp6Tq9V-0",
+          "title": "Probabilidade",
+          "section": "Probabilidade",
+          "d": 5338
+        },
+        {
+          "id": "trilha-est-11",
+          "videoId": "QoMwhXw5aD4",
+          "title": "Distribuição Bernoulli",
+          "section": "Probabilidade",
+          "d": 3326
+        },
+        {
+          "id": "trilha-est-12",
+          "videoId": "pbN-W7gV_kM",
+          "title": "Distribuição normal",
+          "section": "Probabilidade",
+          "d": 1480
+        },
+        {
+          "id": "trilha-est-13",
+          "videoId": "Xy2esjcmcdI",
+          "title": "Intervalo de confiança",
+          "section": "Inferência",
+          "d": 3574
+        },
+        {
+          "id": "trilha-est-14",
+          "videoId": "qrv5rFhrM4Q",
+          "title": "Teste de hipótese",
+          "section": "Inferência",
+          "d": 4501
+        }
+      ]
+    }
+  ]
+}

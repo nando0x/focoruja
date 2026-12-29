@@ -241,6 +241,24 @@ test('ao abrir o navegador com o service worker antigo guardado, recarrega; com 
   assert.equal(loja.calls.reload, 0, 'instalação da loja não se recarrega');
 });
 
+test('trilhas que vêm na extensão: aparecem para escolher e nada entra sem pedir', async () => {
+  const novo = makeEnv({ packs: false });
+  await novo.listeners.installed[0]({ reason: 'install' });
+  await novo.bg.setup();
+  assert.equal(novo.local.modules, undefined);
+  const list = plain(await novo.bg.packList());
+  assert.deepEqual(list.map((t) => t.name), ['Programação do zero', 'Desenvolvimento web', 'Matemática básica', 'Estatística para dados']);
+  assert.ok(list.every((t) => t.lessons >= 8 && t.lessons <= 14 && t.missing === 1));
+  await novo.bg.choosePacks(['Matemática básica']);
+  await novo.bg.syncPacks();
+  assert.deepEqual(plain(novo.local.modules.map((m) => m.track)), ['Matemática básica']);
+
+  const antigo = makeEnv({ packs: false });
+  antigo.local.modules = [ownModule];
+  await antigo.bg.setup();
+  assert.deepEqual(plain(antigo.local.modules), [ownModule]);
+});
+
 test('responde à página com a identidade da aba', () => {
   const env = makeEnv();
   assert.equal(env.listeners.message.length, 1);
@@ -258,8 +276,9 @@ test('responde à página com a identidade da aba', () => {
   assert.equal(ask({ type: 'outra' }, { tab: { id: 42 } }), undefined);
   assert.equal(ask(null, { tab: { id: 42 } }), undefined);
 });
-test('a extensão vem vazia, e quem já tinha módulos prontos não perde nada', async () => {
-  const novo = makeEnv({ packs: false });
+test('sem pacotes na pasta, quem já tinha módulos prontos não perde nada', async () => {
+  const vazio = () => makeEnv({ packs: false, files: { 'modulos/index.json': '{"packs":[]}' } });
+  const novo = vazio();
   await novo.listeners.installed[0]({ reason: 'install' });
   await novo.bg.setup();
   assert.equal(novo.local.modules, undefined);
@@ -270,7 +289,7 @@ test('a extensão vem vazia, e quem já tinha módulos prontos não perde nada',
   antigo.local.modules = [ownModule];
   await antigo.bg.choosePacks(['Programação']);
   const antes = plain(antigo.local);
-  const depois = makeEnv({ packs: false });
+  const depois = vazio();
   Object.assign(depois.local, structuredClone(antes), { 'p:aaaaaaaaaaa': { t: 10, d: 20, done: true } });
   await depois.listeners.installed[0]({ reason: 'update' });
   await depois.bg.setup();

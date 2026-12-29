@@ -1,0 +1,115 @@
+{
+  "app": "focoruja",
+  "version": 1,
+  "modules": [
+    {
+      "id": "trilha-prog",
+      "title": "Lógica e Python do zero",
+      "description": "Para quem nunca programou e quer aprender a lógica e depois escrever os primeiros programas em Python.",
+      "track": "Programação do zero",
+      "channelName": "Curso em Vídeo",
+      "channelUrl": "https://www.youtube.com/channel/UCrWvhVmt0Qac3HgsjQK62FQ",
+      "channelAvatar": "",
+      "lessons": [
+        {
+          "id": "trilha-prog-01",
+          "videoId": "8mei6uVttho",
+          "title": "Introdução a algoritmos",
+          "section": "Lógica",
+          "d": 848
+        },
+        {
+          "id": "trilha-prog-02",
+          "videoId": "M2Af7gkbbro",
+          "title": "Primeiro algoritmo",
+          "section": "Lógica",
+          "d": 2147
+        },
+        {
+          "id": "trilha-prog-03",
+          "videoId": "RDrfZ-7WE8c",
+          "title": "Comando de entrada e operadores",
+          "section": "Lógica",
+          "d": 1908
+        },
+        {
+          "id": "trilha-prog-04",
+          "videoId": "Ig4QZNpVZYs",
+          "title": "Operadores lógicos e relacionais",
+          "section": "Lógica",
+          "d": 1601
+        },
+        {
+          "id": "trilha-prog-05",
+          "videoId": "S9uPNppGsGo",
+          "title": "Seja um programador",
+          "section": "Primeiros passos em Python",
+          "d": 1747
+        },
+        {
+          "id": "trilha-prog-06",
+          "videoId": "VuKvR1J2LQE",
+          "title": "Instalando o Python 3 e o IDLE",
+          "section": "Primeiros passos em Python",
+          "d": 1068
+        },
+        {
+          "id": "trilha-prog-07",
+          "videoId": "31llNGKWDdo",
+          "title": "Primeiros comandos em Python 3",
+          "section": "Primeiros passos em Python",
+          "d": 1653
+        },
+        {
+          "id": "trilha-prog-08",
+          "videoId": "hdDHg1p3YVc",
+          "title": "Tipos primitivos e saída de dados",
+          "section": "Primeiros passos em Python",
+          "d": 1780
+        },
+        {
+          "id": "trilha-prog-09",
+          "videoId": "Vw6gLypRKmY",
+          "title": "Operadores aritméticos",
+          "section": "Primeiros passos em Python",
+          "d": 2424
+        },
+        {
+          "id": "trilha-prog-10",
+          "videoId": "oOUyhGNib2Q",
+          "title": "Utilizando módulos",
+          "section": "Primeiros passos em Python",
+          "d": 2008
+        },
+        {
+          "id": "trilha-prog-11",
+          "videoId": "a7DH88vk2Sk",
+          "title": "Manipulando texto",
+          "section": "Primeiros passos em Python",
+          "d": 2806
+        },
+        {
+          "id": "trilha-prog-12",
+          "videoId": "K10u3XIf1-Q",
+          "title": "Condições (parte 1)",
+          "section": "Condições e repetições",
+          "d": 2085
+        },
+        {
+          "id": "trilha-prog-13",
+          "videoId": "cL4YDtFnCt4",
+          "title": "Estrutura de repetição for",
+          "section": "Condições e repetições",
+          "d": 2125
+        },
+        {
+          "id": "trilha-prog-14",
+          "videoId": "LH6OIn2lBaI",
+          "title": "Estrutura de repetição while",
+          "section": "Condições e repetições",
+          "d": 2298
+        }
+      ]
+    }
+  ]
+}
