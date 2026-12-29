@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR" dark>
+<head>
+<meta charset="utf-8">
+<title>Harness Focoruja: vídeo</title>
+<link rel="stylesheet" href="/src/content.css">
+<link rel="stylesheet" href="/src/editor.css">
+<link rel="stylesheet" href="/src/quickadd.css">
+<link rel="stylesheet" href="/src/motiva.css">
+<link rel="stylesheet" href="/src/dados.css">
+<style>
+  body { margin: 0; background: #0f0f0f; color: #f1f0ec; font-family: Roboto, Arial, sans-serif; }
+  ytd-watch-flexy { display: block; }
+  #columns { display: flex; gap: 24px; padding: 24px; align-items: flex-start; }
+  #primary { flex: 1; min-width: 0; }
+  #secondary { width: 402px; flex: none; }
+  #movie_player { height: 60px; position: relative; }
+  #movie_player video { width: 100%; height: 100%; background: #222; }
+  .ytp-chrome-bottom { position: absolute; left: 12px; right: 12px; bottom: 0; height: 48px; }
+  #full-bleed-container { display: none; }
+  ytd-watch-flexy[theater] #full-bleed-container { display: block; position: relative; height: 760px; background: #000; }
+  ytd-watch-flexy[theater] #movie_player { height: 100%; }
+  #top-row { display: flex; justify-content: space-between; }
+  #owner, #actions { display: flex; gap: 8px; }
+</style>
+<script src="/tests/harness/mock-chrome.js"></script>
+<script src="/tests/harness/seed.js"></script>
+<script src="/src/shared.js"></script>
+<script src="/src/early.js"></script>
+</head>
+<body>
+<!-- Imita só o player: o content.js acompanha o <video> de #movie_player.
+     ?ytreset=MS volta a velocidade para 1× depois de MS milissegundos, como o player do YouTube às vezes faz.
+     window.__ytGo(id) troca de vídeo sem recarregar (como no YouTube): muda a URL e o src, e o "player"
+     mantém a velocidade que estava, como o do YouTube faz.
+     window.__ytCaption(['linha 1', 'linha 2'] | null) mostra ou tira a legenda, no mesmo HTML do player do YouTube.
+     ?theater=1 ou window.__ytTheater(true|false) liga o modo teatro: como no YouTube, o player vai para
+     #full-bleed-container, com a largura toda da janela; window.__ytFullscreen(true|false) imita a tela cheia. -->
+<ytd-app><ytd-watch-flexy>
+  <div id="full-bleed-container"></div>
+  <div id="columns">
+  <div id="primary">
+    <div id="player">
+    <div id="movie_player">
+      <video class="html5-main-video" src="/tone.wav" muted autoplay></video>
+      <button class="ytp-subtitles-button" aria-pressed="false">CC</button>
+      <div class="ytp-caption-window-container"></div>
+      <div class="ytp-chrome-bottom"></div>
+    </div>
+    </div>
+    <div id="below">
+      <ytd-watch-metadata>
+        <div id="title"><h1>Título do vídeo</h1></div>
+        <div id="top-row">
+          <div id="owner"><a>Canal</a><div id="sponsor-button"><button>Seja membro</button></div><div id="subscribe-button"><button>Inscrever-se</button></div></div>
+          <div id="actions"><button>Gostei</button><button>Não gostei</button><button>Compartilhar</button></div>
+        </div>
+        <div id="bottom-row"><div id="description">Descrição do vídeo</div></div>
+      </ytd-watch-metadata>
+    </div>
+  </div>
+  <div id="secondary"><div id="secondary-inner"><div id="related">Recomendações</div></div></div>
+  </div>
+</ytd-watch-flexy></ytd-app>
+<script>
+  (() => {
+    const video = document.querySelector('video');
+    const flexy = document.querySelector('ytd-watch-flexy');
+    flexy.setAttribute('video-id', new URLSearchParams(location.search).get('v') || '');
+    const ms = Number(new URLSearchParams(location.search).get('ytreset'));
+    if (ms > 0) setTimeout(() => { video.playbackRate = 1; }, ms);
+    window.__ytCaption = (lines) => {
+      const box = document.querySelector('.ytp-caption-window-container');
+      document.querySelector('.ytp-subtitles-button').setAttribute('aria-pressed', lines ? 'true' : 'false');
+      box.replaceChildren();
+      if (!lines || !lines.length) return;
+      const win = document.createElement('div');
+      win.className = 'caption-window';
+      const text = document.createElement('span');
+      text.className = 'captions-text';
+      for (const l of lines) {
+        const line = document.createElement('span');
+        line.className = 'caption-visual-line';
+        const seg = document.createElement('span');
+        seg.className = 'ytp-caption-segment';
+        seg.textContent = l;
+        line.append(seg);
+        text.append(line);
+      }
+      win.append(text);
+      box.append(win);
+    };
+    const player = document.getElementById('movie_player');
+    window.__ytTheater = (on) => {
+      if (on) {
+        flexy.setAttribute('theater', '');
+        document.getElementById('full-bleed-container').prepend(player);
+      } else {
+        flexy.removeAttribute('theater');
+        document.getElementById('player').append(player);
+      }
+    };
+    window.__ytFullscreen = (on) => (on ? flexy.setAttribute('fullscreen', '') : flexy.removeAttribute('fullscreen'));
+    if (new URLSearchParams(location.search).get('theater') === '1') window.__ytTheater(true);
+    window.__ytGo = (id) => {
+      const keep = video.playbackRate;
+      history.pushState({}, '', '/watch?v=' + id);
+      flexy.setAttribute('video-id', id);
+      video.src = '/tone.wav?v=' + id;
+      video.addEventListener('loadedmetadata', () => { video.playbackRate = keep; }, { once: true });
+      video.play().catch(() => {});
+    };
+  })();
+</script>
+<script src="/src/ui.js"></script>
+<script src="/src/coruja.js"></script>
+<script src="/src/yt.js"></script>
+<script src="/src/editor.js"></script>
+<script src="/src/quickadd.js"></script>
+<script src="/src/motiva.js"></script>
+<script src="/src/aba.js"></script>
+<script src="/src/settings-ui.js"></script>
+<script src="/src/notas.js"></script>
+<script src="/src/content.js"></script>
+</body>
+</html>

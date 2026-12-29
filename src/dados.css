@@ -1,0 +1,117 @@
+/* Ajustes, backup e anotações (painel, ícone e opções). Classes montadas em settings-ui.js e notas.js. */
+
+/* ---------- ajustes em grupos ---------- */
+.ytk-set-group { margin-bottom: 32px; }
+.ytk-set-group h2 { font-size: 17px; font-weight: 600; line-height: 1.3; }
+.ytk-set-group > p { margin-top: 2px; font-size: 13px; }
+.ytk-set-rows { margin-top: 4px; }
+.ytk-set-rows .ytk-setting { gap: 24px; padding: 12px 0; }
+.ytk-set-rows > .ytk-setting:last-child { border-bottom: 0; }
+.ytk-setting:not(label), .ytk-setting.has-select { cursor: default; }
+.ytk-setting > div:not(.ytk-setting-actions) { min-width: 0; }
+.ytk-setting span { display: block; }
+.ytk-setting .ytk-select { width: 112px; height: 36px; }
+.ytk-setting > .ytk-setting-actions { flex: none; display: flex; gap: 8px; }
+.ytk-setting-actions .ytk-btn svg { width: 16px; height: 16px; }
+.ytk-setting .ytk-btn[aria-disabled="true"], .ytk-backup-actions .ytk-btn[aria-disabled="true"] { opacity: 0.6; cursor: progress; }
+
+/* liga/desliga: o contorno e o botão escuros mostram o estado, porque âmbar sozinho some no fundo branco */
+.ytk-setting input[type="checkbox"] {
+  appearance: none;
+  position: relative;
+  width: 40px;
+  height: 24px;
+  border: 1px solid var(--ytk-muted);
+  border-radius: 12px;
+  background: var(--ytk-surface-2);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.ytk-setting input[type="checkbox"]::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--ytk-muted);
+  transition: transform 0.15s, background 0.15s;
+}
+.ytk-setting input[type="checkbox"]:checked { border-color: var(--ytk-accent-ink); background: var(--ytk-accent); }
+.ytk-setting input[type="checkbox"]:checked::before { background: var(--ytk-accent-text); transform: translateX(16px); }
+@media (forced-colors: active) {
+  .ytk-setting input[type="checkbox"] { appearance: auto; width: 18px; height: 18px; }
+}
+
+.ytk-setting input[type="checkbox"]:focus-visible,
+.ytk-setting .ytk-select:focus-visible,
+.ytk-setting .ytk-btn:focus-visible,
+.ytk-dialog .ytk-btn:focus-visible,
+.ytk-set-group summary:focus-visible { outline: 2px solid var(--ytk-accent-ink); outline-offset: 2px; }
+details.ytk-set-group summary { cursor: pointer; border-radius: 6px; }
+details.ytk-set-group summary h2 { display: inline; }
+details.ytk-set-group summary > .ytk-muted { display: block; margin: 2px 0 0 17px; font-size: 13px; }
+
+.ytk-setting .ytk-backup-when { color: var(--ytk-text); }
+.ytk-backup-row.is-warn .ytk-backup-when { color: var(--ytk-warn); }
+.ytk-setting .ytk-backup-help { margin-top: 4px; }
+.ytk-setting .ytk-backup-place { margin-top: 2px; overflow-wrap: anywhere; }
+.ytk-set-rows .ytk-undo-row { margin: 8px 0; padding: 12px 14px; background: var(--ytk-accent-soft); border: 0; border-radius: 10px; }
+.ytk-undo-row span { color: var(--ytk-text); }
+
+@media (max-width: 600px) {
+  .ytk-set-rows .ytk-setting:not(label) { flex-wrap: wrap; gap: 10px 24px; }
+  .ytk-set-rows .ytk-setting:not(label) > div:not(.ytk-setting-actions) { flex-basis: 100%; }
+  .ytk-setting-actions { flex-wrap: wrap; }
+}
+
+/* ---------- confirmação ---------- */
+.ytk-overlay .ytk-dialog { max-width: 480px; }
+.ytk-dialog h2 { margin-bottom: 10px; }
+.ytk-dialog p { font-size: 14px; }
+.ytk-dialog .ytk-modal-foot { margin-top: 20px; }
+.ytk-dialog .ytk-btn-danger { border-color: var(--ytk-warn); }
+.ytk-dialog .ytk-dialog-error { margin-top: 12px; color: var(--ytk-warn); }
+.ytk-summary { width: 100%; margin: 14px 0; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.ytk-summary th, .ytk-summary td { padding: 8px 0; border-bottom: 1px solid var(--ytk-line); text-align: right; font-weight: 400; }
+.ytk-summary thead th { color: var(--ytk-muted); font-size: 13px; }
+.ytk-summary tbody th { text-align: left; }
+.ytk-summary td:nth-child(2) { font-weight: 600; }
+.ytk-summary .is-less td:nth-child(2) { color: var(--ytk-warn); }
+
+/* ---------- aviso com botão ---------- */
+.ytk-toast-action { display: flex; align-items: center; gap: 14px; padding: 6px 8px 6px 18px; }
+.ytk-toast-action button {
+  border: 0;
+  border-radius: 8px;
+  padding: 7px 12px;
+  background: transparent;
+  color: #ffc24d;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ytk-toast-action button:hover { background: rgba(255, 255, 255, 0.12); }
+.ytk-toast-action button:focus-visible { outline: 2px solid #ffc24d; }
+
+/* ---------- anotações: editar e excluir ---------- */
+.ytk-note-tools { display: flex; flex: none; gap: 2px; opacity: 0; transition: opacity 0.15s; }
+[data-note]:hover > .ytk-note-tools, [data-note]:focus-within > .ytk-note-tools { opacity: 1; }
+@media (hover: none) { .ytk-note-tools { opacity: 1; } }
+.ytk-note-tools .ytk-note-tool { width: 26px; height: 26px; color: var(--ytk-muted); }
+.ytk-note-tools .ytk-note-tool:hover { color: var(--ytk-text); }
+.ytk-note-tools .ytk-note-del:hover { color: var(--ytk-warn); }
+.ytk-note-tools svg { width: 16px; height: 16px; }
+.ytk-note-line p { flex: 1; min-width: 0; }
+.ytk-note-line { border-radius: 8px; }
+.ytk-note-line .ytk-note-tools { align-self: flex-start; }
+.ytk-note-edit { display: flex; flex-direction: column; gap: 8px; padding: 8px 0; }
+.ytk-note-edit .ytk-textarea { min-height: 60px; }
+.ytk-note-edit-foot { display: flex; align-items: center; gap: 6px; }
+.ytk-note-edit-foot span { margin-right: auto; color: var(--ytk-muted); font-size: 12.5px; }
+.ytk-note-edit .ytk-note-msg { color: var(--ytk-warn); font-size: 13px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ytk-setting input[type="checkbox"], .ytk-setting input[type="checkbox"]::before, .ytk-note-tools { transition: none; }
+}

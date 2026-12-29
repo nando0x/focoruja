@@ -1,0 +1,4936 @@
+{
+ "app": "focoruja",
+ "version": 1,
+ "modules": [
+  {
+   "id": "ex-aprender",
+   "title": "Aprender a aprender",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@aurora",
+   "channelName": "Canal Aurora",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Aprender a aprender",
+   "lessons": [
+    {
+     "id": "ex-aprender-1",
+     "videoId": "exzb0pGYaOM",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Aprender a aprender",
+     "section": "Parte 1",
+     "d": 2810
+    },
+    {
+     "id": "ex-aprender-2",
+     "videoId": "exXZQlK5YgP",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Aprender a aprender",
+     "section": "Parte 1",
+     "d": 1322
+    },
+    {
+     "id": "ex-aprender-3",
+     "videoId": "exFJ1eaHcSW",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Aprender a aprender",
+     "section": "Parte 1",
+     "d": 503
+    },
+    {
+     "id": "ex-aprender-4",
+     "videoId": "exYKvYOkPKk",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Aprender a aprender",
+     "section": "Parte 1",
+     "d": 1572
+    },
+    {
+     "id": "ex-aprender-5",
+     "videoId": "exSX3YpYKuf",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Aprender a aprender",
+     "section": "Parte 1",
+     "d": 969
+    },
+    {
+     "id": "ex-aprender-6",
+     "videoId": "exZQYQ1xaJI",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Aprender a aprender",
+     "section": "Parte 1",
+     "d": 836
+    },
+    {
+     "id": "ex-aprender-7",
+     "videoId": "extk7RXhdeV",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Aprender a aprender",
+     "section": "Parte 2",
+     "d": 2401
+    },
+    {
+     "id": "ex-aprender-8",
+     "videoId": "exMdewb1qBd",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Aprender a aprender",
+     "section": "Parte 2",
+     "d": 1390
+    },
+    {
+     "id": "ex-aprender-9",
+     "videoId": "ex3d1rbt4C6",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Aprender a aprender",
+     "section": "Parte 2",
+     "d": 1246
+    },
+    {
+     "id": "ex-aprender-10",
+     "videoId": "ex0epEdbEeb",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Aprender a aprender",
+     "section": "Parte 2",
+     "d": 1696
+    },
+    {
+     "id": "ex-aprender-11",
+     "videoId": "exMpbtxUcft",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Aprender a aprender",
+     "section": "Parte 3",
+     "d": 856
+    },
+    {
+     "id": "ex-aprender-12",
+     "videoId": "exovv02xnCF",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Aprender a aprender",
+     "section": "Parte 3",
+     "d": 1973
+    },
+    {
+     "id": "ex-aprender-13",
+     "videoId": "ex9xI8qyxxa",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Aprender a aprender",
+     "section": "Parte 3",
+     "d": 1500
+    }
+   ]
+  },
+  {
+   "id": "ex-memoria",
+   "title": "Aprender a aprender: módulo 2",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@baoba",
+   "channelName": "Canal Baobá",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Aprender a aprender",
+   "lessons": [
+    {
+     "id": "ex-memoria-1",
+     "videoId": "exxOXKMdxLQ",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Aprender a aprender: módulo 2",
+     "section": "Parte 1",
+     "d": 695
+    },
+    {
+     "id": "ex-memoria-2",
+     "videoId": "ex3T9TIPaSQ",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Aprender a aprender: módulo 2",
+     "section": "Parte 1",
+     "d": 1139
+    },
+    {
+     "id": "ex-memoria-3",
+     "videoId": "exQK4O7zsQu",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Aprender a aprender: módulo 2",
+     "section": "Parte 1",
+     "d": 1358
+    },
+    {
+     "id": "ex-memoria-4",
+     "videoId": "exjw0L5L8uw",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Aprender a aprender: módulo 2",
+     "section": "Parte 1",
+     "d": 507
+    },
+    {
+     "id": "ex-memoria-5",
+     "videoId": "ex98LGEAReW",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Aprender a aprender: módulo 2",
+     "section": "Parte 1",
+     "d": 643
+    },
+    {
+     "id": "ex-memoria-6",
+     "videoId": "exdrayj3qlI",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Aprender a aprender: módulo 2",
+     "section": "Parte 2",
+     "d": 624
+    },
+    {
+     "id": "ex-memoria-7",
+     "videoId": "exwQDrC70ML",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Aprender a aprender: módulo 2",
+     "section": "Parte 2",
+     "d": 690
+    },
+    {
+     "id": "ex-memoria-8",
+     "videoId": "exQ8s6nOgvF",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Aprender a aprender: módulo 2",
+     "section": "Parte 2",
+     "d": 656
+    },
+    {
+     "id": "ex-memoria-9",
+     "videoId": "ex27TJDxF0g",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Aprender a aprender: módulo 2",
+     "section": "Parte 2",
+     "d": 728
+    },
+    {
+     "id": "ex-memoria-10",
+     "videoId": "exAnXz5l80N",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Aprender a aprender: módulo 2",
+     "section": "Parte 2",
+     "d": 956
+    },
+    {
+     "id": "ex-memoria-11",
+     "videoId": "exH6xhnewUA",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Aprender a aprender: módulo 2",
+     "section": "Parte 3",
+     "d": 369
+    },
+    {
+     "id": "ex-memoria-12",
+     "videoId": "exGlKPGxGJM",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Aprender a aprender: módulo 2",
+     "section": "Parte 3",
+     "d": 550
+    },
+    {
+     "id": "ex-memoria-13",
+     "videoId": "exRo1H107LE",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Aprender a aprender: módulo 2",
+     "section": "Parte 3",
+     "d": 801
+    },
+    {
+     "id": "ex-memoria-14",
+     "videoId": "exFkO5DikJ3",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Aprender a aprender: módulo 2",
+     "section": "Parte 3",
+     "d": 787
+    },
+    {
+     "id": "ex-memoria-15",
+     "videoId": "exnHXfIgLBD",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de Aprender a aprender: módulo 2",
+     "section": "Parte 3",
+     "d": 1149
+    },
+    {
+     "id": "ex-memoria-16",
+     "videoId": "exnaAoBlhHu",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de Aprender a aprender: módulo 2",
+     "section": "Parte 3",
+     "d": 821
+    },
+    {
+     "id": "ex-memoria-17",
+     "videoId": "exjD49md939",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de Aprender a aprender: módulo 2",
+     "section": "Parte 3",
+     "d": 304
+    },
+    {
+     "id": "ex-memoria-18",
+     "videoId": "exA2qVICWpX",
+     "title": "Lesson 18: example",
+     "titlePt": "Aula 18 de Aprender a aprender: módulo 2",
+     "section": "Parte 3",
+     "d": 1148
+    }
+   ]
+  },
+  {
+   "id": "ex-logica",
+   "title": "Lógica de programação",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@cometa",
+   "channelName": "Canal Cometa",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Programação",
+   "lessons": [
+    {
+     "id": "ex-logica-1",
+     "videoId": "exH2kCYHlTd",
+     "title": "Aula 1 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 582
+    },
+    {
+     "id": "ex-logica-2",
+     "videoId": "ex4qxx0LpoM",
+     "title": "Aula 2 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 925
+    },
+    {
+     "id": "ex-logica-3",
+     "videoId": "exS16qs1bIy",
+     "title": "Aula 3 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 848
+    },
+    {
+     "id": "ex-logica-4",
+     "videoId": "exCk34X0nUZ",
+     "title": "Aula 4 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2147
+    },
+    {
+     "id": "ex-logica-5",
+     "videoId": "ex7PIzQkEgM",
+     "title": "Aula 5 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1908
+    },
+    {
+     "id": "ex-logica-6",
+     "videoId": "exEsrlSO33T",
+     "title": "Aula 6 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1601
+    },
+    {
+     "id": "ex-logica-7",
+     "videoId": "ex3LXPriCPB",
+     "title": "Aula 7 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1497
+    },
+    {
+     "id": "ex-logica-8",
+     "videoId": "exa4WujeFsx",
+     "title": "Aula 8 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1590
+    },
+    {
+     "id": "ex-logica-9",
+     "videoId": "exqA86x7KGb",
+     "title": "Aula 9 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1655
+    },
+    {
+     "id": "ex-logica-10",
+     "videoId": "exT9ERgDmX2",
+     "title": "Aula 10 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1462
+    },
+    {
+     "id": "ex-logica-11",
+     "videoId": "exICktwfcDa",
+     "title": "Aula 11 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1871
+    },
+    {
+     "id": "ex-logica-12",
+     "videoId": "exXF09PKsYr",
+     "title": "Aula 12 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1799
+    },
+    {
+     "id": "ex-logica-13",
+     "videoId": "exmxDyE0q6F",
+     "title": "Aula 13 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1553
+    },
+    {
+     "id": "ex-logica-14",
+     "videoId": "exmMzMdFRZv",
+     "title": "Aula 14 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2068
+    },
+    {
+     "id": "ex-logica-15",
+     "videoId": "exgCPdOApFj",
+     "title": "Aula 15 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2169
+    },
+    {
+     "id": "ex-logica-16",
+     "videoId": "exbQxHN33UJ",
+     "title": "Aula 16 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2549
+    },
+    {
+     "id": "ex-logica-17",
+     "videoId": "exuPS7ffRmZ",
+     "title": "Aula 17 de Lógica de programação",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2329
+    }
+   ]
+  },
+  {
+   "id": "ex-python",
+   "title": "Python do zero",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@cometa",
+   "channelName": "Canal Cometa",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Programação",
+   "lessons": [
+    {
+     "id": "ex-python-1",
+     "videoId": "exWtHJxNxIQ",
+     "title": "Aula 1 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1747
+    },
+    {
+     "id": "ex-python-2",
+     "videoId": "exKC47BIbKr",
+     "title": "Aula 2 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1313
+    },
+    {
+     "id": "ex-python-3",
+     "videoId": "exBJRth2A5x",
+     "title": "Aula 3 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1069
+    },
+    {
+     "id": "ex-python-4",
+     "videoId": "exAUGWSzMsb",
+     "title": "Aula 4 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1653
+    },
+    {
+     "id": "ex-python-5",
+     "videoId": "exDqdWlkTcx",
+     "title": "Aula 5 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1901
+    },
+    {
+     "id": "ex-python-6",
+     "videoId": "exYzxe63crN",
+     "title": "Aula 6 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1781
+    },
+    {
+     "id": "ex-python-7",
+     "videoId": "exIuLJtN7Vy",
+     "title": "Aula 7 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2424
+    },
+    {
+     "id": "ex-python-8",
+     "videoId": "exVrTaDvxd3",
+     "title": "Aula 8 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2009
+    },
+    {
+     "id": "ex-python-9",
+     "videoId": "exToth3rOIj",
+     "title": "Aula 9 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2807
+    },
+    {
+     "id": "ex-python-10",
+     "videoId": "exXbO3owt0P",
+     "title": "Aula 10 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2085
+    },
+    {
+     "id": "ex-python-11",
+     "videoId": "exxyzqaDLkV",
+     "title": "Aula 11 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1843
+    },
+    {
+     "id": "ex-python-12",
+     "videoId": "exbxhY00cQ8",
+     "title": "Aula 12 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1775
+    },
+    {
+     "id": "ex-python-13",
+     "videoId": "exuwigV5Gdu",
+     "title": "Aula 13 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2125
+    },
+    {
+     "id": "ex-python-14",
+     "videoId": "exrdjgm05zS",
+     "title": "Aula 14 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2298
+    },
+    {
+     "id": "ex-python-15",
+     "videoId": "exSaxKlJEar",
+     "title": "Aula 15 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2490
+    },
+    {
+     "id": "ex-python-16",
+     "videoId": "exskrvVVzvp",
+     "title": "Aula 16 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 3221
+    },
+    {
+     "id": "ex-python-17",
+     "videoId": "exj7hoE4Ad3",
+     "title": "Aula 17 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 2417
+    },
+    {
+     "id": "ex-python-18",
+     "videoId": "exA4Ji7bu4e",
+     "title": "Aula 18 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 2341
+    },
+    {
+     "id": "ex-python-19",
+     "videoId": "exP0pBs9MWj",
+     "title": "Aula 19 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 2717
+    },
+    {
+     "id": "ex-python-20",
+     "videoId": "exQXCmMpx19",
+     "title": "Aula 20 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 3127
+    },
+    {
+     "id": "ex-python-21",
+     "videoId": "exo1BYhr65G",
+     "title": "Aula 21 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 3004
+    },
+    {
+     "id": "ex-python-22",
+     "videoId": "exl1WTc0cjP",
+     "title": "Aula 22 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 2270
+    },
+    {
+     "id": "ex-python-23",
+     "videoId": "exvokB6PWvb",
+     "title": "Aula 23 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 2262
+    },
+    {
+     "id": "ex-python-24",
+     "videoId": "exwjqZLN3Vm",
+     "title": "Aula 24 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1701
+    },
+    {
+     "id": "ex-python-25",
+     "videoId": "ex8V1SxHcf4",
+     "title": "Aula 25 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2066
+    },
+    {
+     "id": "ex-python-26",
+     "videoId": "exNDD6FLIC0",
+     "title": "Aula 26 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1482
+    },
+    {
+     "id": "ex-python-27",
+     "videoId": "exmGwFdSsIB",
+     "title": "Aula 27 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1569
+    },
+    {
+     "id": "ex-python-28",
+     "videoId": "exoQuwoqex9",
+     "title": "Aula 28 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2121
+    },
+    {
+     "id": "ex-python-29",
+     "videoId": "ex4IerJAdHi",
+     "title": "Aula 29 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2796
+    },
+    {
+     "id": "ex-python-30",
+     "videoId": "exjmisi1Knk",
+     "title": "Aula 30 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1857
+    },
+    {
+     "id": "ex-python-31",
+     "videoId": "exK230YcWx1",
+     "title": "Aula 31 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1320
+    },
+    {
+     "id": "ex-python-32",
+     "videoId": "exu9fclgsx5",
+     "title": "Aula 32 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2832
+    },
+    {
+     "id": "ex-python-33",
+     "videoId": "ex4wtAsxTi4",
+     "title": "Aula 33 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2342
+    },
+    {
+     "id": "ex-python-34",
+     "videoId": "exIVoxuG0iw",
+     "title": "Aula 34 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1552
+    },
+    {
+     "id": "ex-python-35",
+     "videoId": "exeXpaIxLFk",
+     "title": "Aula 35 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2747
+    },
+    {
+     "id": "ex-python-36",
+     "videoId": "exY8epa2jvo",
+     "title": "Aula 36 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1827
+    },
+    {
+     "id": "ex-python-37",
+     "videoId": "ex7xVyBbVeP",
+     "title": "Aula 37 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1742
+    },
+    {
+     "id": "ex-python-38",
+     "videoId": "ex7Sgz0mAgS",
+     "title": "Aula 38 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2493
+    },
+    {
+     "id": "ex-python-39",
+     "videoId": "exSpmKKDydH",
+     "title": "Aula 39 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 3150
+    },
+    {
+     "id": "ex-python-40",
+     "videoId": "exmmRBYexPY",
+     "title": "Aula 40 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1982
+    },
+    {
+     "id": "ex-python-41",
+     "videoId": "ex8ux1fCKED",
+     "title": "Aula 41 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1385
+    },
+    {
+     "id": "ex-python-42",
+     "videoId": "exOxaeLsnAM",
+     "title": "Aula 42 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2184
+    },
+    {
+     "id": "ex-python-43",
+     "videoId": "exRR5q0Lg2w",
+     "title": "Aula 43 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1757
+    },
+    {
+     "id": "ex-python-44",
+     "videoId": "exAHUk6b4WF",
+     "title": "Aula 44 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1544
+    },
+    {
+     "id": "ex-python-45",
+     "videoId": "exajj0ntkEg",
+     "title": "Aula 45 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1415
+    },
+    {
+     "id": "ex-python-46",
+     "videoId": "exp70F0ROxq",
+     "title": "Aula 46 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1057
+    },
+    {
+     "id": "ex-python-47",
+     "videoId": "exJ0Rx0JHjZ",
+     "title": "Aula 47 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1271
+    },
+    {
+     "id": "ex-python-48",
+     "videoId": "exxirbSWukQ",
+     "title": "Aula 48 de Python do zero",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1729
+    }
+   ]
+  },
+  {
+   "id": "ex-git",
+   "title": "Git e GitHub",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@cometa",
+   "channelName": "Canal Cometa",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Programação",
+   "lessons": [
+    {
+     "id": "ex-git-1",
+     "videoId": "exaCd5DvtWW",
+     "title": "Aula 1 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1826
+    },
+    {
+     "id": "ex-git-2",
+     "videoId": "exftGJ3J9mx",
+     "title": "Aula 2 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2260
+    },
+    {
+     "id": "ex-git-3",
+     "videoId": "exr8Xm3N1Bi",
+     "title": "Aula 3 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2607
+    },
+    {
+     "id": "ex-git-4",
+     "videoId": "exutXThhvVO",
+     "title": "Aula 4 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2017
+    },
+    {
+     "id": "ex-git-5",
+     "videoId": "exnv0RJpnu8",
+     "title": "Aula 5 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2062
+    },
+    {
+     "id": "ex-git-6",
+     "videoId": "exgGS76GOlp",
+     "title": "Aula 6 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2618
+    },
+    {
+     "id": "ex-git-7",
+     "videoId": "exrYTaSfq91",
+     "title": "Aula 7 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1655
+    },
+    {
+     "id": "ex-git-8",
+     "videoId": "exQtxsqKe8i",
+     "title": "Aula 8 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1636
+    },
+    {
+     "id": "ex-git-9",
+     "videoId": "exeBlLNPxlt",
+     "title": "Aula 9 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2448
+    },
+    {
+     "id": "ex-git-10",
+     "videoId": "exPHlXVRJIA",
+     "title": "Aula 10 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 3092
+    },
+    {
+     "id": "ex-git-11",
+     "videoId": "exwnK7Oe1qc",
+     "title": "Aula 11 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1945
+    },
+    {
+     "id": "ex-git-12",
+     "videoId": "exiF6UWCUJx",
+     "title": "Aula 12 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2977
+    },
+    {
+     "id": "ex-git-13",
+     "videoId": "ex6iZMK1lVj",
+     "title": "Aula 13 de Git e GitHub",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2155
+    }
+   ]
+  },
+  {
+   "id": "ex-computadores",
+   "title": "Programação: módulo 4",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@duna",
+   "channelName": "Canal Duna",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Programação",
+   "lessons": [
+    {
+     "id": "ex-computadores-1",
+     "videoId": "exMUI9m1xP8",
+     "title": "Aula 1 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 4708
+    },
+    {
+     "id": "ex-computadores-2",
+     "videoId": "exoLs4bwiDe",
+     "title": "Aula 2 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 5241
+    },
+    {
+     "id": "ex-computadores-3",
+     "videoId": "exP50fzdwqx",
+     "title": "Aula 3 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2743
+    },
+    {
+     "id": "ex-computadores-4",
+     "videoId": "exvIIOwWS3e",
+     "title": "Aula 4 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2227
+    },
+    {
+     "id": "ex-computadores-5",
+     "videoId": "exhk5uuC0GF",
+     "title": "Aula 5 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1857
+    },
+    {
+     "id": "ex-computadores-6",
+     "videoId": "ex2Pf73eOal",
+     "title": "Aula 6 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 4162
+    },
+    {
+     "id": "ex-computadores-7",
+     "videoId": "ex3LDcVoaFf",
+     "title": "Aula 7 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 3545
+    },
+    {
+     "id": "ex-computadores-8",
+     "videoId": "exHnQi9ueJM",
+     "title": "Aula 8 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 3461
+    },
+    {
+     "id": "ex-computadores-9",
+     "videoId": "exStHW0LPqd",
+     "title": "Aula 9 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2952
+    },
+    {
+     "id": "ex-computadores-10",
+     "videoId": "exAoFocwPxo",
+     "title": "Aula 10 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 4525
+    },
+    {
+     "id": "ex-computadores-11",
+     "videoId": "exFDtW97X8y",
+     "title": "Aula 11 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 4305
+    },
+    {
+     "id": "ex-computadores-12",
+     "videoId": "exBsMGCq64o",
+     "title": "Aula 12 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 4482
+    },
+    {
+     "id": "ex-computadores-13",
+     "videoId": "exx3Tx3UHNQ",
+     "title": "Aula 13 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2279
+    },
+    {
+     "id": "ex-computadores-14",
+     "videoId": "exetRyC0cKK",
+     "title": "Aula 14 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1799
+    },
+    {
+     "id": "ex-computadores-15",
+     "videoId": "exJsH2U3XSy",
+     "title": "Aula 15 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2482
+    },
+    {
+     "id": "ex-computadores-16",
+     "videoId": "exjUlaiyqQ9",
+     "title": "Aula 16 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2749
+    },
+    {
+     "id": "ex-computadores-17",
+     "videoId": "exIkfJIxfGP",
+     "title": "Aula 17 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2098
+    },
+    {
+     "id": "ex-computadores-18",
+     "videoId": "excjAiLmNdZ",
+     "title": "Aula 18 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2818
+    },
+    {
+     "id": "ex-computadores-19",
+     "videoId": "exm7jHW0xSg",
+     "title": "Aula 19 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 8086
+    },
+    {
+     "id": "ex-computadores-20",
+     "videoId": "exm2B4PfuUU",
+     "title": "Aula 20 de Programação: módulo 4",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 5408
+    }
+   ]
+  },
+  {
+   "id": "ex-computacao",
+   "title": "Programação: módulo 5",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@estuario",
+   "channelName": "Canal Estuário",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Programação",
+   "lessons": [
+    {
+     "id": "ex-computacao-1",
+     "videoId": "ex3NItI9gAA",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 104
+    },
+    {
+     "id": "ex-computacao-2",
+     "videoId": "exhIRbEpBps",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 7253
+    },
+    {
+     "id": "ex-computacao-3",
+     "videoId": "exXaoXVjFix",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 9018
+    },
+    {
+     "id": "ex-computacao-4",
+     "videoId": "exFU9chezMY",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 8735
+    },
+    {
+     "id": "ex-computacao-5",
+     "videoId": "exWw8Oq57zs",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 7176
+    },
+    {
+     "id": "ex-computacao-6",
+     "videoId": "excj7NthZN3",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 8395
+    },
+    {
+     "id": "ex-computacao-7",
+     "videoId": "exsHxFA1XKY",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 7430
+    },
+    {
+     "id": "ex-computacao-8",
+     "videoId": "ex00pxLX1tt",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 8972
+    },
+    {
+     "id": "ex-computacao-9",
+     "videoId": "ex8A4vpH1w8",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 8133
+    },
+    {
+     "id": "ex-computacao-10",
+     "videoId": "ex9U6eJGxpj",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 8532
+    },
+    {
+     "id": "ex-computacao-11",
+     "videoId": "exUcTgCQ02j",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 8796
+    },
+    {
+     "id": "ex-computacao-12",
+     "videoId": "exAUFCTlwGc",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 2869
+    },
+    {
+     "id": "ex-computacao-13",
+     "videoId": "exnkx3dyz1C",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Programação: módulo 5",
+     "section": "Parte 1",
+     "d": 3125
+    }
+   ]
+  },
+  {
+   "id": "ex-ingles-1",
+   "title": "Idiomas: módulo 1",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@farol",
+   "channelName": "Canal Farol",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Idiomas",
+   "lessons": [
+    {
+     "id": "ex-ingles-1-1",
+     "videoId": "exWbdTePxTH",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Idiomas: módulo 1",
+     "section": "Parte 1",
+     "d": 1014
+    },
+    {
+     "id": "ex-ingles-1-2",
+     "videoId": "exDFBOoNvlo",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Idiomas: módulo 1",
+     "section": "Parte 1",
+     "d": 4877
+    },
+    {
+     "id": "ex-ingles-1-3",
+     "videoId": "exNPBYpexp7",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Idiomas: módulo 1",
+     "section": "Parte 1",
+     "d": 903
+    },
+    {
+     "id": "ex-ingles-1-4",
+     "videoId": "exM3Ob4hTPx",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Idiomas: módulo 1",
+     "section": "Parte 1",
+     "d": 570
+    },
+    {
+     "id": "ex-ingles-1-5",
+     "videoId": "exTPDcyxUaA",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Idiomas: módulo 1",
+     "section": "Parte 1",
+     "d": 819
+    },
+    {
+     "id": "ex-ingles-1-6",
+     "videoId": "ex7OS66AnZS",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Idiomas: módulo 1",
+     "section": "Parte 1",
+     "d": 940
+    },
+    {
+     "id": "ex-ingles-1-7",
+     "videoId": "exJ5YDVDdIM",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Idiomas: módulo 1",
+     "section": "Parte 1",
+     "d": 1098
+    },
+    {
+     "id": "ex-ingles-1-8",
+     "videoId": "exYfLtFjaDe",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Idiomas: módulo 1",
+     "section": "Parte 1",
+     "d": 908
+    },
+    {
+     "id": "ex-ingles-1-9",
+     "videoId": "exKxrLEEXke",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Idiomas: módulo 1",
+     "section": "Parte 2",
+     "d": 1371
+    },
+    {
+     "id": "ex-ingles-1-10",
+     "videoId": "exCxvZQFX64",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Idiomas: módulo 1",
+     "section": "Parte 2",
+     "d": 1972
+    },
+    {
+     "id": "ex-ingles-1-11",
+     "videoId": "exwowyeVOQl",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Idiomas: módulo 1",
+     "section": "Parte 2",
+     "d": 994
+    },
+    {
+     "id": "ex-ingles-1-12",
+     "videoId": "exeIqS2N0kb",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Idiomas: módulo 1",
+     "section": "Parte 2",
+     "d": 664
+    },
+    {
+     "id": "ex-ingles-1-13",
+     "videoId": "ex0Rb3793MY",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Idiomas: módulo 1",
+     "section": "Parte 2",
+     "d": 1035
+    },
+    {
+     "id": "ex-ingles-1-14",
+     "videoId": "exLLwMaAOWN",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Idiomas: módulo 1",
+     "section": "Parte 2",
+     "d": 1272
+    },
+    {
+     "id": "ex-ingles-1-15",
+     "videoId": "exkSnWbC3ql",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de Idiomas: módulo 1",
+     "section": "Parte 3",
+     "d": 658
+    },
+    {
+     "id": "ex-ingles-1-16",
+     "videoId": "exsrT2xYuyx",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de Idiomas: módulo 1",
+     "section": "Parte 3",
+     "d": 633
+    },
+    {
+     "id": "ex-ingles-1-17",
+     "videoId": "exMaXt90kxM",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de Idiomas: módulo 1",
+     "section": "Parte 3",
+     "d": 784
+    },
+    {
+     "id": "ex-ingles-1-18",
+     "videoId": "exkOYqtpKz0",
+     "title": "Lesson 18: example",
+     "titlePt": "Aula 18 de Idiomas: módulo 1",
+     "section": "Parte 3",
+     "d": 1678
+    },
+    {
+     "id": "ex-ingles-1-19",
+     "videoId": "exvFIR9bRDg",
+     "title": "Lesson 19: example",
+     "titlePt": "Aula 19 de Idiomas: módulo 1",
+     "section": "Parte 3",
+     "d": 759
+    },
+    {
+     "id": "ex-ingles-1-20",
+     "videoId": "exc2wqPmFmu",
+     "title": "Lesson 20: example",
+     "titlePt": "Aula 20 de Idiomas: módulo 1",
+     "section": "Parte 3",
+     "d": 869
+    },
+    {
+     "id": "ex-ingles-1-21",
+     "videoId": "exC1xfCjXxP",
+     "title": "Lesson 21: example",
+     "titlePt": "Aula 21 de Idiomas: módulo 1",
+     "section": "Parte 3",
+     "d": 1110
+    },
+    {
+     "id": "ex-ingles-1-22",
+     "videoId": "exDrqy6C2xO",
+     "title": "Lesson 22: example",
+     "titlePt": "Aula 22 de Idiomas: módulo 1",
+     "section": "Parte 3",
+     "d": 771
+    },
+    {
+     "id": "ex-ingles-1-23",
+     "videoId": "exSmLY4repr",
+     "title": "Lesson 23: example",
+     "titlePt": "Aula 23 de Idiomas: módulo 1",
+     "section": "Parte 4",
+     "d": 755
+    },
+    {
+     "id": "ex-ingles-1-24",
+     "videoId": "exI9RKuOVlw",
+     "title": "Lesson 24: example",
+     "titlePt": "Aula 24 de Idiomas: módulo 1",
+     "section": "Parte 4",
+     "d": 880
+    },
+    {
+     "id": "ex-ingles-1-25",
+     "videoId": "exLi9yZpYws",
+     "title": "Lesson 25: example",
+     "titlePt": "Aula 25 de Idiomas: módulo 1",
+     "section": "Parte 4",
+     "d": 755
+    },
+    {
+     "id": "ex-ingles-1-26",
+     "videoId": "exGW3jIi0ux",
+     "title": "Lesson 26: example",
+     "titlePt": "Aula 26 de Idiomas: módulo 1",
+     "section": "Parte 4",
+     "d": 1201
+    },
+    {
+     "id": "ex-ingles-1-27",
+     "videoId": "exepHZIUtbF",
+     "title": "Lesson 27: example",
+     "titlePt": "Aula 27 de Idiomas: módulo 1",
+     "section": "Parte 4",
+     "d": 1457
+    },
+    {
+     "id": "ex-ingles-1-28",
+     "videoId": "ex5Dq3lvfGl",
+     "title": "Lesson 28: example",
+     "titlePt": "Aula 28 de Idiomas: módulo 1",
+     "section": "Parte 4",
+     "d": 679
+    },
+    {
+     "id": "ex-ingles-1-29",
+     "videoId": "exxe9MkssAM",
+     "title": "Lesson 29: example",
+     "titlePt": "Aula 29 de Idiomas: módulo 1",
+     "section": "Parte 4",
+     "d": 896
+    },
+    {
+     "id": "ex-ingles-1-30",
+     "videoId": "extKHspQ0fH",
+     "title": "Lesson 30: example",
+     "titlePt": "Aula 30 de Idiomas: módulo 1",
+     "section": "Parte 5",
+     "d": 1029
+    },
+    {
+     "id": "ex-ingles-1-31",
+     "videoId": "ex8SzFagxZl",
+     "title": "Lesson 31: example",
+     "titlePt": "Aula 31 de Idiomas: módulo 1",
+     "section": "Parte 5",
+     "d": 677
+    },
+    {
+     "id": "ex-ingles-1-32",
+     "videoId": "exo219xEHzH",
+     "title": "Lesson 32: example",
+     "titlePt": "Aula 32 de Idiomas: módulo 1",
+     "section": "Parte 5",
+     "d": 712
+    },
+    {
+     "id": "ex-ingles-1-33",
+     "videoId": "ex9bN8iJTjn",
+     "title": "Lesson 33: example",
+     "titlePt": "Aula 33 de Idiomas: módulo 1",
+     "section": "Parte 5",
+     "d": 980
+    },
+    {
+     "id": "ex-ingles-1-34",
+     "videoId": "exkHcsxh2Qs",
+     "title": "Lesson 34: example",
+     "titlePt": "Aula 34 de Idiomas: módulo 1",
+     "section": "Parte 5",
+     "d": 1254
+    },
+    {
+     "id": "ex-ingles-1-35",
+     "videoId": "exZROkxjVvL",
+     "title": "Lesson 35: example",
+     "titlePt": "Aula 35 de Idiomas: módulo 1",
+     "section": "Parte 5",
+     "d": 757
+    },
+    {
+     "id": "ex-ingles-1-36",
+     "videoId": "exw3aGyntxx",
+     "title": "Lesson 36: example",
+     "titlePt": "Aula 36 de Idiomas: módulo 1",
+     "section": "Parte 5",
+     "d": 1104
+    },
+    {
+     "id": "ex-ingles-1-37",
+     "videoId": "exzUxApUoaB",
+     "title": "Lesson 37: example",
+     "titlePt": "Aula 37 de Idiomas: módulo 1",
+     "section": "Parte 5",
+     "d": 1135
+    }
+   ]
+  },
+  {
+   "id": "ex-ingles-2",
+   "title": "Idiomas: módulo 2",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@farol",
+   "channelName": "Canal Farol",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Idiomas",
+   "lessons": [
+    {
+     "id": "ex-ingles-2-1",
+     "videoId": "ex2vJR96iFl",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Idiomas: módulo 2",
+     "section": "Parte 1",
+     "d": 424
+    },
+    {
+     "id": "ex-ingles-2-2",
+     "videoId": "ex7Z7R9viGT",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Idiomas: módulo 2",
+     "section": "Parte 1",
+     "d": 517
+    },
+    {
+     "id": "ex-ingles-2-3",
+     "videoId": "exaQ2UNKkuY",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Idiomas: módulo 2",
+     "section": "Parte 1",
+     "d": 376
+    },
+    {
+     "id": "ex-ingles-2-4",
+     "videoId": "exKx9px4fxP",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Idiomas: módulo 2",
+     "section": "Parte 2",
+     "d": 1498
+    },
+    {
+     "id": "ex-ingles-2-5",
+     "videoId": "exHYxcjzRGJ",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Idiomas: módulo 2",
+     "section": "Parte 2",
+     "d": 722
+    },
+    {
+     "id": "ex-ingles-2-6",
+     "videoId": "exnaPIsOPq9",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Idiomas: módulo 2",
+     "section": "Parte 2",
+     "d": 424
+    },
+    {
+     "id": "ex-ingles-2-7",
+     "videoId": "exw6TNKPocE",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Idiomas: módulo 2",
+     "section": "Parte 2",
+     "d": 642
+    },
+    {
+     "id": "ex-ingles-2-8",
+     "videoId": "ex1fCEsvE7P",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Idiomas: módulo 2",
+     "section": "Parte 2",
+     "d": 1088
+    },
+    {
+     "id": "ex-ingles-2-9",
+     "videoId": "exyyJ8bcXBu",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Idiomas: módulo 2",
+     "section": "Parte 2",
+     "d": 906
+    },
+    {
+     "id": "ex-ingles-2-10",
+     "videoId": "ex4xMkBdv4R",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Idiomas: módulo 2",
+     "section": "Parte 3",
+     "d": 666
+    },
+    {
+     "id": "ex-ingles-2-11",
+     "videoId": "exEenpe1FAh",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Idiomas: módulo 2",
+     "section": "Parte 3",
+     "d": 780
+    },
+    {
+     "id": "ex-ingles-2-12",
+     "videoId": "exulvCKMKwA",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Idiomas: módulo 2",
+     "section": "Parte 3",
+     "d": 669
+    },
+    {
+     "id": "ex-ingles-2-13",
+     "videoId": "exSNWdhRxTJ",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Idiomas: módulo 2",
+     "section": "Parte 3",
+     "d": 856
+    },
+    {
+     "id": "ex-ingles-2-14",
+     "videoId": "exWU72hOMwv",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Idiomas: módulo 2",
+     "section": "Parte 4",
+     "d": 637
+    },
+    {
+     "id": "ex-ingles-2-15",
+     "videoId": "exKsyaQW39w",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de Idiomas: módulo 2",
+     "section": "Parte 4",
+     "d": 526
+    },
+    {
+     "id": "ex-ingles-2-16",
+     "videoId": "exvyjo7uvYx",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de Idiomas: módulo 2",
+     "section": "Parte 4",
+     "d": 881
+    },
+    {
+     "id": "ex-ingles-2-17",
+     "videoId": "exGLc96Jqx1",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de Idiomas: módulo 2",
+     "section": "Parte 4",
+     "d": 2541
+    },
+    {
+     "id": "ex-ingles-2-18",
+     "videoId": "exu4I9owzCy",
+     "title": "Lesson 18: example",
+     "titlePt": "Aula 18 de Idiomas: módulo 2",
+     "section": "Parte 4",
+     "d": 502
+    },
+    {
+     "id": "ex-ingles-2-19",
+     "videoId": "exZwNzTssra",
+     "title": "Lesson 19: example",
+     "titlePt": "Aula 19 de Idiomas: módulo 2",
+     "section": "Parte 4",
+     "d": 1253
+    }
+   ]
+  },
+  {
+   "id": "ex-espanhol",
+   "title": "Idiomas: módulo 3",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@girassol",
+   "channelName": "Canal Girassol",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Idiomas",
+   "lessons": [
+    {
+     "id": "ex-espanhol-1",
+     "videoId": "exuntfO7wjQ",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Idiomas: módulo 3",
+     "section": "Parte 1",
+     "d": 3588
+    },
+    {
+     "id": "ex-espanhol-2",
+     "videoId": "exw5zMePERz",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Idiomas: módulo 3",
+     "section": "Parte 1",
+     "d": 12684
+    },
+    {
+     "id": "ex-espanhol-3",
+     "videoId": "exNMtV8NVyu",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Idiomas: módulo 3",
+     "section": "Parte 1",
+     "d": 7872
+    },
+    {
+     "id": "ex-espanhol-4",
+     "videoId": "ex5G98ZL66F",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Idiomas: módulo 3",
+     "section": "Parte 2",
+     "d": 8752
+    },
+    {
+     "id": "ex-espanhol-5",
+     "videoId": "exB04OPRvmd",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Idiomas: módulo 3",
+     "section": "Parte 2",
+     "d": 7065
+    },
+    {
+     "id": "ex-espanhol-6",
+     "videoId": "exrtgN4YY9h",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Idiomas: módulo 3",
+     "section": "Parte 2",
+     "d": 4540
+    },
+    {
+     "id": "ex-espanhol-7",
+     "videoId": "exOnknc7cbk",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Idiomas: módulo 3",
+     "section": "Parte 2",
+     "d": 6958
+    },
+    {
+     "id": "ex-espanhol-8",
+     "videoId": "ex2YsPiublU",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Idiomas: módulo 3",
+     "section": "Parte 2",
+     "d": 6924
+    },
+    {
+     "id": "ex-espanhol-9",
+     "videoId": "exttSxRjVbi",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Idiomas: módulo 3",
+     "section": "Parte 2",
+     "d": 3382
+    },
+    {
+     "id": "ex-espanhol-10",
+     "videoId": "exkJGEDN3nR",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Idiomas: módulo 3",
+     "section": "Parte 2",
+     "d": 6980
+    },
+    {
+     "id": "ex-espanhol-11",
+     "videoId": "exofrNFl9oK",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Idiomas: módulo 3",
+     "section": "Parte 2",
+     "d": 8015
+    },
+    {
+     "id": "ex-espanhol-12",
+     "videoId": "exPBPyI28Ns",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Idiomas: módulo 3",
+     "section": "Parte 2",
+     "d": 14486
+    }
+   ]
+  },
+  {
+   "id": "ex-matematica",
+   "title": "História e filosofia: módulo 1",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@horizonte",
+   "channelName": "Canal Horizonte",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "História e filosofia",
+   "lessons": [
+    {
+     "id": "ex-matematica-1",
+     "videoId": "exs9P4DAgTR",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 592
+    },
+    {
+     "id": "ex-matematica-2",
+     "videoId": "ex1MoDyMpAP",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 599
+    },
+    {
+     "id": "ex-matematica-3",
+     "videoId": "ex5NsDrWgtg",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 659
+    },
+    {
+     "id": "ex-matematica-4",
+     "videoId": "exSEK6GYlqt",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 604
+    },
+    {
+     "id": "ex-matematica-5",
+     "videoId": "exVjPrZt6Lh",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 286
+    },
+    {
+     "id": "ex-matematica-6",
+     "videoId": "exOuhWox6Mx",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 603
+    },
+    {
+     "id": "ex-matematica-7",
+     "videoId": "ex5RPd2lObx",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 729
+    },
+    {
+     "id": "ex-matematica-8",
+     "videoId": "exdnBDrj5wu",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 267
+    },
+    {
+     "id": "ex-matematica-9",
+     "videoId": "exM01ZhBAAg",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 852
+    },
+    {
+     "id": "ex-matematica-10",
+     "videoId": "exTwvzDCw2U",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 534
+    },
+    {
+     "id": "ex-matematica-11",
+     "videoId": "exxiPPTiEJg",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 790
+    },
+    {
+     "id": "ex-matematica-12",
+     "videoId": "exc5WrxkapX",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 732
+    },
+    {
+     "id": "ex-matematica-13",
+     "videoId": "exUkkMvRFIx",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 771
+    },
+    {
+     "id": "ex-matematica-14",
+     "videoId": "exn2KOtmkVz",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 1036
+    },
+    {
+     "id": "ex-matematica-15",
+     "videoId": "exC6tDnJ9G3",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 793
+    },
+    {
+     "id": "ex-matematica-16",
+     "videoId": "exjKC2fsNWK",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de História e filosofia: módulo 1",
+     "section": "Parte 1",
+     "d": 1006
+    },
+    {
+     "id": "ex-matematica-17",
+     "videoId": "exLTl7x1zUN",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 1025
+    },
+    {
+     "id": "ex-matematica-18",
+     "videoId": "exGflBgp5qI",
+     "title": "Lesson 18: example",
+     "titlePt": "Aula 18 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 1010
+    },
+    {
+     "id": "ex-matematica-19",
+     "videoId": "exuzdx2xm7d",
+     "title": "Lesson 19: example",
+     "titlePt": "Aula 19 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 1054
+    },
+    {
+     "id": "ex-matematica-20",
+     "videoId": "exM3yxD1AFO",
+     "title": "Lesson 20: example",
+     "titlePt": "Aula 20 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 956
+    },
+    {
+     "id": "ex-matematica-21",
+     "videoId": "exCRrqRchJz",
+     "title": "Lesson 21: example",
+     "titlePt": "Aula 21 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 830
+    },
+    {
+     "id": "ex-matematica-22",
+     "videoId": "exbNSPhznHp",
+     "title": "Lesson 22: example",
+     "titlePt": "Aula 22 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 934
+    },
+    {
+     "id": "ex-matematica-23",
+     "videoId": "excTwkUzDVv",
+     "title": "Lesson 23: example",
+     "titlePt": "Aula 23 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 1107
+    },
+    {
+     "id": "ex-matematica-24",
+     "videoId": "exFxiPFHjG5",
+     "title": "Lesson 24: example",
+     "titlePt": "Aula 24 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 1246
+    },
+    {
+     "id": "ex-matematica-25",
+     "videoId": "exvzHMvMvr4",
+     "title": "Lesson 25: example",
+     "titlePt": "Aula 25 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 759
+    },
+    {
+     "id": "ex-matematica-26",
+     "videoId": "exmHRRC3xdr",
+     "title": "Lesson 26: example",
+     "titlePt": "Aula 26 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 339
+    },
+    {
+     "id": "ex-matematica-27",
+     "videoId": "exiqCnIMR1v",
+     "title": "Lesson 27: example",
+     "titlePt": "Aula 27 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 1340
+    },
+    {
+     "id": "ex-matematica-28",
+     "videoId": "expoazhJOKn",
+     "title": "Lesson 28: example",
+     "titlePt": "Aula 28 de História e filosofia: módulo 1",
+     "section": "Parte 2",
+     "d": 866
+    },
+    {
+     "id": "ex-matematica-29",
+     "videoId": "ex1QVaRqxsT",
+     "title": "Lesson 29: example",
+     "titlePt": "Aula 29 de História e filosofia: módulo 1",
+     "section": "Parte 3",
+     "d": 1120
+    },
+    {
+     "id": "ex-matematica-30",
+     "videoId": "exaH3A5ROWl",
+     "title": "Lesson 30: example",
+     "titlePt": "Aula 30 de História e filosofia: módulo 1",
+     "section": "Parte 3",
+     "d": 1233
+    },
+    {
+     "id": "ex-matematica-31",
+     "videoId": "exN70jKC9BP",
+     "title": "Lesson 31: example",
+     "titlePt": "Aula 31 de História e filosofia: módulo 1",
+     "section": "Parte 3",
+     "d": 767
+    },
+    {
+     "id": "ex-matematica-32",
+     "videoId": "exMLvPLmbBy",
+     "title": "Lesson 32: example",
+     "titlePt": "Aula 32 de História e filosofia: módulo 1",
+     "section": "Parte 3",
+     "d": 618
+    },
+    {
+     "id": "ex-matematica-33",
+     "videoId": "exWqXDFdspK",
+     "title": "Lesson 33: example",
+     "titlePt": "Aula 33 de História e filosofia: módulo 1",
+     "section": "Parte 3",
+     "d": 478
+    },
+    {
+     "id": "ex-matematica-34",
+     "videoId": "ex3bqx4CtGx",
+     "title": "Lesson 34: example",
+     "titlePt": "Aula 34 de História e filosofia: módulo 1",
+     "section": "Parte 3",
+     "d": 1634
+    },
+    {
+     "id": "ex-matematica-35",
+     "videoId": "ex1MMTfCI9E",
+     "title": "Lesson 35: example",
+     "titlePt": "Aula 35 de História e filosofia: módulo 1",
+     "section": "Parte 3",
+     "d": 1570
+    },
+    {
+     "id": "ex-matematica-36",
+     "videoId": "exsORxvfpj4",
+     "title": "Lesson 36: example",
+     "titlePt": "Aula 36 de História e filosofia: módulo 1",
+     "section": "Parte 3",
+     "d": 1363
+    }
+   ]
+  },
+  {
+   "id": "ex-pensamento",
+   "title": "História e filosofia: módulo 2",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@ipe",
+   "channelName": "Canal Ipê",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "História e filosofia",
+   "lessons": [
+    {
+     "id": "ex-pensamento-1",
+     "videoId": "exiR4oZnI8Q",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de História e filosofia: módulo 2",
+     "section": "Parte 1",
+     "d": 709
+    },
+    {
+     "id": "ex-pensamento-2",
+     "videoId": "exovZmlYGKN",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de História e filosofia: módulo 2",
+     "section": "Parte 1",
+     "d": 663
+    },
+    {
+     "id": "ex-pensamento-3",
+     "videoId": "ex2MKBGza5q",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de História e filosofia: módulo 2",
+     "section": "Parte 1",
+     "d": 661
+    },
+    {
+     "id": "ex-pensamento-4",
+     "videoId": "exxPljdo2qP",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de História e filosofia: módulo 2",
+     "section": "Parte 1",
+     "d": 644
+    },
+    {
+     "id": "ex-pensamento-5",
+     "videoId": "exAeq06mCU8",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de História e filosofia: módulo 2",
+     "section": "Parte 1",
+     "d": 659
+    },
+    {
+     "id": "ex-pensamento-6",
+     "videoId": "exrBELG5pgZ",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de História e filosofia: módulo 2",
+     "section": "Parte 1",
+     "d": 614
+    },
+    {
+     "id": "ex-pensamento-7",
+     "videoId": "exvm4Nd2aZv",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de História e filosofia: módulo 2",
+     "section": "Parte 1",
+     "d": 746
+    },
+    {
+     "id": "ex-pensamento-8",
+     "videoId": "ex3vkm9fa7R",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 814
+    },
+    {
+     "id": "ex-pensamento-9",
+     "videoId": "ex4iRtHg2Z4",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 835
+    },
+    {
+     "id": "ex-pensamento-10",
+     "videoId": "exeCRZxEEb0",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 832
+    },
+    {
+     "id": "ex-pensamento-11",
+     "videoId": "exw6nvRxwLO",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 886
+    },
+    {
+     "id": "ex-pensamento-12",
+     "videoId": "exm4AG0Yxrv",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 856
+    },
+    {
+     "id": "ex-pensamento-13",
+     "videoId": "exzB57hxzOc",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 801
+    },
+    {
+     "id": "ex-pensamento-14",
+     "videoId": "ex7Rxx4Gx8S",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 799
+    },
+    {
+     "id": "ex-pensamento-15",
+     "videoId": "exUEPUTeCBP",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 782
+    },
+    {
+     "id": "ex-pensamento-16",
+     "videoId": "exnhcjbMVyz",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 767
+    },
+    {
+     "id": "ex-pensamento-17",
+     "videoId": "exeEXQPBdDu",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de História e filosofia: módulo 2",
+     "section": "Parte 2",
+     "d": 1011
+    }
+   ]
+  },
+  {
+   "id": "ex-estatistica",
+   "title": "História e filosofia: módulo 3",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@ipe",
+   "channelName": "Canal Ipê",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "História e filosofia",
+   "lessons": [
+    {
+     "id": "ex-estatistica-1",
+     "videoId": "ex9miDb4S9T",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 780
+    },
+    {
+     "id": "ex-estatistica-2",
+     "videoId": "exKO8rJEPRs",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 661
+    },
+    {
+     "id": "ex-estatistica-3",
+     "videoId": "exzXDJVfW11",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 683
+    },
+    {
+     "id": "ex-estatistica-4",
+     "videoId": "exF94NO4X8X",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 707
+    },
+    {
+     "id": "ex-estatistica-5",
+     "videoId": "ex2HiP1xZYw",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 622
+    },
+    {
+     "id": "ex-estatistica-6",
+     "videoId": "exL8Vv2qbxs",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 696
+    },
+    {
+     "id": "ex-estatistica-7",
+     "videoId": "exwAvGAgAg5",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 683
+    },
+    {
+     "id": "ex-estatistica-8",
+     "videoId": "exTKyGasiLs",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 738
+    },
+    {
+     "id": "ex-estatistica-9",
+     "videoId": "ex8XG2kwq8V",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 747
+    },
+    {
+     "id": "ex-estatistica-10",
+     "videoId": "ex4Z44NEnxe",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 706
+    },
+    {
+     "id": "ex-estatistica-11",
+     "videoId": "exF2wOrwiGW",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 642
+    },
+    {
+     "id": "ex-estatistica-12",
+     "videoId": "exDJwuoF9w3",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de História e filosofia: módulo 3",
+     "section": "Parte 1",
+     "d": 685
+    },
+    {
+     "id": "ex-estatistica-13",
+     "videoId": "ex1VKMEr1Fk",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de História e filosofia: módulo 3",
+     "section": "Parte 2",
+     "d": 721
+    },
+    {
+     "id": "ex-estatistica-14",
+     "videoId": "exxSpWcffXx",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de História e filosofia: módulo 3",
+     "section": "Parte 2",
+     "d": 726
+    },
+    {
+     "id": "ex-estatistica-15",
+     "videoId": "exOrw7EwQhk",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de História e filosofia: módulo 3",
+     "section": "Parte 2",
+     "d": 855
+    },
+    {
+     "id": "ex-estatistica-16",
+     "videoId": "exhZAIthCF1",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de História e filosofia: módulo 3",
+     "section": "Parte 2",
+     "d": 619
+    },
+    {
+     "id": "ex-estatistica-17",
+     "videoId": "extIvQaRxfL",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de História e filosofia: módulo 3",
+     "section": "Parte 2",
+     "d": 727
+    },
+    {
+     "id": "ex-estatistica-18",
+     "videoId": "exmbvFUzOXM",
+     "title": "Lesson 18: example",
+     "titlePt": "Aula 18 de História e filosofia: módulo 3",
+     "section": "Parte 2",
+     "d": 655
+    },
+    {
+     "id": "ex-estatistica-19",
+     "videoId": "exhUrKd9zab",
+     "title": "Lesson 19: example",
+     "titlePt": "Aula 19 de História e filosofia: módulo 3",
+     "section": "Parte 2",
+     "d": 687
+    },
+    {
+     "id": "ex-estatistica-20",
+     "videoId": "exD40hZxerN",
+     "title": "Lesson 20: example",
+     "titlePt": "Aula 20 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 782
+    },
+    {
+     "id": "ex-estatistica-21",
+     "videoId": "exzCtCMtgxG",
+     "title": "Lesson 21: example",
+     "titlePt": "Aula 21 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 713
+    },
+    {
+     "id": "ex-estatistica-22",
+     "videoId": "exXvk8Uo1k6",
+     "title": "Lesson 22: example",
+     "titlePt": "Aula 22 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 734
+    },
+    {
+     "id": "ex-estatistica-23",
+     "videoId": "exxFyxetxL4",
+     "title": "Lesson 23: example",
+     "titlePt": "Aula 23 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 735
+    },
+    {
+     "id": "ex-estatistica-24",
+     "videoId": "ex16U0t1WbP",
+     "title": "Lesson 24: example",
+     "titlePt": "Aula 24 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 725
+    },
+    {
+     "id": "ex-estatistica-25",
+     "videoId": "ex6nmYBwL1x",
+     "title": "Lesson 25: example",
+     "titlePt": "Aula 25 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 674
+    },
+    {
+     "id": "ex-estatistica-26",
+     "videoId": "ex415G44IAA",
+     "title": "Lesson 26: example",
+     "titlePt": "Aula 26 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 770
+    },
+    {
+     "id": "ex-estatistica-27",
+     "videoId": "exhOHAFo4G9",
+     "title": "Lesson 27: example",
+     "titlePt": "Aula 27 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 677
+    },
+    {
+     "id": "ex-estatistica-28",
+     "videoId": "exwhLh0ZMWz",
+     "title": "Lesson 28: example",
+     "titlePt": "Aula 28 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 810
+    },
+    {
+     "id": "ex-estatistica-29",
+     "videoId": "exuU6V1IJaF",
+     "title": "Lesson 29: example",
+     "titlePt": "Aula 29 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 664
+    },
+    {
+     "id": "ex-estatistica-30",
+     "videoId": "exOtAUZeoDt",
+     "title": "Lesson 30: example",
+     "titlePt": "Aula 30 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 662
+    },
+    {
+     "id": "ex-estatistica-31",
+     "videoId": "exe7TuUbG3w",
+     "title": "Lesson 31: example",
+     "titlePt": "Aula 31 de História e filosofia: módulo 3",
+     "section": "Parte 3",
+     "d": 876
+    },
+    {
+     "id": "ex-estatistica-32",
+     "videoId": "exGDlDqrewS",
+     "title": "Lesson 32: example",
+     "titlePt": "Aula 32 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 760
+    },
+    {
+     "id": "ex-estatistica-33",
+     "videoId": "exyzqauZdr6",
+     "title": "Lesson 33: example",
+     "titlePt": "Aula 33 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 797
+    },
+    {
+     "id": "ex-estatistica-34",
+     "videoId": "exx5x9nxybx",
+     "title": "Lesson 34: example",
+     "titlePt": "Aula 34 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 762
+    },
+    {
+     "id": "ex-estatistica-35",
+     "videoId": "exzdplrb5xU",
+     "title": "Lesson 35: example",
+     "titlePt": "Aula 35 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 669
+    },
+    {
+     "id": "ex-estatistica-36",
+     "videoId": "ex2xGU1v4ZM",
+     "title": "Lesson 36: example",
+     "titlePt": "Aula 36 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 711
+    },
+    {
+     "id": "ex-estatistica-37",
+     "videoId": "ex6s6WO3CjH",
+     "title": "Lesson 37: example",
+     "titlePt": "Aula 37 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 656
+    },
+    {
+     "id": "ex-estatistica-38",
+     "videoId": "exLixaoS1be",
+     "title": "Lesson 38: example",
+     "titlePt": "Aula 38 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 683
+    },
+    {
+     "id": "ex-estatistica-39",
+     "videoId": "exn5fhF59xT",
+     "title": "Lesson 39: example",
+     "titlePt": "Aula 39 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 771
+    },
+    {
+     "id": "ex-estatistica-40",
+     "videoId": "ex7293e7pYd",
+     "title": "Lesson 40: example",
+     "titlePt": "Aula 40 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 678
+    },
+    {
+     "id": "ex-estatistica-41",
+     "videoId": "exgWSF80hNA",
+     "title": "Lesson 41: example",
+     "titlePt": "Aula 41 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 736
+    },
+    {
+     "id": "ex-estatistica-42",
+     "videoId": "exPFVFv0aX5",
+     "title": "Lesson 42: example",
+     "titlePt": "Aula 42 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 672
+    },
+    {
+     "id": "ex-estatistica-43",
+     "videoId": "extxuhxINxK",
+     "title": "Lesson 43: example",
+     "titlePt": "Aula 43 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 639
+    },
+    {
+     "id": "ex-estatistica-44",
+     "videoId": "ex1CxfMv9tt",
+     "title": "Lesson 44: example",
+     "titlePt": "Aula 44 de História e filosofia: módulo 3",
+     "section": "Parte 4",
+     "d": 680
+    }
+   ]
+  },
+  {
+   "id": "ex-dinheiro",
+   "title": "Dinheiro e economia: módulo 1",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@jangada",
+   "channelName": "Canal Jangada",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Dinheiro e economia",
+   "lessons": [
+    {
+     "id": "ex-dinheiro-1",
+     "videoId": "exUM80nCtAX",
+     "title": "Aula 1 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 584
+    },
+    {
+     "id": "ex-dinheiro-2",
+     "videoId": "exLhiHvl1RU",
+     "title": "Aula 2 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1144
+    },
+    {
+     "id": "ex-dinheiro-3",
+     "videoId": "exZGUsveRIu",
+     "title": "Aula 3 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 859
+    },
+    {
+     "id": "ex-dinheiro-4",
+     "videoId": "exqsDhpsx73",
+     "title": "Aula 4 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 606
+    },
+    {
+     "id": "ex-dinheiro-5",
+     "videoId": "exZcUwVuhdq",
+     "title": "Aula 5 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1164
+    },
+    {
+     "id": "ex-dinheiro-6",
+     "videoId": "exQrqTQmJo2",
+     "title": "Aula 6 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1308
+    },
+    {
+     "id": "ex-dinheiro-7",
+     "videoId": "exuep3gJgP6",
+     "title": "Aula 7 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 989
+    },
+    {
+     "id": "ex-dinheiro-8",
+     "videoId": "exKcVGMnaZ2",
+     "title": "Aula 8 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1217
+    },
+    {
+     "id": "ex-dinheiro-9",
+     "videoId": "exkGCpLPhDP",
+     "title": "Aula 9 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 821
+    },
+    {
+     "id": "ex-dinheiro-10",
+     "videoId": "exxHzZejBzE",
+     "title": "Aula 10 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 884
+    },
+    {
+     "id": "ex-dinheiro-11",
+     "videoId": "exaN48nZae7",
+     "title": "Aula 11 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 844
+    },
+    {
+     "id": "ex-dinheiro-12",
+     "videoId": "exSbJN4Y4EP",
+     "title": "Aula 12 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1296
+    },
+    {
+     "id": "ex-dinheiro-13",
+     "videoId": "exvagwYrNcx",
+     "title": "Aula 13 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1239
+    },
+    {
+     "id": "ex-dinheiro-14",
+     "videoId": "exXwW2EuMY0",
+     "title": "Aula 14 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1216
+    },
+    {
+     "id": "ex-dinheiro-15",
+     "videoId": "exb3CUVcIuP",
+     "title": "Aula 15 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1474
+    },
+    {
+     "id": "ex-dinheiro-16",
+     "videoId": "execoWQxBjy",
+     "title": "Aula 16 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 853
+    },
+    {
+     "id": "ex-dinheiro-17",
+     "videoId": "exwS8Mf1kXS",
+     "title": "Aula 17 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 978
+    },
+    {
+     "id": "ex-dinheiro-18",
+     "videoId": "ex3eUItl27Q",
+     "title": "Aula 18 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1302
+    },
+    {
+     "id": "ex-dinheiro-19",
+     "videoId": "ex5xLDjznp7",
+     "title": "Aula 19 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1415
+    },
+    {
+     "id": "ex-dinheiro-20",
+     "videoId": "ex71S4WP4NR",
+     "title": "Aula 20 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 995
+    },
+    {
+     "id": "ex-dinheiro-21",
+     "videoId": "ex2rtokSDEP",
+     "title": "Aula 21 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1431
+    },
+    {
+     "id": "ex-dinheiro-22",
+     "videoId": "exh6VdiP3xT",
+     "title": "Aula 22 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1695
+    },
+    {
+     "id": "ex-dinheiro-23",
+     "videoId": "exErDaTGkot",
+     "title": "Aula 23 de Dinheiro e economia: módulo 1",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1610
+    }
+   ]
+  },
+  {
+   "id": "ex-investimentos",
+   "title": "Dinheiro e economia: módulo 2",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@jangada",
+   "channelName": "Canal Jangada",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Dinheiro e economia",
+   "lessons": [
+    {
+     "id": "ex-investimentos-1",
+     "videoId": "excxJ7FVewj",
+     "title": "Aula 1 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1892
+    },
+    {
+     "id": "ex-investimentos-2",
+     "videoId": "exSlUC8U2By",
+     "title": "Aula 2 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 912
+    },
+    {
+     "id": "ex-investimentos-3",
+     "videoId": "exASMzJrBEx",
+     "title": "Aula 3 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 935
+    },
+    {
+     "id": "ex-investimentos-4",
+     "videoId": "exnYQOfxKAD",
+     "title": "Aula 4 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 904
+    },
+    {
+     "id": "ex-investimentos-5",
+     "videoId": "exozTGNKpFO",
+     "title": "Aula 5 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1684
+    },
+    {
+     "id": "ex-investimentos-6",
+     "videoId": "exsA4Oc27dF",
+     "title": "Aula 6 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 829
+    },
+    {
+     "id": "ex-investimentos-7",
+     "videoId": "exDD5Crbqez",
+     "title": "Aula 7 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 589
+    },
+    {
+     "id": "ex-investimentos-8",
+     "videoId": "exfADlx1aK1",
+     "title": "Aula 8 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1198
+    },
+    {
+     "id": "ex-investimentos-9",
+     "videoId": "exLYuhHO05W",
+     "title": "Aula 9 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1192
+    },
+    {
+     "id": "ex-investimentos-10",
+     "videoId": "exYv7tAWzxi",
+     "title": "Aula 10 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1402
+    },
+    {
+     "id": "ex-investimentos-11",
+     "videoId": "exGhTlvhcd8",
+     "title": "Aula 11 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1089
+    },
+    {
+     "id": "ex-investimentos-12",
+     "videoId": "exGdhYUBVCN",
+     "title": "Aula 12 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 774
+    },
+    {
+     "id": "ex-investimentos-13",
+     "videoId": "ex1n2uwc1tN",
+     "title": "Aula 13 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1031
+    },
+    {
+     "id": "ex-investimentos-14",
+     "videoId": "exfNgo6hpoK",
+     "title": "Aula 14 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 5288
+    },
+    {
+     "id": "ex-investimentos-15",
+     "videoId": "exRrXPyVLGJ",
+     "title": "Aula 15 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1090
+    },
+    {
+     "id": "ex-investimentos-16",
+     "videoId": "exzLzuDIhAF",
+     "title": "Aula 16 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1375
+    },
+    {
+     "id": "ex-investimentos-17",
+     "videoId": "exA1hQP1hdA",
+     "title": "Aula 17 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1338
+    },
+    {
+     "id": "ex-investimentos-18",
+     "videoId": "exAMalVwEqp",
+     "title": "Aula 18 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1288
+    },
+    {
+     "id": "ex-investimentos-19",
+     "videoId": "exqufgpTxdt",
+     "title": "Aula 19 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1596
+    },
+    {
+     "id": "ex-investimentos-20",
+     "videoId": "exbStope2hg",
+     "title": "Aula 20 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2023
+    },
+    {
+     "id": "ex-investimentos-21",
+     "videoId": "exmf0JACvSx",
+     "title": "Aula 21 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1174
+    },
+    {
+     "id": "ex-investimentos-22",
+     "videoId": "ex5bc9XUxJN",
+     "title": "Aula 22 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1091
+    },
+    {
+     "id": "ex-investimentos-23",
+     "videoId": "exekkUiQc8H",
+     "title": "Aula 23 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1467
+    },
+    {
+     "id": "ex-investimentos-24",
+     "videoId": "exvnY7Bnttj",
+     "title": "Aula 24 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1279
+    },
+    {
+     "id": "ex-investimentos-25",
+     "videoId": "exMxEgSEBtI",
+     "title": "Aula 25 de Dinheiro e economia: módulo 2",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 932
+    }
+   ]
+  },
+  {
+   "id": "ex-psicologia",
+   "title": "Dinheiro e economia: módulo 3",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@lagoa",
+   "channelName": "Canal Lagoa",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Dinheiro e economia",
+   "lessons": [
+    {
+     "id": "ex-psicologia-1",
+     "videoId": "exP3FdjSaHB",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Dinheiro e economia: módulo 3",
+     "section": "Parte 1",
+     "d": 479
+    },
+    {
+     "id": "ex-psicologia-2",
+     "videoId": "exXYF17qibZ",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Dinheiro e economia: módulo 3",
+     "section": "Parte 1",
+     "d": 435
+    },
+    {
+     "id": "ex-psicologia-3",
+     "videoId": "extymwwReQe",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Dinheiro e economia: módulo 3",
+     "section": "Parte 1",
+     "d": 455
+    },
+    {
+     "id": "ex-psicologia-4",
+     "videoId": "ex005tgrO90",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Dinheiro e economia: módulo 3",
+     "section": "Parte 1",
+     "d": 361
+    },
+    {
+     "id": "ex-psicologia-5",
+     "videoId": "exAeCWZzOxm",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Dinheiro e economia: módulo 3",
+     "section": "Parte 1",
+     "d": 323
+    },
+    {
+     "id": "ex-psicologia-6",
+     "videoId": "ex0fk5Kpnq3",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Dinheiro e economia: módulo 3",
+     "section": "Parte 1",
+     "d": 387
+    },
+    {
+     "id": "ex-psicologia-7",
+     "videoId": "ex14WRlFKjk",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Dinheiro e economia: módulo 3",
+     "section": "Parte 1",
+     "d": 288
+    },
+    {
+     "id": "ex-psicologia-8",
+     "videoId": "exHR0dYB3EB",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Dinheiro e economia: módulo 3",
+     "section": "Parte 1",
+     "d": 400
+    },
+    {
+     "id": "ex-psicologia-9",
+     "videoId": "exZxJ5KgV6Y",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 385
+    },
+    {
+     "id": "ex-psicologia-10",
+     "videoId": "ext8mjxmL1D",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 398
+    },
+    {
+     "id": "ex-psicologia-11",
+     "videoId": "exTcdG8kBLT",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 384
+    },
+    {
+     "id": "ex-psicologia-12",
+     "videoId": "ex9JTvLuxsj",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 297
+    },
+    {
+     "id": "ex-psicologia-13",
+     "videoId": "exuCJK5VZht",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 428
+    },
+    {
+     "id": "ex-psicologia-14",
+     "videoId": "exySuup6KVB",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 374
+    },
+    {
+     "id": "ex-psicologia-15",
+     "videoId": "exROvzUJAOG",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 573
+    },
+    {
+     "id": "ex-psicologia-16",
+     "videoId": "exlaxFcr7Oy",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 552
+    },
+    {
+     "id": "ex-psicologia-17",
+     "videoId": "exBEobxH5xX",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 516
+    },
+    {
+     "id": "ex-psicologia-18",
+     "videoId": "exaxhJZlTAu",
+     "title": "Lesson 18: example",
+     "titlePt": "Aula 18 de Dinheiro e economia: módulo 3",
+     "section": "Parte 2",
+     "d": 624
+    }
+   ]
+  },
+  {
+   "id": "ex-orcamento",
+   "title": "Dinheiro e economia: módulo 4",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@mirante",
+   "channelName": "Canal Mirante",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Dinheiro e economia",
+   "lessons": [
+    {
+     "id": "ex-orcamento-1",
+     "videoId": "exmF914Dqxx",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Dinheiro e economia: módulo 4",
+     "section": "Parte 1",
+     "d": 655
+    },
+    {
+     "id": "ex-orcamento-2",
+     "videoId": "ex8CDORxkxy",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Dinheiro e economia: módulo 4",
+     "section": "Parte 1",
+     "d": 688
+    },
+    {
+     "id": "ex-orcamento-3",
+     "videoId": "ex2ydXWno4M",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Dinheiro e economia: módulo 4",
+     "section": "Parte 1",
+     "d": 725
+    },
+    {
+     "id": "ex-orcamento-4",
+     "videoId": "exqmJ9K8j6b",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Dinheiro e economia: módulo 4",
+     "section": "Parte 1",
+     "d": 659
+    },
+    {
+     "id": "ex-orcamento-5",
+     "videoId": "exxGkgmjTxH",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Dinheiro e economia: módulo 4",
+     "section": "Parte 1",
+     "d": 552
+    },
+    {
+     "id": "ex-orcamento-6",
+     "videoId": "exOGdrrmIAC",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Dinheiro e economia: módulo 4",
+     "section": "Parte 2",
+     "d": 725
+    },
+    {
+     "id": "ex-orcamento-7",
+     "videoId": "ex8AQOSAaRk",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Dinheiro e economia: módulo 4",
+     "section": "Parte 2",
+     "d": 679
+    },
+    {
+     "id": "ex-orcamento-8",
+     "videoId": "exVQjnqxMZu",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Dinheiro e economia: módulo 4",
+     "section": "Parte 2",
+     "d": 658
+    },
+    {
+     "id": "ex-orcamento-9",
+     "videoId": "exLHCxO50JM",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Dinheiro e economia: módulo 4",
+     "section": "Parte 2",
+     "d": 705
+    },
+    {
+     "id": "ex-orcamento-10",
+     "videoId": "ex3ADxPxLoK",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Dinheiro e economia: módulo 4",
+     "section": "Parte 2",
+     "d": 537
+    },
+    {
+     "id": "ex-orcamento-11",
+     "videoId": "ex9x6xLKHbE",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Dinheiro e economia: módulo 4",
+     "section": "Parte 3",
+     "d": 649
+    },
+    {
+     "id": "ex-orcamento-12",
+     "videoId": "exWjx2MPB2D",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Dinheiro e economia: módulo 4",
+     "section": "Parte 3",
+     "d": 553
+    },
+    {
+     "id": "ex-orcamento-13",
+     "videoId": "exgV5jxTxpU",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Dinheiro e economia: módulo 4",
+     "section": "Parte 3",
+     "d": 296
+    },
+    {
+     "id": "ex-orcamento-14",
+     "videoId": "exJNPoy9Axf",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Dinheiro e economia: módulo 4",
+     "section": "Parte 3",
+     "d": 362
+    },
+    {
+     "id": "ex-orcamento-15",
+     "videoId": "ex1PfkLUCTQ",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de Dinheiro e economia: módulo 4",
+     "section": "Parte 3",
+     "d": 444
+    }
+   ]
+  },
+  {
+   "id": "ex-economia",
+   "title": "Dinheiro e economia: módulo 5",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@ipe",
+   "channelName": "Canal Ipê",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Dinheiro e economia",
+   "lessons": [
+    {
+     "id": "ex-economia-1",
+     "videoId": "excoKQO5PPj",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Dinheiro e economia: módulo 5",
+     "section": "Parte 1",
+     "d": 729
+    },
+    {
+     "id": "ex-economia-2",
+     "videoId": "exjEOofy410",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Dinheiro e economia: módulo 5",
+     "section": "Parte 1",
+     "d": 544
+    },
+    {
+     "id": "ex-economia-3",
+     "videoId": "exYoFLrEAsx",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Dinheiro e economia: módulo 5",
+     "section": "Parte 1",
+     "d": 618
+    },
+    {
+     "id": "ex-economia-4",
+     "videoId": "exs7Y7vSicI",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Dinheiro e economia: módulo 5",
+     "section": "Parte 1",
+     "d": 622
+    },
+    {
+     "id": "ex-economia-5",
+     "videoId": "exAvFL7UsEL",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Dinheiro e economia: módulo 5",
+     "section": "Parte 1",
+     "d": 823
+    },
+    {
+     "id": "ex-economia-6",
+     "videoId": "exRSjRn7gRl",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Dinheiro e economia: módulo 5",
+     "section": "Parte 1",
+     "d": 531
+    },
+    {
+     "id": "ex-economia-7",
+     "videoId": "exaRIe1ryyk",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Dinheiro e economia: módulo 5",
+     "section": "Parte 2",
+     "d": 625
+    },
+    {
+     "id": "ex-economia-8",
+     "videoId": "exiYcCaalXc",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Dinheiro e economia: módulo 5",
+     "section": "Parte 2",
+     "d": 714
+    },
+    {
+     "id": "ex-economia-9",
+     "videoId": "exeVUzKnfNi",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Dinheiro e economia: módulo 5",
+     "section": "Parte 2",
+     "d": 451
+    },
+    {
+     "id": "ex-economia-10",
+     "videoId": "exrXW0EKzWO",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Dinheiro e economia: módulo 5",
+     "section": "Parte 2",
+     "d": 565
+    },
+    {
+     "id": "ex-economia-11",
+     "videoId": "exLnYsTYkod",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Dinheiro e economia: módulo 5",
+     "section": "Parte 2",
+     "d": 636
+    },
+    {
+     "id": "ex-economia-12",
+     "videoId": "exd9Y27x611",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Dinheiro e economia: módulo 5",
+     "section": "Parte 2",
+     "d": 685
+    },
+    {
+     "id": "ex-economia-13",
+     "videoId": "exVyiIoGUjZ",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Dinheiro e economia: módulo 5",
+     "section": "Parte 2",
+     "d": 594
+    },
+    {
+     "id": "ex-economia-14",
+     "videoId": "exxIq5ZqJFf",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Dinheiro e economia: módulo 5",
+     "section": "Parte 3",
+     "d": 605
+    },
+    {
+     "id": "ex-economia-15",
+     "videoId": "exnGks8Q624",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de Dinheiro e economia: módulo 5",
+     "section": "Parte 3",
+     "d": 611
+    },
+    {
+     "id": "ex-economia-16",
+     "videoId": "exfakyrGq9n",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de Dinheiro e economia: módulo 5",
+     "section": "Parte 3",
+     "d": 542
+    },
+    {
+     "id": "ex-economia-17",
+     "videoId": "exnRRLlfswJ",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de Dinheiro e economia: módulo 5",
+     "section": "Parte 3",
+     "d": 616
+    },
+    {
+     "id": "ex-economia-18",
+     "videoId": "exSyIExCxRa",
+     "title": "Lesson 18: example",
+     "titlePt": "Aula 18 de Dinheiro e economia: módulo 5",
+     "section": "Parte 4",
+     "d": 693
+    },
+    {
+     "id": "ex-economia-19",
+     "videoId": "ex6PEHqxx2c",
+     "title": "Lesson 19: example",
+     "titlePt": "Aula 19 de Dinheiro e economia: módulo 5",
+     "section": "Parte 4",
+     "d": 661
+    },
+    {
+     "id": "ex-economia-20",
+     "videoId": "exX0HiGHx67",
+     "title": "Lesson 20: example",
+     "titlePt": "Aula 20 de Dinheiro e economia: módulo 5",
+     "section": "Parte 4",
+     "d": 615
+    },
+    {
+     "id": "ex-economia-21",
+     "videoId": "exixV7sVvxq",
+     "title": "Lesson 21: example",
+     "titlePt": "Aula 21 de Dinheiro e economia: módulo 5",
+     "section": "Parte 4",
+     "d": 732
+    },
+    {
+     "id": "ex-economia-22",
+     "videoId": "ex8fSRe4WDi",
+     "title": "Lesson 22: example",
+     "titlePt": "Aula 22 de Dinheiro e economia: módulo 5",
+     "section": "Parte 4",
+     "d": 503
+    },
+    {
+     "id": "ex-economia-23",
+     "videoId": "exDkTWRLbSH",
+     "title": "Lesson 23: example",
+     "titlePt": "Aula 23 de Dinheiro e economia: módulo 5",
+     "section": "Parte 4",
+     "d": 626
+    },
+    {
+     "id": "ex-economia-24",
+     "videoId": "exM5GgeQYbS",
+     "title": "Lesson 24: example",
+     "titlePt": "Aula 24 de Dinheiro e economia: módulo 5",
+     "section": "Parte 4",
+     "d": 670
+    },
+    {
+     "id": "ex-economia-25",
+     "videoId": "exksZEbb93H",
+     "title": "Lesson 25: example",
+     "titlePt": "Aula 25 de Dinheiro e economia: módulo 5",
+     "section": "Parte 4",
+     "d": 617
+    },
+    {
+     "id": "ex-economia-26",
+     "videoId": "extsYiUpiwf",
+     "title": "Lesson 26: example",
+     "titlePt": "Aula 26 de Dinheiro e economia: módulo 5",
+     "section": "Parte 4",
+     "d": 596
+    },
+    {
+     "id": "ex-economia-27",
+     "videoId": "exJwJ6hi3tW",
+     "title": "Lesson 27: example",
+     "titlePt": "Aula 27 de Dinheiro e economia: módulo 5",
+     "section": "Parte 5",
+     "d": 634
+    },
+    {
+     "id": "ex-economia-28",
+     "videoId": "exXku5FQ2AP",
+     "title": "Lesson 28: example",
+     "titlePt": "Aula 28 de Dinheiro e economia: módulo 5",
+     "section": "Parte 5",
+     "d": 638
+    },
+    {
+     "id": "ex-economia-29",
+     "videoId": "exSKxGAKqG9",
+     "title": "Lesson 29: example",
+     "titlePt": "Aula 29 de Dinheiro e economia: módulo 5",
+     "section": "Parte 5",
+     "d": 626
+    },
+    {
+     "id": "ex-economia-30",
+     "videoId": "exDuRxEpoJp",
+     "title": "Lesson 30: example",
+     "titlePt": "Aula 30 de Dinheiro e economia: módulo 5",
+     "section": "Parte 5",
+     "d": 753
+    },
+    {
+     "id": "ex-economia-31",
+     "videoId": "exyq4CbNo6R",
+     "title": "Lesson 31: example",
+     "titlePt": "Aula 31 de Dinheiro e economia: módulo 5",
+     "section": "Parte 5",
+     "d": 749
+    },
+    {
+     "id": "ex-economia-32",
+     "videoId": "exSfJ14GrNq",
+     "title": "Lesson 32: example",
+     "titlePt": "Aula 32 de Dinheiro e economia: módulo 5",
+     "section": "Parte 5",
+     "d": 542
+    },
+    {
+     "id": "ex-economia-33",
+     "videoId": "exf3qGWOGlN",
+     "title": "Lesson 33: example",
+     "titlePt": "Aula 33 de Dinheiro e economia: módulo 5",
+     "section": "Parte 5",
+     "d": 681
+    },
+    {
+     "id": "ex-economia-34",
+     "videoId": "exufx8R9eIz",
+     "title": "Lesson 34: example",
+     "titlePt": "Aula 34 de Dinheiro e economia: módulo 5",
+     "section": "Parte 5",
+     "d": 717
+    },
+    {
+     "id": "ex-economia-35",
+     "videoId": "exjdaY46cL6",
+     "title": "Lesson 35: example",
+     "titlePt": "Aula 35 de Dinheiro e economia: módulo 5",
+     "section": "Parte 5",
+     "d": 626
+    }
+   ]
+  },
+  {
+   "id": "ex-filosofia",
+   "title": "História e filosofia: módulo 4",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@ipe",
+   "channelName": "Canal Ipê",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "História e filosofia",
+   "lessons": [
+    {
+     "id": "ex-filosofia-1",
+     "videoId": "ex2geWCe7AO",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de História e filosofia: módulo 4",
+     "section": "Parte 1",
+     "d": 635
+    },
+    {
+     "id": "ex-filosofia-2",
+     "videoId": "exUl8Eapapv",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de História e filosofia: módulo 4",
+     "section": "Parte 1",
+     "d": 583
+    },
+    {
+     "id": "ex-filosofia-3",
+     "videoId": "exz7XxC0pyi",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de História e filosofia: módulo 4",
+     "section": "Parte 1",
+     "d": 618
+    },
+    {
+     "id": "ex-filosofia-4",
+     "videoId": "exxrrXlc0Sl",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de História e filosofia: módulo 4",
+     "section": "Parte 2",
+     "d": 543
+    },
+    {
+     "id": "ex-filosofia-5",
+     "videoId": "exO5cSjickG",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de História e filosofia: módulo 4",
+     "section": "Parte 2",
+     "d": 601
+    },
+    {
+     "id": "ex-filosofia-6",
+     "videoId": "exPX73dQV4z",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de História e filosofia: módulo 4",
+     "section": "Parte 2",
+     "d": 592
+    },
+    {
+     "id": "ex-filosofia-7",
+     "videoId": "exofYNE8GxH",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de História e filosofia: módulo 4",
+     "section": "Parte 2",
+     "d": 612
+    },
+    {
+     "id": "ex-filosofia-8",
+     "videoId": "exOBME8MRpA",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de História e filosofia: módulo 4",
+     "section": "Parte 2",
+     "d": 537
+    },
+    {
+     "id": "ex-filosofia-9",
+     "videoId": "exCjMk0zfRC",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de História e filosofia: módulo 4",
+     "section": "Parte 2",
+     "d": 587
+    },
+    {
+     "id": "ex-filosofia-10",
+     "videoId": "ext9Jbkzr7q",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de História e filosofia: módulo 4",
+     "section": "Parte 3",
+     "d": 553
+    },
+    {
+     "id": "ex-filosofia-11",
+     "videoId": "exZwfp9IoOT",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de História e filosofia: módulo 4",
+     "section": "Parte 3",
+     "d": 626
+    },
+    {
+     "id": "ex-filosofia-12",
+     "videoId": "exxaVH3Gx8s",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de História e filosofia: módulo 4",
+     "section": "Parte 3",
+     "d": 574
+    },
+    {
+     "id": "ex-filosofia-13",
+     "videoId": "exTmfDPCx4C",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de História e filosofia: módulo 4",
+     "section": "Parte 3",
+     "d": 632
+    },
+    {
+     "id": "ex-filosofia-14",
+     "videoId": "ex09rDR0KNC",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de História e filosofia: módulo 4",
+     "section": "Parte 3",
+     "d": 604
+    },
+    {
+     "id": "ex-filosofia-15",
+     "videoId": "ex4V4woCDWJ",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de História e filosofia: módulo 4",
+     "section": "Parte 3",
+     "d": 553
+    },
+    {
+     "id": "ex-filosofia-16",
+     "videoId": "exF6zdmeJar",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 534
+    },
+    {
+     "id": "ex-filosofia-17",
+     "videoId": "exxNPE23E3x",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 541
+    },
+    {
+     "id": "ex-filosofia-18",
+     "videoId": "ex9NAPUz8Wk",
+     "title": "Lesson 18: example",
+     "titlePt": "Aula 18 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 549
+    },
+    {
+     "id": "ex-filosofia-19",
+     "videoId": "ex72MWB1khM",
+     "title": "Lesson 19: example",
+     "titlePt": "Aula 19 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 513
+    },
+    {
+     "id": "ex-filosofia-20",
+     "videoId": "exHujxrg1Mm",
+     "title": "Lesson 20: example",
+     "titlePt": "Aula 20 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 584
+    },
+    {
+     "id": "ex-filosofia-21",
+     "videoId": "exjPJnQZKbZ",
+     "title": "Lesson 21: example",
+     "titlePt": "Aula 21 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 554
+    },
+    {
+     "id": "ex-filosofia-22",
+     "videoId": "exM6opOKMA3",
+     "title": "Lesson 22: example",
+     "titlePt": "Aula 22 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 547
+    },
+    {
+     "id": "ex-filosofia-23",
+     "videoId": "exkhqxItplU",
+     "title": "Lesson 23: example",
+     "titlePt": "Aula 23 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 566
+    },
+    {
+     "id": "ex-filosofia-24",
+     "videoId": "exm6Ohog5Zt",
+     "title": "Lesson 24: example",
+     "titlePt": "Aula 24 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 626
+    },
+    {
+     "id": "ex-filosofia-25",
+     "videoId": "exSfL9gHpNw",
+     "title": "Lesson 25: example",
+     "titlePt": "Aula 25 de História e filosofia: módulo 4",
+     "section": "Parte 4",
+     "d": 535
+    },
+    {
+     "id": "ex-filosofia-26",
+     "videoId": "exxHpzFdZdJ",
+     "title": "Lesson 26: example",
+     "titlePt": "Aula 26 de História e filosofia: módulo 4",
+     "section": "Parte 5",
+     "d": 572
+    },
+    {
+     "id": "ex-filosofia-27",
+     "videoId": "exxp8yk53Ox",
+     "title": "Lesson 27: example",
+     "titlePt": "Aula 27 de História e filosofia: módulo 4",
+     "section": "Parte 5",
+     "d": 551
+    },
+    {
+     "id": "ex-filosofia-28",
+     "videoId": "exvtXtf3oxu",
+     "title": "Lesson 28: example",
+     "titlePt": "Aula 28 de História e filosofia: módulo 4",
+     "section": "Parte 5",
+     "d": 646
+    },
+    {
+     "id": "ex-filosofia-29",
+     "videoId": "exwprk0WAQv",
+     "title": "Lesson 29: example",
+     "titlePt": "Aula 29 de História e filosofia: módulo 4",
+     "section": "Parte 5",
+     "d": 561
+    },
+    {
+     "id": "ex-filosofia-30",
+     "videoId": "exbXiC1gwQ3",
+     "title": "Lesson 30: example",
+     "titlePt": "Aula 30 de História e filosofia: módulo 4",
+     "section": "Parte 5",
+     "d": 566
+    },
+    {
+     "id": "ex-filosofia-31",
+     "videoId": "exnxxTGnxyL",
+     "title": "Lesson 31: example",
+     "titlePt": "Aula 31 de História e filosofia: módulo 4",
+     "section": "Parte 5",
+     "d": 638
+    },
+    {
+     "id": "ex-filosofia-32",
+     "videoId": "exVrnDsUzox",
+     "title": "Lesson 32: example",
+     "titlePt": "Aula 32 de História e filosofia: módulo 4",
+     "section": "Parte 6",
+     "d": 574
+    },
+    {
+     "id": "ex-filosofia-33",
+     "videoId": "exosBpcLfes",
+     "title": "Lesson 33: example",
+     "titlePt": "Aula 33 de História e filosofia: módulo 4",
+     "section": "Parte 6",
+     "d": 542
+    },
+    {
+     "id": "ex-filosofia-34",
+     "videoId": "exzJWu5mJNc",
+     "title": "Lesson 34: example",
+     "titlePt": "Aula 34 de História e filosofia: módulo 4",
+     "section": "Parte 6",
+     "d": 579
+    },
+    {
+     "id": "ex-filosofia-35",
+     "videoId": "exfwWUNgxxF",
+     "title": "Lesson 35: example",
+     "titlePt": "Aula 35 de História e filosofia: módulo 4",
+     "section": "Parte 6",
+     "d": 627
+    },
+    {
+     "id": "ex-filosofia-36",
+     "videoId": "exjGlY8lCkm",
+     "title": "Lesson 36: example",
+     "titlePt": "Aula 36 de História e filosofia: módulo 4",
+     "section": "Parte 6",
+     "d": 601
+    },
+    {
+     "id": "ex-filosofia-37",
+     "videoId": "expn2kmm5cp",
+     "title": "Lesson 37: example",
+     "titlePt": "Aula 37 de História e filosofia: módulo 4",
+     "section": "Parte 6",
+     "d": 571
+    },
+    {
+     "id": "ex-filosofia-38",
+     "videoId": "exOiOHXQhyk",
+     "title": "Lesson 38: example",
+     "titlePt": "Aula 38 de História e filosofia: módulo 4",
+     "section": "Parte 6",
+     "d": 562
+    },
+    {
+     "id": "ex-filosofia-39",
+     "videoId": "exwsKXxSkXl",
+     "title": "Lesson 39: example",
+     "titlePt": "Aula 39 de História e filosofia: módulo 4",
+     "section": "Parte 6",
+     "d": 586
+    },
+    {
+     "id": "ex-filosofia-40",
+     "videoId": "exJgsLTxwbV",
+     "title": "Lesson 40: example",
+     "titlePt": "Aula 40 de História e filosofia: módulo 4",
+     "section": "Parte 7",
+     "d": 615
+    },
+    {
+     "id": "ex-filosofia-41",
+     "videoId": "exapoB9Qxz3",
+     "title": "Lesson 41: example",
+     "titlePt": "Aula 41 de História e filosofia: módulo 4",
+     "section": "Parte 7",
+     "d": 547
+    },
+    {
+     "id": "ex-filosofia-42",
+     "videoId": "exmfuUWGgM2",
+     "title": "Lesson 42: example",
+     "titlePt": "Aula 42 de História e filosofia: módulo 4",
+     "section": "Parte 7",
+     "d": 587
+    },
+    {
+     "id": "ex-filosofia-43",
+     "videoId": "ex1au0sK2KA",
+     "title": "Lesson 43: example",
+     "titlePt": "Aula 43 de História e filosofia: módulo 4",
+     "section": "Parte 7",
+     "d": 563
+    },
+    {
+     "id": "ex-filosofia-44",
+     "videoId": "exKcqm9ss3m",
+     "title": "Lesson 44: example",
+     "titlePt": "Aula 44 de História e filosofia: módulo 4",
+     "section": "Parte 7",
+     "d": 534
+    },
+    {
+     "id": "ex-filosofia-45",
+     "videoId": "exnCgC0mJYk",
+     "title": "Lesson 45: example",
+     "titlePt": "Aula 45 de História e filosofia: módulo 4",
+     "section": "Parte 7",
+     "d": 594
+    },
+    {
+     "id": "ex-filosofia-46",
+     "videoId": "ex6xxLHjUw0",
+     "title": "Lesson 46: example",
+     "titlePt": "Aula 46 de História e filosofia: módulo 4",
+     "section": "Parte 7",
+     "d": 558
+    }
+   ]
+  },
+  {
+   "id": "ex-mat-contas",
+   "title": "Matemática do zero: módulo 1",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@nascente",
+   "channelName": "Canal Nascente",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Matemática do zero",
+   "lessons": [
+    {
+     "id": "ex-mat-contas-1",
+     "videoId": "ex90EEd8ZZv",
+     "title": "Aula 1 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1280
+    },
+    {
+     "id": "ex-mat-contas-2",
+     "videoId": "exSkQ0xnN6B",
+     "title": "Aula 2 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1020
+    },
+    {
+     "id": "ex-mat-contas-3",
+     "videoId": "ex7FZSToTJy",
+     "title": "Aula 3 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1047
+    },
+    {
+     "id": "ex-mat-contas-4",
+     "videoId": "exsU9YuVqJj",
+     "title": "Aula 4 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 639
+    },
+    {
+     "id": "ex-mat-contas-5",
+     "videoId": "exYqpON85sg",
+     "title": "Aula 5 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 767
+    },
+    {
+     "id": "ex-mat-contas-6",
+     "videoId": "exxtkImyjDN",
+     "title": "Aula 6 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 975
+    },
+    {
+     "id": "ex-mat-contas-7",
+     "videoId": "exGg2chrkPT",
+     "title": "Aula 7 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1470
+    },
+    {
+     "id": "ex-mat-contas-8",
+     "videoId": "exI6se8Tc6M",
+     "title": "Aula 8 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 2578
+    },
+    {
+     "id": "ex-mat-contas-9",
+     "videoId": "exWmvUnd1Up",
+     "title": "Aula 9 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1324
+    },
+    {
+     "id": "ex-mat-contas-10",
+     "videoId": "exwqM6z9YOn",
+     "title": "Aula 10 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 990
+    },
+    {
+     "id": "ex-mat-contas-11",
+     "videoId": "exqAtXAKpR6",
+     "title": "Aula 11 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 88
+    },
+    {
+     "id": "ex-mat-contas-12",
+     "videoId": "exXEUZLX9o4",
+     "title": "Aula 12 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 78
+    },
+    {
+     "id": "ex-mat-contas-13",
+     "videoId": "ex5JSOW5zrE",
+     "title": "Aula 13 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1066
+    },
+    {
+     "id": "ex-mat-contas-14",
+     "videoId": "exuuKuZBCBy",
+     "title": "Aula 14 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 467
+    },
+    {
+     "id": "ex-mat-contas-15",
+     "videoId": "ex7pSOWnt9w",
+     "title": "Aula 15 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 479
+    },
+    {
+     "id": "ex-mat-contas-16",
+     "videoId": "exwlkWxKmOG",
+     "title": "Aula 16 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 696
+    },
+    {
+     "id": "ex-mat-contas-17",
+     "videoId": "exHoNrL1kHN",
+     "title": "Aula 17 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1014
+    },
+    {
+     "id": "ex-mat-contas-18",
+     "videoId": "exscY5PdVBO",
+     "title": "Aula 18 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1055
+    },
+    {
+     "id": "ex-mat-contas-19",
+     "videoId": "exHlH91Xnlx",
+     "title": "Aula 19 de Matemática do zero: módulo 1",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 488
+    }
+   ]
+  },
+  {
+   "id": "ex-mat-fracoes",
+   "title": "Matemática do zero: módulo 2",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@orvalho",
+   "channelName": "Canal Orvalho",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Matemática do zero",
+   "lessons": [
+    {
+     "id": "ex-mat-fracoes-1",
+     "videoId": "exz0iSsBx8f",
+     "title": "Aula 1 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1038
+    },
+    {
+     "id": "ex-mat-fracoes-2",
+     "videoId": "ex0AAEYrxwz",
+     "title": "Aula 2 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1459
+    },
+    {
+     "id": "ex-mat-fracoes-3",
+     "videoId": "exv5u2WoQmN",
+     "title": "Aula 3 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1376
+    },
+    {
+     "id": "ex-mat-fracoes-4",
+     "videoId": "exJCJxkxTAl",
+     "title": "Aula 4 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1492
+    },
+    {
+     "id": "ex-mat-fracoes-5",
+     "videoId": "exItIqde9de",
+     "title": "Aula 5 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 982
+    },
+    {
+     "id": "ex-mat-fracoes-6",
+     "videoId": "exDCMIE525L",
+     "title": "Aula 6 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1031
+    },
+    {
+     "id": "ex-mat-fracoes-7",
+     "videoId": "exNjtgq9bcO",
+     "title": "Aula 7 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1386
+    },
+    {
+     "id": "ex-mat-fracoes-8",
+     "videoId": "exPWjgM0Pf2",
+     "title": "Aula 8 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1677
+    },
+    {
+     "id": "ex-mat-fracoes-9",
+     "videoId": "exZ7ykRxmKD",
+     "title": "Aula 9 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1041
+    },
+    {
+     "id": "ex-mat-fracoes-10",
+     "videoId": "exSqbn6BPQR",
+     "title": "Aula 10 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1478
+    },
+    {
+     "id": "ex-mat-fracoes-11",
+     "videoId": "exxb0I0HiY4",
+     "title": "Aula 11 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1364
+    },
+    {
+     "id": "ex-mat-fracoes-12",
+     "videoId": "exztcZhVPnV",
+     "title": "Aula 12 de Matemática do zero: módulo 2",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1352
+    }
+   ]
+  },
+  {
+   "id": "ex-mat-dinheiro",
+   "title": "Matemática do zero: módulo 3",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@pomar",
+   "channelName": "Canal Pomar",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Matemática do zero",
+   "lessons": [
+    {
+     "id": "ex-mat-dinheiro-1",
+     "videoId": "exP5hL7bIYk",
+     "title": "Aula 1 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1030
+    },
+    {
+     "id": "ex-mat-dinheiro-2",
+     "videoId": "exl6xLwkeRn",
+     "title": "Aula 2 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1876
+    },
+    {
+     "id": "ex-mat-dinheiro-3",
+     "videoId": "exeo9NHzpWx",
+     "title": "Aula 3 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 263
+    },
+    {
+     "id": "ex-mat-dinheiro-4",
+     "videoId": "exf4B8VbTHW",
+     "title": "Aula 4 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 762
+    },
+    {
+     "id": "ex-mat-dinheiro-5",
+     "videoId": "exxqs3xY9zv",
+     "title": "Aula 5 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 822
+    },
+    {
+     "id": "ex-mat-dinheiro-6",
+     "videoId": "exuyWB2k4Wx",
+     "title": "Aula 6 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1051
+    },
+    {
+     "id": "ex-mat-dinheiro-7",
+     "videoId": "exkGTdOy3iz",
+     "title": "Aula 7 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1928
+    },
+    {
+     "id": "ex-mat-dinheiro-8",
+     "videoId": "exA1nQeDywh",
+     "title": "Aula 8 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 690
+    },
+    {
+     "id": "ex-mat-dinheiro-9",
+     "videoId": "exDCym3O7GV",
+     "title": "Aula 9 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1372
+    },
+    {
+     "id": "ex-mat-dinheiro-10",
+     "videoId": "exLYy1NKDpU",
+     "title": "Aula 10 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1056
+    },
+    {
+     "id": "ex-mat-dinheiro-11",
+     "videoId": "ext6QhiSFFm",
+     "title": "Aula 11 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1969
+    },
+    {
+     "id": "ex-mat-dinheiro-12",
+     "videoId": "exfTo1YxUCt",
+     "title": "Aula 12 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 917
+    },
+    {
+     "id": "ex-mat-dinheiro-13",
+     "videoId": "exnwIoWW5Fx",
+     "title": "Aula 13 de Matemática do zero: módulo 3",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 685
+    }
+   ]
+  },
+  {
+   "id": "ex-mat-medidas",
+   "title": "Matemática do zero: módulo 4",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@pomar",
+   "channelName": "Canal Pomar",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Matemática do zero",
+   "lessons": [
+    {
+     "id": "ex-mat-medidas-1",
+     "videoId": "exIrI5pXNJe",
+     "title": "Aula 1 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1979
+    },
+    {
+     "id": "ex-mat-medidas-2",
+     "videoId": "exeXikniTjx",
+     "title": "Aula 2 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 855
+    },
+    {
+     "id": "ex-mat-medidas-3",
+     "videoId": "exKB22fL4s5",
+     "title": "Aula 3 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 908
+    },
+    {
+     "id": "ex-mat-medidas-4",
+     "videoId": "exthxXqbFKb",
+     "title": "Aula 4 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 992
+    },
+    {
+     "id": "ex-mat-medidas-5",
+     "videoId": "exIRtNOTPJR",
+     "title": "Aula 5 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1136
+    },
+    {
+     "id": "ex-mat-medidas-6",
+     "videoId": "exnTdbyl4Vk",
+     "title": "Aula 6 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1134
+    },
+    {
+     "id": "ex-mat-medidas-7",
+     "videoId": "exmds0xOTq1",
+     "title": "Aula 7 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 232
+    },
+    {
+     "id": "ex-mat-medidas-8",
+     "videoId": "ex4YVWjSASY",
+     "title": "Aula 8 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 543
+    },
+    {
+     "id": "ex-mat-medidas-9",
+     "videoId": "exTWBH5pPLP",
+     "title": "Aula 9 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 353
+    },
+    {
+     "id": "ex-mat-medidas-10",
+     "videoId": "exHbw6nE72x",
+     "title": "Aula 10 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 722
+    },
+    {
+     "id": "ex-mat-medidas-11",
+     "videoId": "exnyFIkMoJi",
+     "title": "Aula 11 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 613
+    },
+    {
+     "id": "ex-mat-medidas-12",
+     "videoId": "exR012Xjrxb",
+     "title": "Aula 12 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 602
+    },
+    {
+     "id": "ex-mat-medidas-13",
+     "videoId": "exBCWaQNlZB",
+     "title": "Aula 13 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1016
+    },
+    {
+     "id": "ex-mat-medidas-14",
+     "videoId": "exEVpJr4KH5",
+     "title": "Aula 14 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 970
+    },
+    {
+     "id": "ex-mat-medidas-15",
+     "videoId": "extlpS2hhIi",
+     "title": "Aula 15 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1313
+    },
+    {
+     "id": "ex-mat-medidas-16",
+     "videoId": "exzn3zYIxT7",
+     "title": "Aula 16 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1246
+    },
+    {
+     "id": "ex-mat-medidas-17",
+     "videoId": "exLx1urrPkx",
+     "title": "Aula 17 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 849
+    },
+    {
+     "id": "ex-mat-medidas-18",
+     "videoId": "exxeh4whu71",
+     "title": "Aula 18 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 754
+    },
+    {
+     "id": "ex-mat-medidas-19",
+     "videoId": "exZTKAYGkxp",
+     "title": "Aula 19 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 805
+    },
+    {
+     "id": "ex-mat-medidas-20",
+     "videoId": "exhfWIvAK2m",
+     "title": "Aula 20 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1037
+    },
+    {
+     "id": "ex-mat-medidas-21",
+     "videoId": "exaZyFDWZcb",
+     "title": "Aula 21 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 368
+    },
+    {
+     "id": "ex-mat-medidas-22",
+     "videoId": "exCanYgieES",
+     "title": "Aula 22 de Matemática do zero: módulo 4",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1762
+    }
+   ]
+  },
+  {
+   "id": "ex-mat-algebra",
+   "title": "Matemática do zero: módulo 5",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@orvalho",
+   "channelName": "Canal Orvalho",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Matemática do zero",
+   "lessons": [
+    {
+     "id": "ex-mat-algebra-1",
+     "videoId": "exatCNQxWuM",
+     "title": "Aula 1 de Matemática do zero: módulo 5",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1723
+    },
+    {
+     "id": "ex-mat-algebra-2",
+     "videoId": "exGLSN3H7F5",
+     "title": "Aula 2 de Matemática do zero: módulo 5",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1260
+    },
+    {
+     "id": "ex-mat-algebra-3",
+     "videoId": "exV51stxImv",
+     "title": "Aula 3 de Matemática do zero: módulo 5",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2059
+    },
+    {
+     "id": "ex-mat-algebra-4",
+     "videoId": "exmo0hlafK9",
+     "title": "Aula 4 de Matemática do zero: módulo 5",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 2229
+    },
+    {
+     "id": "ex-mat-algebra-5",
+     "videoId": "exzjxA5JtzS",
+     "title": "Aula 5 de Matemática do zero: módulo 5",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1172
+    },
+    {
+     "id": "ex-mat-algebra-6",
+     "videoId": "ex7kBWVY8m9",
+     "title": "Aula 6 de Matemática do zero: módulo 5",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1703
+    },
+    {
+     "id": "ex-mat-algebra-7",
+     "videoId": "exPQC7LXUcm",
+     "title": "Aula 7 de Matemática do zero: módulo 5",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1676
+    },
+    {
+     "id": "ex-mat-algebra-8",
+     "videoId": "exJld4DyKGZ",
+     "title": "Aula 8 de Matemática do zero: módulo 5",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 2070
+    },
+    {
+     "id": "ex-mat-algebra-9",
+     "videoId": "exW3QVZ4Fxs",
+     "title": "Aula 9 de Matemática do zero: módulo 5",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 996
+    }
+   ]
+  },
+  {
+   "id": "ex-mat-funcoes",
+   "title": "Matemática do zero: módulo 6",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@orvalho",
+   "channelName": "Canal Orvalho",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Matemática do zero",
+   "lessons": [
+    {
+     "id": "ex-mat-funcoes-1",
+     "videoId": "exUjGYD3dte",
+     "title": "Aula 1 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1663
+    },
+    {
+     "id": "ex-mat-funcoes-2",
+     "videoId": "exxEOVomSjd",
+     "title": "Aula 2 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1931
+    },
+    {
+     "id": "ex-mat-funcoes-3",
+     "videoId": "exaUCw2aERx",
+     "title": "Aula 3 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 655
+    },
+    {
+     "id": "ex-mat-funcoes-4",
+     "videoId": "exD9xDNa7QP",
+     "title": "Aula 4 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 717
+    },
+    {
+     "id": "ex-mat-funcoes-5",
+     "videoId": "exhDDiHAibe",
+     "title": "Aula 5 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 1130
+    },
+    {
+     "id": "ex-mat-funcoes-6",
+     "videoId": "exXV1V3EO5d",
+     "title": "Aula 6 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 770
+    },
+    {
+     "id": "ex-mat-funcoes-7",
+     "videoId": "exvQwuq06oM",
+     "title": "Aula 7 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1037
+    },
+    {
+     "id": "ex-mat-funcoes-8",
+     "videoId": "exuroU5TcyM",
+     "title": "Aula 8 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1570
+    },
+    {
+     "id": "ex-mat-funcoes-9",
+     "videoId": "ex1GUNt15ov",
+     "title": "Aula 9 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 1079
+    },
+    {
+     "id": "ex-mat-funcoes-10",
+     "videoId": "exDw3w1qa0x",
+     "title": "Aula 10 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 881
+    },
+    {
+     "id": "ex-mat-funcoes-11",
+     "videoId": "exiOt6Vf72i",
+     "title": "Aula 11 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 1664
+    },
+    {
+     "id": "ex-mat-funcoes-12",
+     "videoId": "exLb4IRXVSJ",
+     "title": "Aula 12 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 3",
+     "d": 2310
+    },
+    {
+     "id": "ex-mat-funcoes-13",
+     "videoId": "ex3fsIxS3Fz",
+     "title": "Aula 13 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 733
+    },
+    {
+     "id": "ex-mat-funcoes-14",
+     "videoId": "ex2GxY5YxA7",
+     "title": "Aula 14 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1519
+    },
+    {
+     "id": "ex-mat-funcoes-15",
+     "videoId": "exC6tQFl7an",
+     "title": "Aula 15 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1964
+    },
+    {
+     "id": "ex-mat-funcoes-16",
+     "videoId": "exHZLYtdxVc",
+     "title": "Aula 16 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1165
+    },
+    {
+     "id": "ex-mat-funcoes-17",
+     "videoId": "exyzEJBiTgn",
+     "title": "Aula 17 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 2022
+    },
+    {
+     "id": "ex-mat-funcoes-18",
+     "videoId": "exrE7NYTnSA",
+     "title": "Aula 18 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1728
+    },
+    {
+     "id": "ex-mat-funcoes-19",
+     "videoId": "ex73gxUhYTh",
+     "title": "Aula 19 de Matemática do zero: módulo 6",
+     "titlePt": "",
+     "section": "Parte 4",
+     "d": 1859
+    }
+   ]
+  },
+  {
+   "id": "ex-mat-probabilidade",
+   "title": "Matemática do zero: módulo 7",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "https://www.youtube.com/@quintal",
+   "channelName": "Canal Quintal",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Matemática do zero",
+   "lessons": [
+    {
+     "id": "ex-mat-probabilidade-1",
+     "videoId": "exHj1sWQlx6",
+     "title": "Aula 1 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 790
+    },
+    {
+     "id": "ex-mat-probabilidade-2",
+     "videoId": "ex89YytRWHd",
+     "title": "Aula 2 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 578
+    },
+    {
+     "id": "ex-mat-probabilidade-3",
+     "videoId": "exbE3Zd1dvQ",
+     "title": "Aula 3 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 596
+    },
+    {
+     "id": "ex-mat-probabilidade-4",
+     "videoId": "exhFtSS8PJD",
+     "title": "Aula 4 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 502
+    },
+    {
+     "id": "ex-mat-probabilidade-5",
+     "videoId": "exUfxVr64mB",
+     "title": "Aula 5 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 780
+    },
+    {
+     "id": "ex-mat-probabilidade-6",
+     "videoId": "exxxXOTw3dA",
+     "title": "Aula 6 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 769
+    },
+    {
+     "id": "ex-mat-probabilidade-7",
+     "videoId": "ex5FCA0wxJr",
+     "title": "Aula 7 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 524
+    },
+    {
+     "id": "ex-mat-probabilidade-8",
+     "videoId": "exxKx2wx29q",
+     "title": "Aula 8 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 661
+    },
+    {
+     "id": "ex-mat-probabilidade-9",
+     "videoId": "exvp1WYKbxL",
+     "title": "Aula 9 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 1",
+     "d": 624
+    },
+    {
+     "id": "ex-mat-probabilidade-10",
+     "videoId": "exvxBlIIkjX",
+     "title": "Aula 10 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 677
+    },
+    {
+     "id": "ex-mat-probabilidade-11",
+     "videoId": "exKZSJoSv8l",
+     "title": "Aula 11 de Matemática do zero: módulo 7",
+     "titlePt": "",
+     "section": "Parte 2",
+     "d": 539
+    }
+   ]
+  }
+ ]
+}

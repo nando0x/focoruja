@@ -1,0 +1,94 @@
+/* O botão é filho direto do cartão, fora dos links do YouTube. */
+:where(:is(ytd-video-renderer, ytd-rich-item-renderer, ytd-grid-video-renderer, ytd-compact-video-renderer, ytd-playlist-video-renderer, yt-lockup-view-model):has(> .ytk.ytk-qa)) {
+  position: relative;
+}
+.ytk.ytk-qa {
+  position: absolute;
+  inset: 8px auto auto 8px;
+  z-index: 5;
+  max-width: min(280px, 90%);
+  box-shadow: 0 1px 5px #0004;
+  opacity: 0;
+  pointer-events: none;
+}
+.ytk.ytk-qa span { overflow: hidden; text-overflow: ellipsis; }
+.ytk.ytk-qa-saved { background: var(--ytk-bg); color: var(--ytk-ok-ink); }
+:is(:hover, :focus-within) > .ytk.ytk-qa { opacity: 1; pointer-events: auto; }
+/* tela de toque não tem "passar o mouse": o botão fica sempre à vista */
+@media (hover: none) { .ytk.ytk-qa { opacity: 1; pointer-events: auto; } }
+.ytk.ytk-qa:focus-visible, .ytk.ytk-qa-menu button:focus-visible {
+  outline: 2px solid var(--ytk-accent-ink);
+  outline-offset: 2px;
+}
+.ytk.ytk-qa-menu {
+  position: fixed;
+  margin: 0;
+  width: min(340px, 100vw - 16px);
+  max-height: calc(100dvh - 16px);
+  padding: 0;
+  border: 1px solid var(--ytk-line);
+  border-radius: 16px;
+  background: var(--ytk-bg);
+  box-shadow: var(--ytk-shadow), 0 6px 35px #0002;
+  overscroll-behavior: contain;
+}
+.ytk.ytk-qa-menu::backdrop { background: #0002; }
+html[dark] .ytk.ytk-qa-menu { color-scheme: dark; }
+.ytk.ytk-qa-menu > * { display: grid; gap: 12px; padding: 14px; }
+.ytk .ytk-qa-head { display: flex; justify-content: space-between; align-items: center; font-size: 16px; }
+.ytk .ytk-qa-head strong { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.ytk.ytk-qa-menu form > p { margin-top: -4px; font-size: 13.5px; }
+.ytk .ytk-qa-list {
+  max-height: min(330px, 48dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ytk-control) transparent;
+}
+.ytk .ytk-qa-list section + section { margin-top: 10px; }
+.ytk .ytk-qa-list h3 { padding: 4px 8px; font-size: 12px; font-weight: 600; color: var(--ytk-muted); }
+.ytk .ytk-qa-choice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--ytk-text);
+  border-radius: 8px;
+  padding: 9px 8px;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.ytk .ytk-qa-choice:hover, .ytk .ytk-qa-choice:focus-visible { background: var(--ytk-accent-soft); }
+.ytk .ytk-qa-choice:focus-visible { outline-offset: -2px; }
+.ytk .ytk-qa-choice svg { color: var(--ytk-ok-ink); }
+.ytk.ytk-qa-notice, .ytk.ytk-qa-playlist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.ytk.ytk-qa-notice {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 10002;
+  padding: 12px 16px;
+  max-width: min(460px, 100vw - 40px);
+  background: var(--ytk-text);
+  color: var(--ytk-bg);
+  border-radius: var(--ytk-radius);
+  box-shadow: var(--ytk-shadow);
+}
+.ytk.ytk-qa-notice span { flex: 1; overflow-wrap: anywhere; }
+.ytk.ytk-qa-playlist { margin-block: 10px; }
+html.ytk-study ytd-watch-metadata .ytk.ytk-qa-playlist { justify-content: center; }
+.ytk.ytk-qa-playlist a.ytk-btn { color: var(--ytk-accent-text); }
+.ytk .ytk-qa-warning { color: var(--ytk-warn); }
+/* O cabeçalho da playlist é sempre escuro, também no tema claro. */
+.ytk.ytk-qa-playlist[data-path="/playlist"] { color: #fff; }
+.ytk.ytk-qa-playlist[data-path="/playlist"] .ytk-qa-warning { color: #ffd2cc; }

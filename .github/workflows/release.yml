@@ -1,0 +1,21 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: npm run check
+      # Falha se a tag não bater com o manifest ou se o CHANGELOG não tiver a versão.
+      - run: node scripts/empacotar.mjs --tag "$GITHUB_REF_NAME" --notas "$RUNNER_TEMP/notas.md"
+      - run: gh release create "$GITHUB_REF_NAME" dist/focoruja-*.zip --verify-tag --title "Focoruja ${GITHUB_REF_NAME#v}" --notes-file "$RUNNER_TEMP/notas.md"
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,37 @@
+{
+  "name": "focoruja",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Extensão de navegador para estudar pelo YouTube sem se perder no YouTube",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/nando0x/focoruja",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nando0x/focoruja.git"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check.mjs",
+    "empacotar": "node scripts/empacotar.mjs",
+    "e2e": "node tests/e2e/auto-reload.mjs",
+    "e2e:velocidade": "node tests/e2e/velocidade.mjs",
+    "e2e:atalhos": "node tests/e2e/atalhos.mjs",
+    "e2e:legenda": "node tests/e2e/legenda.mjs",
+    "e2e:foco": "node tests/e2e/foco.mjs",
+    "e2e:canais": "node tests/e2e/canais.mjs",
+    "e2e:quickadd": "node tests/e2e/quickadd.mjs",
+    "e2e:sprint": "node tests/e2e/sprint.mjs",
+    "e2e:sequencia": "node tests/e2e/sequencia.mjs",
+    "e2e:semana": "node tests/e2e/semana.mjs",
+    "e2e:estudo": "node tests/e2e/estudo.mjs",
+    "e2e:plano": "node tests/e2e/plano.mjs",
+    "e2e:varios-canais": "node tests/e2e/varios-canais.mjs",
+    "e2e:editor": "node tests/e2e/editor.mjs",
+    "e2e:painel": "node tests/e2e/painel.mjs",
+    "e2e:backup": "node tests/e2e/backup-auto.mjs",
+    "e2e:anotacoes": "node tests/e2e/anotacoes.mjs",
+    "e2e:popup": "node tests/e2e/popup.mjs",
+    "e2e:motiva": "node tests/e2e/motiva.mjs",
+    "e2e:aula-segura": "node tests/e2e/aula-segura.mjs"
+  }
+}

@@ -1,0 +1,45 @@
+name: Algo não funciona
+description: Um erro, ou algo que o YouTube mudou e quebrou
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Obrigado por avisar. Antes de enviar, confira se os prints não mostram dados seus, e não anexe o seu backup.
+  - type: textarea
+    id: o-que
+    attributes:
+      label: O que aconteceu?
+      description: Conte também o que você esperava. Um print ajuda bastante.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir
+      placeholder: |
+        1. Abri...
+        2. Cliquei em...
+        3. Apareceu...
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Focoruja
+      description: Aparece na página de extensões do navegador.
+      placeholder: "2.0.0"
+    validations:
+      required: true
+  - type: input
+    id: navegador
+    attributes:
+      label: Navegador e sistema
+      placeholder: Brave 1.80, Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: erros
+    attributes:
+      label: Erros no console
+      description: Se souber ver, aperte F12 e copie da aba Console as linhas em vermelho.
+      render: text

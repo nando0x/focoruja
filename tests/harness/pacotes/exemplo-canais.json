@@ -1,0 +1,1333 @@
+{
+ "app": "focoruja",
+ "version": 1,
+ "modules": [
+  {
+   "id": "mix-01",
+   "title": "1. Ciências, parte 1",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-01-1",
+     "videoId": "exIifyoHhqq",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 1",
+     "section": "Parte 1",
+     "d": 333,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-01-2",
+     "videoId": "exfMudoxmNa",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 1",
+     "section": "Parte 1",
+     "d": 657,
+     "channel": "Canal Serra"
+    },
+    {
+     "id": "mix-01-3",
+     "videoId": "exfOxyVzae1",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 1",
+     "section": "Parte 1",
+     "d": 573,
+     "channel": "Canal Serra"
+    },
+    {
+     "id": "mix-01-4",
+     "videoId": "exn8V1B141F",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 1",
+     "section": "Parte 2",
+     "d": 917,
+     "channel": "Canal Trapiche"
+    },
+    {
+     "id": "mix-01-5",
+     "videoId": "exQUD6gdnu8",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 1",
+     "section": "Parte 2",
+     "d": 476,
+     "channel": "Canal Várzea"
+    },
+    {
+     "id": "mix-01-6",
+     "videoId": "ex8xFJ5jWAU",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 1",
+     "section": "Parte 3",
+     "d": 806,
+     "channel": "Canal Aurora 2"
+    },
+    {
+     "id": "mix-01-7",
+     "videoId": "exUw0oShxNg",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 1",
+     "section": "Parte 3",
+     "d": 517,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-01-8",
+     "videoId": "exuxWv9vqY6",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 1",
+     "section": "Parte 3",
+     "d": 571,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-01-9",
+     "videoId": "exDy1Zx8oyW",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 1",
+     "section": "Parte 4",
+     "d": 1522,
+     "channel": "Canal Baobá 2"
+    },
+    {
+     "id": "mix-01-10",
+     "videoId": "exl8crs4OKt",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 1",
+     "section": "Parte 4",
+     "d": 546,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-01-11",
+     "videoId": "exOBPEP0qU8",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Ciências, parte 1",
+     "section": "Parte 5",
+     "d": 555,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-01-12",
+     "videoId": "exz8G2ZKQeg",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Ciências, parte 1",
+     "section": "Parte 5",
+     "d": 474,
+     "channel": "Canal Cometa 2"
+    },
+    {
+     "id": "mix-01-13",
+     "videoId": "exjvNGe8klE",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Ciências, parte 1",
+     "section": "Parte 5",
+     "d": 919,
+     "channel": "Canal Duna 2"
+    },
+    {
+     "id": "mix-01-14",
+     "videoId": "extpErjbXNW",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Ciências, parte 1",
+     "section": "Parte 6",
+     "d": 313,
+     "channel": "Canal Estuário 2"
+    },
+    {
+     "id": "mix-01-15",
+     "videoId": "exkA9EL01X6",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de Ciências, parte 1",
+     "section": "Parte 6",
+     "d": 577,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-01-16",
+     "videoId": "exsyBlIoxeM",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de Ciências, parte 1",
+     "section": "Parte 6",
+     "d": 368,
+     "channel": "Canal Farol 2"
+    }
+   ]
+  },
+  {
+   "id": "mix-02",
+   "title": "2. Ciências, parte 2",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-02-1",
+     "videoId": "exiCjLqY4tm",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 2",
+     "section": "Parte 1",
+     "d": 4483,
+     "channel": "Canal Girassol 2"
+    },
+    {
+     "id": "mix-02-2",
+     "videoId": "exvWkU5P8m8",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 2",
+     "section": "Parte 2",
+     "d": 2442,
+     "channel": "Canal Horizonte 2"
+    },
+    {
+     "id": "mix-02-3",
+     "videoId": "exIsyYOtnE1",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 2",
+     "section": "Parte 2",
+     "d": 590,
+     "channel": "Canal Ipê 2"
+    },
+    {
+     "id": "mix-02-4",
+     "videoId": "exRaLMHqKKR",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 2",
+     "section": "Parte 2",
+     "d": 312,
+     "channel": "Canal Jangada 2"
+    },
+    {
+     "id": "mix-02-5",
+     "videoId": "exTnxxDZyFN",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 2",
+     "section": "Parte 2",
+     "d": 486,
+     "channel": "Canal Lagoa 2"
+    },
+    {
+     "id": "mix-02-6",
+     "videoId": "exh0lU0Gcq6",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 2",
+     "section": "Parte 2",
+     "d": 231,
+     "channel": "Canal Mirante 2"
+    },
+    {
+     "id": "mix-02-7",
+     "videoId": "exYDD8FnNjZ",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 2",
+     "section": "Parte 3",
+     "d": 136,
+     "channel": "Canal Lagoa 2"
+    },
+    {
+     "id": "mix-02-8",
+     "videoId": "expf6iR0eur",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 2",
+     "section": "Parte 3",
+     "d": 383,
+     "channel": "Canal Nascente 2"
+    },
+    {
+     "id": "mix-02-9",
+     "videoId": "exHxTLCDvNj",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 2",
+     "section": "Parte 3",
+     "d": 347,
+     "channel": "Canal Orvalho 2"
+    },
+    {
+     "id": "mix-02-10",
+     "videoId": "exkxVAvxFqk",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 2",
+     "section": "Parte 4",
+     "d": 552,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-02-11",
+     "videoId": "exhY28deMdJ",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Ciências, parte 2",
+     "section": "Parte 4",
+     "d": 704,
+     "channel": "Canal Horizonte 2"
+    },
+    {
+     "id": "mix-02-12",
+     "videoId": "excgaGeCF2h",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Ciências, parte 2",
+     "section": "Parte 4",
+     "d": 235,
+     "channel": "Canal Orvalho 2"
+    },
+    {
+     "id": "mix-02-13",
+     "videoId": "exxqV7BN4gK",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Ciências, parte 2",
+     "section": "Parte 5",
+     "d": 142,
+     "channel": "Canal Lagoa 2"
+    },
+    {
+     "id": "mix-02-14",
+     "videoId": "exxNy1qoAbN",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Ciências, parte 2",
+     "section": "Parte 5",
+     "d": 11419,
+     "channel": "Canal Pomar 2"
+    },
+    {
+     "id": "mix-02-15",
+     "videoId": "exbGvdfaRFv",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de Ciências, parte 2",
+     "section": "Parte 5",
+     "d": 156,
+     "channel": "Canal Lagoa 2"
+    },
+    {
+     "id": "mix-02-16",
+     "videoId": "exaoMEe2IQD",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de Ciências, parte 2",
+     "section": "Parte 6",
+     "d": 115,
+     "channel": "Canal Lagoa 2"
+    },
+    {
+     "id": "mix-02-17",
+     "videoId": "exlK7IxphpA",
+     "title": "Lesson 17: example",
+     "titlePt": "Aula 17 de Ciências, parte 2",
+     "section": "Parte 6",
+     "d": 235,
+     "channel": "Canal Quintal 2"
+    },
+    {
+     "id": "mix-02-18",
+     "videoId": "exxSQVMc70y",
+     "title": "Lesson 18: example",
+     "titlePt": "Aula 18 de Ciências, parte 2",
+     "section": "Parte 7",
+     "d": 920,
+     "channel": "Canal Recife 2"
+    },
+    {
+     "id": "mix-02-19",
+     "videoId": "exsSc3DTZrI",
+     "title": "Lesson 19: example",
+     "titlePt": "Aula 19 de Ciências, parte 2",
+     "section": "Parte 7",
+     "d": 1231,
+     "channel": "Canal Serra 2"
+    },
+    {
+     "id": "mix-02-20",
+     "videoId": "exaRIef3uUY",
+     "title": "Lesson 20: example",
+     "titlePt": "Aula 20 de Ciências, parte 2",
+     "section": "Parte 7",
+     "d": 555,
+     "channel": "Canal Trapiche 2"
+    }
+   ]
+  },
+  {
+   "id": "mix-03",
+   "title": "3. Ciências, parte 3",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-03-1",
+     "videoId": "expFVPFxygB",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 3",
+     "section": "Parte 1",
+     "d": 596,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-03-2",
+     "videoId": "exsPENmcxpC",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 3",
+     "section": "Parte 1",
+     "d": 620,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-03-3",
+     "videoId": "exZFHohPegs",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 3",
+     "section": "Parte 1",
+     "d": 1326,
+     "channel": "Canal Várzea 2"
+    },
+    {
+     "id": "mix-03-4",
+     "videoId": "exUjaYmxMvH",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 3",
+     "section": "Parte 2",
+     "d": 1492,
+     "channel": "Canal Farol 2"
+    },
+    {
+     "id": "mix-03-5",
+     "videoId": "exhPH0ge6P2",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 3",
+     "section": "Parte 2",
+     "d": 1767,
+     "channel": "Canal Farol 2"
+    },
+    {
+     "id": "mix-03-6",
+     "videoId": "exRRxFI1Rs0",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 3",
+     "section": "Parte 2",
+     "d": 1486,
+     "channel": "Canal Aurora 3"
+    },
+    {
+     "id": "mix-03-7",
+     "videoId": "exdzO6FWs3U",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 3",
+     "section": "Parte 3",
+     "d": 210,
+     "channel": "Canal Estuário 2"
+    },
+    {
+     "id": "mix-03-8",
+     "videoId": "exmV4bQyP1U",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 3",
+     "section": "Parte 3",
+     "d": 839,
+     "channel": "Canal Baobá 3"
+    },
+    {
+     "id": "mix-03-9",
+     "videoId": "exeBmYMhpDs",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 3",
+     "section": "Parte 4",
+     "d": 976,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-03-10",
+     "videoId": "ex0fxVbpdlD",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 3",
+     "section": "Parte 4",
+     "d": 407,
+     "channel": "Canal Várzea 2"
+    },
+    {
+     "id": "mix-03-11",
+     "videoId": "exMQwd4RG36",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Ciências, parte 3",
+     "section": "Parte 4",
+     "d": 1056,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-03-12",
+     "videoId": "exKqEPGJdTA",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Ciências, parte 3",
+     "section": "Parte 5",
+     "d": 600,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-03-13",
+     "videoId": "exEGeEYyNqF",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Ciências, parte 3",
+     "section": "Parte 5",
+     "d": 550,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-03-14",
+     "videoId": "ex71cehRdMX",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Ciências, parte 3",
+     "section": "Parte 5",
+     "d": 673,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-03-15",
+     "videoId": "exyxxQyxCbe",
+     "title": "Lesson 15: example",
+     "titlePt": "Aula 15 de Ciências, parte 3",
+     "section": "Parte 6",
+     "d": 1231,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-03-16",
+     "videoId": "exNJi3FyEPm",
+     "title": "Lesson 16: example",
+     "titlePt": "Aula 16 de Ciências, parte 3",
+     "section": "Parte 6",
+     "d": 3653,
+     "channel": "Canal Várzea 2"
+    }
+   ]
+  },
+  {
+   "id": "mix-04",
+   "title": "4. Ciências, parte 4",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-04-1",
+     "videoId": "extjTT6fQ04",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 4",
+     "section": "Parte 1",
+     "d": 970,
+     "channel": "Canal Duna 3"
+    },
+    {
+     "id": "mix-04-2",
+     "videoId": "exxFad1vqoh",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 4",
+     "section": "Parte 1",
+     "d": 1478,
+     "channel": "Canal Estuário 3"
+    },
+    {
+     "id": "mix-04-3",
+     "videoId": "exjZpEaQCKG",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 4",
+     "section": "Parte 2",
+     "d": 1687,
+     "channel": "Canal Farol 2"
+    },
+    {
+     "id": "mix-04-4",
+     "videoId": "exyeT8LVY5m",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 4",
+     "section": "Parte 2",
+     "d": 1553,
+     "channel": "Canal Farol 2"
+    },
+    {
+     "id": "mix-04-5",
+     "videoId": "ex9pxc8DInx",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 4",
+     "section": "Parte 2",
+     "d": 1051,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-04-6",
+     "videoId": "exlSvlx4xPa",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 4",
+     "section": "Parte 3",
+     "d": 893,
+     "channel": "Canal Farol 3"
+    },
+    {
+     "id": "mix-04-7",
+     "videoId": "exzMmh2njel",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 4",
+     "section": "Parte 3",
+     "d": 886,
+     "channel": "Canal Girassol 3"
+    },
+    {
+     "id": "mix-04-8",
+     "videoId": "exfxTemi21x",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 4",
+     "section": "Parte 4",
+     "d": 174,
+     "channel": "Canal Estuário 2"
+    },
+    {
+     "id": "mix-04-9",
+     "videoId": "ex47GCXZ41V",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 4",
+     "section": "Parte 4",
+     "d": 982,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-04-10",
+     "videoId": "exVT4yverQt",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 4",
+     "section": "Parte 4",
+     "d": 1243,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-04-11",
+     "videoId": "exi3WcG4Aux",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Ciências, parte 4",
+     "section": "Parte 5",
+     "d": 729,
+     "channel": "Canal Horizonte 3"
+    },
+    {
+     "id": "mix-04-12",
+     "videoId": "ex5atb4jAYV",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Ciências, parte 4",
+     "section": "Parte 5",
+     "d": 201,
+     "channel": "Canal Estuário 2"
+    },
+    {
+     "id": "mix-04-13",
+     "videoId": "exG35k2YJAY",
+     "title": "Lesson 13: example",
+     "titlePt": "Aula 13 de Ciências, parte 4",
+     "section": "Parte 5",
+     "d": 226,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-04-14",
+     "videoId": "exDg0tv6Dcd",
+     "title": "Lesson 14: example",
+     "titlePt": "Aula 14 de Ciências, parte 4",
+     "section": "Parte 5",
+     "d": 478,
+     "channel": "Canal Trapiche 2"
+    }
+   ]
+  },
+  {
+   "id": "mix-05",
+   "title": "5. Ciências, parte 5",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-05-1",
+     "videoId": "exsx1K25eu6",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 5",
+     "section": "Parte 1",
+     "d": 516,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-05-2",
+     "videoId": "exTTyCsBL58",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 5",
+     "section": "Parte 1",
+     "d": 539,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-05-3",
+     "videoId": "exbQXI5dwYJ",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 5",
+     "section": "Parte 2",
+     "d": 2400,
+     "channel": "Canal Ipê 3"
+    },
+    {
+     "id": "mix-05-4",
+     "videoId": "exe6OYD7ZRe",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 5",
+     "section": "Parte 2",
+     "d": 732,
+     "channel": "Canal Jangada 3"
+    },
+    {
+     "id": "mix-05-5",
+     "videoId": "exZbJ3Jls5s",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 5",
+     "section": "Parte 2",
+     "d": 1146,
+     "channel": "Canal Lagoa 3"
+    },
+    {
+     "id": "mix-05-6",
+     "videoId": "exke8dZxtkN",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 5",
+     "section": "Parte 3",
+     "d": 191,
+     "channel": "Canal Estuário 2"
+    },
+    {
+     "id": "mix-05-7",
+     "videoId": "exyMuKRvY7a",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 5",
+     "section": "Parte 3",
+     "d": 1259,
+     "channel": "Canal Mirante 3"
+    },
+    {
+     "id": "mix-05-8",
+     "videoId": "exxPkXVK7fY",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 5",
+     "section": "Parte 3",
+     "d": 347,
+     "channel": "Canal Baobá 3"
+    },
+    {
+     "id": "mix-05-9",
+     "videoId": "exQ4fWSlE0c",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 5",
+     "section": "Parte 4",
+     "d": 774,
+     "channel": "Canal Lagoa 2"
+    },
+    {
+     "id": "mix-05-10",
+     "videoId": "exkxOi4CBkp",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 5",
+     "section": "Parte 4",
+     "d": 319,
+     "channel": "Canal Serra"
+    },
+    {
+     "id": "mix-05-11",
+     "videoId": "exobZ92oU8z",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Ciências, parte 5",
+     "section": "Parte 4",
+     "d": 4532,
+     "channel": "Canal Nascente 3"
+    }
+   ]
+  },
+  {
+   "id": "mix-06",
+   "title": "6. Ciências, parte 6",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-06-1",
+     "videoId": "exx4hexfOot",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 6",
+     "section": "Parte 1",
+     "d": 655,
+     "channel": "Canal Horizonte 3"
+    },
+    {
+     "id": "mix-06-2",
+     "videoId": "ex2L8uXGrAn",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 6",
+     "section": "Parte 1",
+     "d": 1216,
+     "channel": "Canal Orvalho 3"
+    },
+    {
+     "id": "mix-06-3",
+     "videoId": "exGLwlxNr6u",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 6",
+     "section": "Parte 1",
+     "d": 989,
+     "channel": "Canal Pomar 3"
+    },
+    {
+     "id": "mix-06-4",
+     "videoId": "exHYTXjcHGY",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 6",
+     "section": "Parte 2",
+     "d": 442,
+     "channel": "Canal Quintal 3"
+    },
+    {
+     "id": "mix-06-5",
+     "videoId": "exZEDPGluU0",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 6",
+     "section": "Parte 2",
+     "d": 523,
+     "channel": "Canal Recife 3"
+    },
+    {
+     "id": "mix-06-6",
+     "videoId": "exY3kxYanxB",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 6",
+     "section": "Parte 2",
+     "d": 1343,
+     "channel": "Canal Estuário 2"
+    },
+    {
+     "id": "mix-06-7",
+     "videoId": "ex8RsUKCEpF",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 6",
+     "section": "Parte 3",
+     "d": 1059,
+     "channel": "Canal Serra 3"
+    },
+    {
+     "id": "mix-06-8",
+     "videoId": "exYfFXAJsYx",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 6",
+     "section": "Parte 3",
+     "d": 2253,
+     "channel": "Canal Trapiche 3"
+    },
+    {
+     "id": "mix-06-9",
+     "videoId": "exh58VBrizT",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 6",
+     "section": "Parte 4",
+     "d": 1603,
+     "channel": "Canal Várzea 3"
+    },
+    {
+     "id": "mix-06-10",
+     "videoId": "exN3XLqnMHL",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 6",
+     "section": "Parte 4",
+     "d": 195,
+     "channel": "Canal Aurora 4"
+    },
+    {
+     "id": "mix-06-11",
+     "videoId": "exwXIyrwjxB",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Ciências, parte 6",
+     "section": "Parte 4",
+     "d": 1902,
+     "channel": "Canal Baobá 4"
+    },
+    {
+     "id": "mix-06-12",
+     "videoId": "exm074XvWgr",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Ciências, parte 6",
+     "section": "Parte 5",
+     "d": 1137,
+     "channel": "Canal Pomar 3"
+    }
+   ]
+  },
+  {
+   "id": "mix-07",
+   "title": "7. Ciências, parte 7",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-07-1",
+     "videoId": "exhObAKHaXa",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 7",
+     "section": "Parte 1",
+     "d": 909,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-07-2",
+     "videoId": "exunqG6C1tz",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 7",
+     "section": "Parte 1",
+     "d": 1099,
+     "channel": "Canal Farol 2"
+    },
+    {
+     "id": "mix-07-3",
+     "videoId": "ex7ZcWEmQJ1",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 7",
+     "section": "Parte 2",
+     "d": 296,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-07-4",
+     "videoId": "exkIAcmqVv7",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 7",
+     "section": "Parte 2",
+     "d": 1874,
+     "channel": "Canal Cometa 4"
+    },
+    {
+     "id": "mix-07-5",
+     "videoId": "ex0F3wrMDaN",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 7",
+     "section": "Parte 3",
+     "d": 330,
+     "channel": "Canal Trapiche 2"
+    },
+    {
+     "id": "mix-07-6",
+     "videoId": "expbmLgC2dV",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 7",
+     "section": "Parte 3",
+     "d": 936,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-07-7",
+     "videoId": "exrdAO0GPxb",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 7",
+     "section": "Parte 4",
+     "d": 1560,
+     "channel": "Canal Duna 4"
+    },
+    {
+     "id": "mix-07-8",
+     "videoId": "exIaGpz268x",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 7",
+     "section": "Parte 4",
+     "d": 6251,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-07-9",
+     "videoId": "exFI0fHelAy",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 7",
+     "section": "Parte 5",
+     "d": 865,
+     "channel": "Canal Estuário 4"
+    },
+    {
+     "id": "mix-07-10",
+     "videoId": "ex6iJAdSxKx",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 7",
+     "section": "Parte 5",
+     "d": 6745,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-07-11",
+     "videoId": "expePDHOFV6",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Ciências, parte 7",
+     "section": "Parte 6",
+     "d": 12907,
+     "channel": "Canal Horizonte 2"
+    },
+    {
+     "id": "mix-07-12",
+     "videoId": "exIv79fIA9l",
+     "title": "Lesson 12: example",
+     "titlePt": "Aula 12 de Ciências, parte 7",
+     "section": "Parte 6",
+     "d": 1486,
+     "channel": "Canal Farol 4"
+    }
+   ]
+  },
+  {
+   "id": "mix-08",
+   "title": "8. Ciências, parte 8",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-08-1",
+     "videoId": "ext7xdrcwix",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 8",
+     "section": "Parte 1",
+     "d": 863,
+     "channel": "Canal Girassol 4"
+    },
+    {
+     "id": "mix-08-2",
+     "videoId": "exzgD98hRPz",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 8",
+     "section": "Parte 1",
+     "d": 447,
+     "channel": "Canal Horizonte 4"
+    },
+    {
+     "id": "mix-08-3",
+     "videoId": "exzpcor1dK8",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 8",
+     "section": "Parte 1",
+     "d": 1695,
+     "channel": "Canal Girassol 4"
+    },
+    {
+     "id": "mix-08-4",
+     "videoId": "exBpoyy1SM9",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 8",
+     "section": "Parte 2",
+     "d": 6393,
+     "channel": "Canal Ipê 4"
+    },
+    {
+     "id": "mix-08-5",
+     "videoId": "exJpUpG6yWq",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 8",
+     "section": "Parte 3",
+     "d": 368,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-08-6",
+     "videoId": "exDZQb5NMT9",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 8",
+     "section": "Parte 3",
+     "d": 1639,
+     "channel": "Canal Girassol 4"
+    },
+    {
+     "id": "mix-08-7",
+     "videoId": "exhDcXQpgam",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 8",
+     "section": "Parte 3",
+     "d": 3302,
+     "channel": "Canal Aurora 3"
+    },
+    {
+     "id": "mix-08-8",
+     "videoId": "exmT0PWLHfk",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 8",
+     "section": "Parte 4",
+     "d": 712,
+     "channel": "Canal Várzea 2"
+    },
+    {
+     "id": "mix-08-9",
+     "videoId": "ex7nY9noyR6",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 8",
+     "section": "Parte 4",
+     "d": 884,
+     "channel": "Canal Várzea 2"
+    },
+    {
+     "id": "mix-08-10",
+     "videoId": "exxFMLx7gqY",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 8",
+     "section": "Parte 4",
+     "d": 609,
+     "channel": "Canal Jangada 4"
+    },
+    {
+     "id": "mix-08-11",
+     "videoId": "ex4qxfYvMxb",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Ciências, parte 8",
+     "section": "Parte 4",
+     "d": 7458,
+     "channel": "Canal Cometa 3"
+    }
+   ]
+  },
+  {
+   "id": "mix-09",
+   "title": "9. Ciências, parte 9",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-09-1",
+     "videoId": "exSjBBTQe6h",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 9",
+     "section": "Parte 1",
+     "d": 657,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-09-2",
+     "videoId": "exjpU8FtqzC",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 9",
+     "section": "Parte 1",
+     "d": 736,
+     "channel": "Canal Lagoa 4"
+    },
+    {
+     "id": "mix-09-3",
+     "videoId": "exA3Dgyu6Jm",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 9",
+     "section": "Parte 1",
+     "d": 547,
+     "channel": "Canal Mirante 4"
+    },
+    {
+     "id": "mix-09-4",
+     "videoId": "exkG6WC0P9x",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 9",
+     "section": "Parte 2",
+     "d": 103,
+     "channel": "Canal Nascente 4"
+    },
+    {
+     "id": "mix-09-5",
+     "videoId": "exXFqTuZlxS",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 9",
+     "section": "Parte 2",
+     "d": 1243,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-09-6",
+     "videoId": "exDD643haQU",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 9",
+     "section": "Parte 2",
+     "d": 1508,
+     "channel": "Canal Cometa 3"
+    },
+    {
+     "id": "mix-09-7",
+     "videoId": "exIbFFhbBzG",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 9",
+     "section": "Parte 3",
+     "d": 607,
+     "channel": "Canal Recife"
+    },
+    {
+     "id": "mix-09-8",
+     "videoId": "exGXd3AUxUi",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 9",
+     "section": "Parte 3",
+     "d": 369,
+     "channel": "Canal Orvalho 4"
+    },
+    {
+     "id": "mix-09-9",
+     "videoId": "exniq4EOx54",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 9",
+     "section": "Parte 4",
+     "d": 1287,
+     "channel": "Canal Pomar 4"
+    },
+    {
+     "id": "mix-09-10",
+     "videoId": "exQkQlot9iY",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 9",
+     "section": "Parte 4",
+     "d": 3143,
+     "channel": "Canal Quintal 4"
+    },
+    {
+     "id": "mix-09-11",
+     "videoId": "exsdNYgNF8z",
+     "title": "Lesson 11: example",
+     "titlePt": "Aula 11 de Ciências, parte 9",
+     "section": "Parte 4",
+     "d": 323,
+     "channel": "Canal Recife 4"
+    }
+   ]
+  },
+  {
+   "id": "mix-10",
+   "title": "10. Ciências, parte 10",
+   "description": "Módulo de exemplo, só para os testes.",
+   "channelUrl": "",
+   "channelName": "",
+   "channelAvatar": "",
+   "createdAt": 1767225600000,
+   "updatedAt": 1767225600000,
+   "track": "Ciências",
+   "lessons": [
+    {
+     "id": "mix-10-1",
+     "videoId": "exMROlxEjtG",
+     "title": "Lesson 1: example",
+     "titlePt": "Aula 1 de Ciências, parte 10",
+     "section": "Parte 1",
+     "d": 2533,
+     "channel": "Canal Cometa 2"
+    },
+    {
+     "id": "mix-10-2",
+     "videoId": "exmWzQIgUuX",
+     "title": "Lesson 2: example",
+     "titlePt": "Aula 2 de Ciências, parte 10",
+     "section": "Parte 1",
+     "d": 682,
+     "channel": "Canal Cometa 2"
+    },
+    {
+     "id": "mix-10-3",
+     "videoId": "ex1CuiRsaKx",
+     "title": "Lesson 3: example",
+     "titlePt": "Aula 3 de Ciências, parte 10",
+     "section": "Parte 2",
+     "d": 849,
+     "channel": "Canal Pomar 3"
+    },
+    {
+     "id": "mix-10-4",
+     "videoId": "exkMIbu80gA",
+     "title": "Lesson 4: example",
+     "titlePt": "Aula 4 de Ciências, parte 10",
+     "section": "Parte 2",
+     "d": 858,
+     "channel": "Canal Serra 4"
+    },
+    {
+     "id": "mix-10-5",
+     "videoId": "exzKxgujV9N",
+     "title": "Lesson 5: example",
+     "titlePt": "Aula 5 de Ciências, parte 10",
+     "section": "Parte 2",
+     "d": 889,
+     "channel": "Canal Pomar 3"
+    },
+    {
+     "id": "mix-10-6",
+     "videoId": "exwus72AKJe",
+     "title": "Lesson 6: example",
+     "titlePt": "Aula 6 de Ciências, parte 10",
+     "section": "Parte 3",
+     "d": 1065,
+     "channel": "Canal Cometa 2"
+    },
+    {
+     "id": "mix-10-7",
+     "videoId": "exxIemKkACi",
+     "title": "Lesson 7: example",
+     "titlePt": "Aula 7 de Ciências, parte 10",
+     "section": "Parte 3",
+     "d": 1236,
+     "channel": "Canal Pomar 3"
+    },
+    {
+     "id": "mix-10-8",
+     "videoId": "exZlgT095Nu",
+     "title": "Lesson 8: example",
+     "titlePt": "Aula 8 de Ciências, parte 10",
+     "section": "Parte 4",
+     "d": 823,
+     "channel": "Canal Trapiche 4"
+    },
+    {
+     "id": "mix-10-9",
+     "videoId": "exzXJUi7nap",
+     "title": "Lesson 9: example",
+     "titlePt": "Aula 9 de Ciências, parte 10",
+     "section": "Parte 4",
+     "d": 1608,
+     "channel": "Canal Várzea 4"
+    },
+    {
+     "id": "mix-10-10",
+     "videoId": "exvxVy8VIhX",
+     "title": "Lesson 10: example",
+     "titlePt": "Aula 10 de Ciências, parte 10",
+     "section": "Parte 5",
+     "d": 413,
+     "channel": "Canal Aurora 5"
+    }
+   ]
+  }
+ ]
+}

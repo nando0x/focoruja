@@ -1,0 +1,124 @@
+/* Ícone (popup) e página de opções. Cores, botões e ajustes vêm do painel (src/content.css e src/dados.css);
+   aqui fica só a disposição destas duas páginas. html[dark] é posto por src/tema.js. */
+html { color-scheme: light; }
+html[dark] { color-scheme: dark; }
+body.ytk { margin: 0; background: var(--ytk-bg); }
+.popup button:focus-visible, .options a:focus-visible { outline: 2px solid var(--ytk-accent-ink); outline-offset: 2px; }
+
+/* a marca tem tamanho próprio (.ytk svg deixa todo desenho com 18px) */
+.ytk .ytk-brand .ytk-mark { width: 26px; height: 26px; }
+.ytk .ytk-brand .ytk-wordmark { width: auto; height: 21px; }
+
+/* ---------- opções ---------- */
+.options { --opt-side: 170px; }
+.options.ytk { background: var(--opt-page); --opt-page: var(--ytk-surface); --opt-card: var(--ytk-bg); }
+html[dark] .options.ytk { --opt-page: var(--ytk-bg); --opt-card: var(--ytk-surface); }
+.opt-top, .opt-page { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+.opt-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 24px; padding-bottom: 24px; }
+.options .opt-top .ytk-mark { width: 32px; height: 32px; }
+.options .opt-top .ytk-wordmark { height: 26px; }
+.opt-page { display: grid; grid-template-columns: var(--opt-side) minmax(0, 1fr); gap: 40px; padding-bottom: 80px; }
+.options h1 { font-size: 26px; font-weight: 700; line-height: 1.25; }
+#stats { margin: 4px 0 28px; min-height: 20px; }
+
+#index { position: sticky; top: 24px; align-self: start; display: grid; gap: 2px; }
+#index a { padding: 8px 12px; border-radius: 8px; color: var(--ytk-muted); font-size: 14px; }
+#index a:hover { background: var(--ytk-surface-2); color: var(--ytk-text); }
+#index a[aria-current] { background: var(--ytk-surface-2); color: var(--ytk-text); font-weight: 500; }
+
+.options .ytk-settings { max-width: none; }
+.options .ytk-set-group { scroll-margin-top: 24px; }
+.options .ytk-set-rows { margin-top: 12px; padding: 4px 20px; border: 1px solid var(--ytk-line); border-radius: var(--ytk-radius); background: var(--opt-card); }
+
+.options .opt-about .ytk-set-rows { padding: 20px; }
+.opt-id { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+.options .opt-id .ytk-owl { width: 60px; height: 56px; }
+.opt-id b { font-size: 16px; }
+.opt-id b span { color: var(--ytk-muted); font-weight: 400; font-size: 14px; }
+.opt-about ul { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 16px 0 0; padding: 0; list-style: none; }
+.opt-about li a { color: var(--ytk-accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .opt-page { display: block; }
+  #index { display: none; }
+}
+@media (max-width: 480px) {
+  .opt-top, .opt-page { padding-inline: 16px; }
+  .options .ytk-set-rows { padding-inline: 14px; }
+  .options .ytk-set-rows .ytk-setting { gap: 14px; }
+}
+
+/* ---------- ícone ---------- */
+/* 340 de largura e no máximo 600 de altura (limite do navegador): o conteúdo cabe sem rolar. */
+.popup { width: 340px; overflow-x: hidden; }
+.popup main { display: flex; flex-direction: column; gap: 14px; min-height: 420px; padding: 14px 16px 8px; }
+.popup header { display: flex; align-items: center; justify-content: space-between; min-height: 28px; }
+.popup h1, .popup .ytk-brand { display: flex; }
+
+.pop-streak { display: flex; align-items: center; gap: 4px; font-size: 13px; }
+.pop-streak b { font-size: 15px; }
+.pop-streak span { color: var(--ytk-muted); }
+.pop-streak svg { fill: var(--ytk-accent-ink); }
+
+.pop-next {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: var(--ytk-radius);
+  background: var(--ytk-accent);
+  color: var(--ytk-accent-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.pop-next:hover { filter: brightness(1.05); }
+.pop-play { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; background: var(--ytk-accent-text); color: var(--ytk-accent); }
+.popup .pop-play svg { width: 24px; height: 24px; }
+.pop-next-text { flex: 1; min-width: 0; }
+.pop-next-text small { display: block; font-size: 12.5px; }
+.pop-next-text .pop-meta { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.pop-next-text b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin: 1px 0; font-size: 15px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+.pop-next .ytk-bar { margin-top: 8px; background: rgba(30, 37, 71, 0.25); }
+.pop-next .ytk-bar > span { background: var(--ytk-accent-text); }
+.pop-ten { width: 100%; margin-top: 8px; }
+.pop-sprint { margin-top: 10px; font-size: 13px; }
+.pop-sprint .ytk-bar { margin-top: 6px; }
+
+.pop-empty { display: grid; justify-items: center; padding: 14px 16px; border-radius: var(--ytk-radius); background: var(--ytk-surface); text-align: center; }
+.popup .pop-empty .ytk-owl { width: 77px; height: 72px; }
+.pop-empty h2 { margin-top: 8px; font-size: 17px; font-weight: 700; line-height: 1.3; }
+.pop-empty p { margin: 4px 0 14px; color: var(--ytk-muted); text-wrap: balance; }
+.pop-empty.is-side { grid-template-columns: 1fr auto; justify-items: start; column-gap: 12px; text-align: left; }
+.pop-empty.is-side h2 { margin-top: 0; }
+.pop-empty.is-side .ytk-owl { grid-area: 1 / 2 / span 3; align-self: center; }
+
+.pop-goal { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 6px 8px; font-size: 13px; }
+.pop-goal b { grid-column: 2; font-weight: 600; }
+.pop-goal span { color: var(--ytk-muted); }
+.pop-goal .ytk-bar { grid-column: 2 / -1; height: 6px; border-radius: 3px; }
+.pop-goal:not(.has-owl) { column-gap: 0; }
+.popup .pop-goal .ytk-owl { grid-row: 1 / span 2; width: 44px; height: 41px; animation: pop-festa 0.5s ease-out; }
+@keyframes pop-festa { 0% { transform: translateY(6px) rotate(-8deg); } 60% { transform: translateY(-3px) rotate(4deg); } }
+
+.pop-quick { padding-top: 6px; border-top: 1px solid var(--ytk-line); }
+.pop-quick .ytk-setting { gap: 10px; padding: 4px 0; border: 0; }
+.pop-quick .ytk-setting b { font-size: 14px; font-weight: 400; }
+
+.pop-backup { display: flex; align-items: center; gap: 8px; width: 100%; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--ytk-muted); font: inherit; font-size: 13px; text-align: left; cursor: pointer; }
+.pop-backup:hover { color: var(--ytk-text); }
+.pop-backup.is-warn { color: var(--ytk-warn); }
+.popup .pop-backup svg { width: 16px; height: 16px; }
+
+.popup footer { display: flex; justify-content: space-between; margin: auto -8px 0; padding-top: 6px; border-top: 1px solid var(--ytk-line); }
+.popup footer .ytk-btn { padding: 0 10px; font-size: 13px; }
+.pop-options { margin-left: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  .popup *, .options * { animation: none !important; transition: none !important; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.options) { scroll-behavior: smooth; }
+}

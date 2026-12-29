@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Harness Focoruja · Listas</title>
+<link rel="stylesheet" href="/src/content.css">
+<link rel="stylesheet" href="/src/editor.css">
+<link rel="stylesheet" href="/src/quickadd.css">
+<link rel="stylesheet" href="/src/motiva.css">
+<link rel="stylesheet" href="/src/dados.css">
+<style>
+  body { max-width: 950px; margin: 38px auto; font: 16px Arial, sans-serif; color: #222; }
+  html[dark] body { color: #eee; background: #131313; }
+  main { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 18px; }
+  main a { display: block; color: inherit; text-decoration: none; font-weight: bold; }
+  main a::before { content: ''; display: block; height: 158px; margin-bottom: 10px; background: linear-gradient(140deg, #88a9a8, #263f59); border-radius: 14px; }
+  main > :nth-child(even) a::before { background: linear-gradient(120deg, #b65d33, #e1bc89); }
+  yt-lockup-view-model, ytd-playlist-header-renderer { display: block; }
+</style>
+<script src="/tests/harness/mock-chrome.js"></script>
+<script src="/tests/harness/seed.js"></script>
+<script src="/src/shared.js"></script>
+<script src="/src/early.js"></script>
+</head>
+<body>
+<!-- playlist -->
+<main>
+  <ytd-video-renderer><a id="video-title" href="/watch?v=estudos0001">Introdução ao desenho</a></ytd-video-renderer>
+  <ytd-rich-item-renderer><yt-lockup-view-model><a href="/watch?v=estudos0002">Composição e formas</a></yt-lockup-view-model></ytd-rich-item-renderer>
+  <ytd-grid-video-renderer><a href="/watch?v=estudos0003">Luz e sombra</a></ytd-grid-video-renderer>
+  <ytd-compact-video-renderer><a href="/watch?v=estudos0004">Prática de perspectiva</a></ytd-compact-video-renderer>
+  <ytd-playlist-video-renderer><a href="/watch?v=estudos0005&amp;list=curso">Teoria das cores</a></ytd-playlist-video-renderer>
+  <yt-lockup-view-model><a href="/watch?v=estudos0006"><span class="yt-lockup-metadata-view-model__title">Pintura de paisagem</span></a></yt-lockup-view-model>
+  <ytd-video-renderer><a href="/shorts/estudos0007">Short</a></ytd-video-renderer>
+  <ytd-video-renderer></ytd-video-renderer>
+</main>
+<script src="/src/ui.js"></script>
+<script src="/src/coruja.js"></script>
+<script src="/src/yt.js"></script>
+<script src="/src/editor.js"></script>
+<script src="/src/quickadd.js"></script>
+<script src="/src/motiva.js"></script>
+<script src="/src/aba.js"></script>
+<script src="/src/settings-ui.js"></script>
+<script src="/src/notas.js"></script>
+<script src="/src/content.js"></script>
+</body>
+</html>

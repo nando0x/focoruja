@@ -1,0 +1,24 @@
+# Changelog
+
+As mudanças que importam para quem usa. As versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
+
+## 2.0.0 (2026-12-29)
+
+Primeira versão pública do Focoruja. Antes disso o projeto era privado e tinha outro nome.
+
+**O que ele faz**
+
+- **Painel na página inicial do YouTube**, no lugar do feed: a aula de agora, meta do dia, sequência, plano de hoje e módulos em trilhas
+- **Módulos seus**: o botão **+ Estudos** nos vídeos, playlist que vira módulo em um clique e um editor em que você cola links e arrasta as aulas
+- **Na aula**: retomada de onde parou, próxima aula, velocidade por módulo, atalhos de teclado e uma página de vídeo sem distrações
+- **Anotações no minuto do vídeo**, com cópia da legenda, busca, revisão em 1, 7 e 30 dias e exportação em Markdown
+- **Menos distração**: esconde Shorts, comentários, recomendações e telas finais, e pergunta se você quer voltar quando passa do tempo fora dos módulos
+- **Ritmo**: Só 10 minutos, uma folga por semana, previsão de término, calendário do ano, resumo da semana e 12 conquistas
+- **Dados no seu navegador**, com backup automático em Downloads, restauração com desfazer e nenhuma telemetria
+
+**Bom saber**
+
+- A extensão vem sem módulos prontos: você cria os seus
+- A interface é só em português do Brasil
+- A instalação é manual, pelo modo do desenvolvedor
+- Backups e módulos exportados pelas versões privadas continuam abrindo

@@ -1,0 +1,23 @@
+name: Ideia
+description: Algo que deixaria o estudo melhor
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que atrapalha hoje?
+      description: Conte a situação, antes da solução.
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como você imagina que funcionaria?
+    validations:
+      required: true
+  - type: checkboxes
+    id: ajuda
+    attributes:
+      label: Quer ajudar?
+      options:
+        - label: Posso tentar fazer isso num pull request
