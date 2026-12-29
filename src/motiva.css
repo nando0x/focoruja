@@ -309,6 +309,46 @@ html[dark] .ytk input, html[dark] .ytk-pick-list, html[dark] .ytk-search-list { 
 .ytk-lib .ytk-news { margin-top: 32px; }
 .ytk-card-head > div { flex: 1; }
 .ytk-card-focus { flex: none; align-self: flex-start; padding: 2px 8px; border-radius: 999px; background: var(--ytk-accent-soft); color: var(--ytk-accent-ink); font-size: 12px; font-weight: 500; }
+.ytk-card-more {
+  flex: none; align-self: flex-start; display: flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; margin: -8px -10px 0 -4px; padding: 0; border: 0; border-radius: 50%;
+  background: transparent; color: var(--ytk-muted); cursor: pointer;
+}
+.ytk-card-more:hover, .ytk-card-more[aria-expanded="true"] { background: var(--ytk-surface-2); color: var(--ytk-text); }
+.ytk-card-more svg { width: 20px; height: 20px; }
+
+/* menu ⋯ (fica no fim da página, por cima de tudo) */
+.ytk.ytk-menu {
+  position: fixed; z-index: 9999; min-width: 176px; padding: 6px; border: 1px solid var(--ytk-line);
+  border-radius: 12px; background: var(--ytk-bg); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.24);
+}
+.ytk-menu-item {
+  display: flex; align-items: center; gap: 12px; width: 100%; height: 38px; padding: 0 12px; border: 0; border-radius: 8px;
+  background: transparent; color: var(--ytk-text); font: 500 14px "Roboto", "Arial", sans-serif; text-align: left; cursor: pointer;
+}
+.ytk-menu-item:hover, .ytk-menu-item:focus-visible { background: var(--ytk-surface-2); }
+.ytk-menu-item svg { width: 18px; height: 18px; color: var(--ytk-muted); }
+.ytk-menu-item.is-danger, .ytk-menu-item.is-danger svg { color: var(--ytk-warn); }
+.ytk-menu hr { margin: 6px 4px; border: 0; border-top: 1px solid var(--ytk-line); }
+
+/* modo Selecionar */
+.ytk-card-tick {
+  flex: none; align-self: flex-start; display: flex; align-items: center; justify-content: center; width: 24px; height: 24px;
+  border: 2px solid var(--ytk-control); border-radius: 7px; color: transparent;
+}
+.ytk-card-tick svg { width: 16px; height: 16px; }
+.ytk-card.is-picked { border-color: var(--ytk-accent-ink); box-shadow: 0 0 0 1px var(--ytk-accent-ink); }
+.ytk-card.is-picked .ytk-card-tick { border-color: var(--ytk-accent); background: var(--ytk-accent); color: #1e2547; }
+.ytk-lib.is-picking .ytk-card { user-select: none; }
+.ytk-pickbar {
+  position: sticky; bottom: 16px; z-index: 20; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 16px;
+  padding: 10px 12px 10px 18px; border: 1px solid var(--ytk-line); border-radius: var(--ytk-radius); background: var(--ytk-bg);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+}
+.ytk-pickbar b { margin-right: auto; font-weight: 500; font-size: 14px; }
+html.ytk-picking .ytk-toast { bottom: 124px; }
+.ytk-lib-names { margin: 0 0 12px; padding-left: 20px; }
+.ytk-lib-names li { overflow-wrap: anywhere; }
 .ytk-empty-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
 
 /* ---------- trilhas prontas ---------- */

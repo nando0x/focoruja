@@ -27,10 +27,12 @@ export function copyCurrent(dir) {
   for (const f of PARTS) cpSync(join(ROOT, f), join(dir, f), { recursive: true });
 }
 
-// A versão de antes da permissão "downloads": a 1.21.0 do git; sem o histórico (CI), a atual sem as permissões.
+// Uma versão de antes da permissão "downloads" e com módulos prontos. O histórico público começa na 2.0.0: sem outro
+// repositório em REPO_ANTIGO, é a atual com número antigo, sem as permissões, sem o backup automático e com os
+// módulos de exemplo da página de teste.
 export function copyOld(dir, ref = 'v1.21.0') {
   try {
-    const tar = execFileSync('git', ['-C', ROOT, 'archive', ref, ...PARTS], { maxBuffer: 1e9, stdio: ['ignore', 'pipe', 'ignore'] });
+    const tar = execFileSync('git', ['-C', process.env.REPO_ANTIGO || ROOT, 'archive', ref, ...PARTS], { maxBuffer: 1e9, stdio: ['ignore', 'pipe', 'ignore'] });
     execFileSync('tar', ['-xf', '-'], { cwd: dir, input: tar });
     return ref;
   } catch {
@@ -38,8 +40,15 @@ export function copyOld(dir, ref = 'v1.21.0') {
     const file = join(dir, 'manifest.json');
     const man = JSON.parse(readFileSync(file, 'utf8'));
     man.permissions = man.permissions.filter((p) => !p.startsWith('downloads'));
+    man.version = '1.0.0';
     writeFileSync(file, JSON.stringify(man, null, 2));
-    return 'versão atual sem a permissão';
+    const worker = join(dir, 'src', 'background.js');
+    const code = readFileSync(worker, 'utf8');
+    const start = 'function autoBackup(force = false) {'; // exposta em __ytkBackground: é por ela que a extensão nota o código trocado
+    if (!code.includes(start)) throw new Error('autoBackup mudou de nome: ajuste copyOld');
+    writeFileSync(worker, code.replace(start, start + " return Promise.resolve({ result: 'skip' });"));
+    cpSync(join(ROOT, 'tests', 'harness', 'pacotes'), join(dir, 'modulos'), { recursive: true });
+    return 'versão atual sem a permissão e sem o backup automático';
   }
 }
 
@@ -115,7 +124,7 @@ export function makeRig() {
     },
     // Modo do desenvolvedor + "Carregar sem compactação", como em brave://extensions.
     async load() {
-      await rig.inPage('chrome://extensions', `new Promise((r) => chrome.developerPrivate.updateProfileConfiguration({ inDeveloperMode: true }, () => r(1)))`);
+      await waitFor(() => rig.inPage('chrome://extensions', `new Promise((r) => chrome.developerPrivate.updateProfileConfiguration({ inDeveloperMode: true }, () => r(1)))`), 15000, 'modo do desenvolvedor');
       const c = cdp((await http('/json/version')).webSocketDebuggerUrl);
       const m = await c.send('Extensions.loadUnpacked', { path: ext });
       c.close();

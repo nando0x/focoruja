@@ -821,6 +821,33 @@ var YTK = (() => {
     return { modules: r.modules, state: next, added: r.added };
   }
 
+  // Arquiva ('archive'), desarquiva ('restore') ou exclui ('delete') vários módulos de uma vez.
+  function changeModules(list, ids, action) {
+    const want = new Set(ids);
+    if (action === 'delete') return list.filter((m) => !want.has(m.id));
+    return list.map((m) => {
+      if (!want.has(m.id) || !!m.archived === (action === 'archive')) return m;
+      const next = { ...m, archived: true };
+      if (action === 'restore') delete next.archived;
+      return next;
+    });
+  }
+
+  // Desfaz changeModules na lista de agora, que pode ter mudado no meio: só mexe nos módulos `ids`. O excluído volta
+  // para depois do vizinho que tinha antes; se já existe um com o mesmo id, fica o que está lá.
+  function undoModules(list, before, ids, action) {
+    if (action !== 'delete') return changeModules(list, ids, action === 'archive' ? 'restore' : 'archive');
+    const want = new Set(ids);
+    const out = list.slice();
+    before.forEach((m, i) => {
+      if (!want.has(m.id) || out.some((x) => x.id === m.id)) return;
+      let at = 0;
+      for (let k = i - 1; k >= 0 && !at; k--) at = out.findIndex((x) => x.id === before[k].id) + 1;
+      out.splice(at, 0, m);
+    });
+    return out;
+  }
+
   // Decide o que fazer a cada checagem dos arquivos (modo desenvolvedor).
   // Só recarrega quando a mudança se manteve igual em duas checagens seguidas,
   // para não pegar um merge pela metade.
@@ -3601,6 +3628,8 @@ var YTK = (() => {
     updatePlan,
     withLock,
     needsWelcome,
+    changeModules,
+    undoModules,
     packMode,
     packCatalog,
     addPackTracks,

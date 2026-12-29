@@ -89,6 +89,13 @@
   let viewState = { collapsed: [], expanded: [], showArchived: false };
   let noticeDue = {};       // avisos que venceram no último desenho (S.pickNotice)
   let shownMotiva = '';     // estado do foco e das conquistas que está na tela
+  const L = YTKLIB.create({
+    updateModules: (fn) => updateModules(fn),
+    openEditor: (...a) => openEditor(...a),
+    render: () => renderHome(),
+    home: () => homeEl,
+    modules: () => modules
+  });
   const M = YTKMOTIVA.create({
     openLesson,
     openModule,
@@ -299,6 +306,7 @@
       return;
     }
     const st = await readHome(data);
+    if (ui.view === 'module' || ui.tab !== 'modules') L.leave();
 
     if (ui.view === 'module') {
       const m = findModule(ui.moduleId);
@@ -1370,7 +1378,8 @@
     }
 
     // A biblioteca: todos os módulos, por trilha. Os que estão em foco levam a etiqueta "Em foco".
-    const wrap = h('div', { class: 'ytk-lib' });
+    L.keep(data.modules);
+    const wrap = h('div', { class: 'ytk-lib' + (L.picking() ? ' is-picking' : '') });
     const { groups, archived } = S.groupModulesByTrack(data.modules);
     const hasTracks = groups.some((g) => g.name);
     const active = data.modules.filter((m) => !m.archived);
@@ -1379,19 +1388,23 @@
     wrap.append(h('div', { class: 'ytk-lib-head' },
       h('h2', { class: 'ytk-section-title' }, 'Biblioteca'),
       h('span', { class: 'ytk-muted' }, `${active.length} ${active.length === 1 ? 'módulo' : 'módulos'} · ${lessons} ${lessons === 1 ? 'aula' : 'aulas'}`),
-      h('div', { class: 'ytk-lib-actions' }, M.focusButton(data) || [], M.packsButton())
+      h('div', { class: 'ytk-lib-actions' }, L.picking() ? [] : [M.focusButton(data), M.packsButton()], L.selectButton(data.modules))
     ));
-    if (!hasTracks && data.modules.length >= 4) {
+    if (!hasTracks && data.modules.length >= 4 && !L.picking()) {
       wrap.append(h('p', { class: 'ytk-tip' }, 'Dica: em Editar, dê uma trilha aos módulos (ex.: Programação, Dinheiro) para agrupá-los. Arraste os cards para mudar a ordem.'));
     }
     groups.forEach((g, gi) => {
       const isLast = gi === groups.length - 1;
       wrap.append(renderTrack(g, data, { headed: hasTracks, withNew: isLast, few: active.length <= FEW_MODULES }));
     });
-    if (!groups.length) {
+    if (!groups.length && !L.picking()) {
       wrap.append(h('div', { class: 'ytk-grid' }, newModuleCard()));
     }
     if (archived.length) wrap.append(renderArchived(archived, data));
+    if (L.picking()) {
+      wrap.append(L.pickBar(data.modules));
+      return wrap;
+    }
     if (data.news && data.news.length) wrap.append(renderNews(data));
     return wrap;
   }
@@ -1447,10 +1460,11 @@
     const st = moduleStats(m, data.progress);
     const eta = m.archived ? null : S.moduleForecast(m, data.progress);
     const etaText = S.forecastText(eta);
-    const open = () => openModule(m.id);
+    const picking = L.picking();
+    const open = () => (picking ? L.toggle(m.id) : openModule(m.id));
     const card = h('div', {
-      class: 'ytk-card' + (m.archived ? ' is-archived' : ''),
-      draggable: m.archived ? 'false' : 'true',
+      class: 'ytk-card' + (m.archived ? ' is-archived' : '') + (L.isPicked(m.id) ? ' is-picked' : ''),
+      draggable: m.archived || picking ? 'false' : 'true',
       'data-id': m.id,
       onclick: open
     },
@@ -1460,7 +1474,8 @@
           h('h3', null, m.title),
           h('div', { class: 'ytk-card-sub' }, S.moduleCardSub(m, st.total))
         ),
-        data.focus.includes(m.id) ? h('span', { class: 'ytk-card-focus' }, 'Em foco') : null
+        data.focus.includes(m.id) ? h('span', { class: 'ytk-card-focus' }, 'Em foco') : null,
+        picking ? h('span', { class: 'ytk-card-tick', 'aria-hidden': 'true' }, icon('check')) : L.moreButton(m)
       ),
       m.description ? h('p', { class: 'ytk-card-desc' }, m.description) : null,
       h('div', { class: 'ytk-card-foot' },
@@ -1478,8 +1493,13 @@
         )
       )
     );
-    M.pressable(card, open);
-    if (m.archived) return card;
+    M.pressable(card, open, picking ? 'checkbox' : 'link');
+    if (picking) {
+      card.dataset.fk = 'pick:' + m.id;
+      card.setAttribute('aria-label', m.title);
+      card.setAttribute('aria-checked', String(L.isPicked(m.id)));
+    }
+    if (m.archived || picking) return card;
 
     card.addEventListener('dragstart', (e) => {
       dragId = m.id;
@@ -1520,7 +1540,7 @@
     const section = h('section', { class: 'ytk-track' + (collapsed ? ' is-collapsed' : '') });
     const grid = h('div', { class: 'ytk-grid' });
     for (const m of g.modules) grid.append(moduleCard(m, data));
-    if (withNew) grid.append(newModuleCard(g.name));
+    if (withNew && !L.picking()) grid.append(newModuleCard(g.name));
     dropZone(grid, g.name);
 
     if (headed) {
@@ -1551,7 +1571,7 @@
       const meta = h('span', { class: 'ytk-track-meta' },
         `${g.modules.length} ${g.modules.length === 1 ? 'módulo' : 'módulos'} · ${done}/${total} aulas · ${pct}%`);
       const head = h('div', { class: 'ytk-track-head' }, toggle, meta, h('div', { class: 'ytk-grow' }), bar(pct, 'ytk-bar ytk-track-bar'),
-        g.name ? renameButton(g.name) : null);
+        L.picking() ? L.groupButton(g.modules, name) : g.name ? renameButton(g.name) : null);
       dropZone(head, g.name);
       section.append(head);
     }
@@ -1607,7 +1627,8 @@
             renderHome();
           }
         }, icon('next'), h('span', { class: 'ytk-track-name' }, 'Arquivados')),
-        h('span', { class: 'ytk-track-meta' }, `${archived.length} ${archived.length === 1 ? 'módulo' : 'módulos'}`)
+        h('span', { class: 'ytk-track-meta' }, `${archived.length} ${archived.length === 1 ? 'módulo' : 'módulos'}`),
+        L.picking() ? [h('div', { class: 'ytk-grow' }), L.groupButton(archived, 'Arquivados')] : null
       )
     );
     if (open) {
@@ -1690,23 +1711,12 @@
             type: 'button',
             title: m.archived ? 'Volta para a lista de módulos' : 'Tira da lista principal sem apagar o progresso',
             onclick: async () => {
-              const archive = !m.archived;
-              await updateModules((list) => list.map((x) => {
-                if (x.id !== m.id) return x;
-                const y = { ...x };
-                if (archive) y.archived = true;
-                else delete y.archived;
-                return y;
-              }));
-              renderHome();
-              toast(archive ? 'Módulo arquivado' : 'Módulo de volta à lista');
+              await L.change([m.id], m.archived ? 'restore' : 'archive');
             }
           }, icon('archive'), m.archived ? 'Desarquivar' : 'Arquivar'),
           confirmButton('Excluir', 'Clique de novo para excluir', async () => {
-            await updateModules((list) => list.filter((x) => x.id !== m.id));
             ui.view = 'list';
-            renderHome();
-            toast('Módulo excluído');
+            await L.change([m.id], 'delete');
           }, 'ytk-btn ytk-btn-ghost ytk-btn-danger')
         )
       )

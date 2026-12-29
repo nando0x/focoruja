@@ -2,6 +2,15 @@
 
 As mudanças que importam para quem usa. As versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## 2.1.0 (2026-12-29)
+
+**Organizar a biblioteca ficou rápido**
+
+- **Menu ⋯ em cada módulo**: editar, selecionar, arquivar ou excluir sem abrir o módulo
+- **Selecionar**: escolha vários módulos, uma trilha ou a biblioteca inteira e arquive ou exclua de uma vez
+- **Desfazer** por 10 segundos depois de arquivar ou excluir: cada módulo volta ao lugar em que estava
+- Antes de excluir pelo menu ou pela seleção, a extensão mostra os nomes e lembra que o progresso e as anotações continuam guardados
+
 ## 2.0.0 (2026-12-29)
 
 Primeira versão pública do Focoruja. Antes disso o projeto era privado e tinha outro nome.

@@ -37,6 +37,7 @@ It starts empty: you build modules from the videos and playlists you choose.
 
 - Shows your current lesson, daily goal and study streak
 - Groups videos and playlists into modules, and modules into tracks
+- Edits, archives and deletes one module or several at once, with undo
 - Estimates when you will finish each module, at your pace
 - Tells you when the channels in your modules publish a new video
 - Hides Shorts, comments, recommendations and end screens; each one can be turned on or off

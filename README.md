@@ -32,6 +32,7 @@ A extensão vem vazia: você monta os módulos com os vídeos e playlists que es
 
 - Mostra a aula de agora, a meta do dia e a sequência de estudo
 - Junta vídeos e playlists em módulos, e módulos em trilhas
+- Edita, arquiva e exclui um módulo ou vários de uma vez, com Desfazer
 - Prevê quando você termina cada módulo, no seu ritmo
 - Avisa quando os canais dos seus módulos publicam vídeo novo
 - Esconde Shorts, comentários, recomendações e telas finais; cada item liga e desliga
