@@ -24,7 +24,7 @@ O YouTube tem ótimas aulas. Também tem tudo o que faz você esquecer que abriu
 
 O Focoruja troca o feed da página inicial pelos seus módulos, lembra onde você parou e guarda as suas anotações no minuto certo do vídeo. Você continua no YouTube, com os mesmos vídeos.
 
-A extensão vem vazia: você monta os módulos com os vídeos e playlists que escolher.
+Você escolhe trilhas prontas (programação, web, matemática e estatística) ou monta as suas, com os vídeos e playlists que quiser. Nenhuma entra sem você pedir.
 
 ## O que ele faz
 

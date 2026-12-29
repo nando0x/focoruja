@@ -883,8 +883,8 @@ var YTK = (() => {
   const realNote = (x) => !!x && typeof x.text === 'string' && !!x.text.trim();
   const realProgress = (p) => !!p && !!(p.done || p.t > 0 || p.w > 0);
 
-  // Há algo seu que só existe aqui? Progresso, anotações, motivo ou qualquer módulo: a extensão vem sem
-  // pacotes, então nem os que vieram de um têm outra cópia garantida.
+  // Há algo seu que só existe aqui? Progresso, anotações, motivo ou qualquer módulo: um pacote pode sair da
+  // extensão, então nem os que vieram de um têm outra cópia garantida.
   function hasUserData(all) {
     const a = all || {};
     if (Object.entries(a).some(([k, v]) => (k.startsWith('p:') && realProgress(v)) || (k.startsWith('n:') && v && Array.isArray(v.items) && v.items.some(realNote)))) return true;
