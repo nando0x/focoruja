@@ -45,4 +45,4 @@ Não usar o navegador nem a conta de ninguém para testes: os dados de estudo da
 4. Com tudo na `main`, crie e envie a tag `vX.Y.Z`. O GitHub confere a tag, testa, empacota e publica.
 
 ## Pacotes de módulos
-A extensão vem sem nenhum. O formato e as regras estão em [modulos/LEIAME.md](modulos/LEIAME.md).
+As trilhas prontas ficam em `modulos/`, um `.json` por trilha, e só entram quando a pessoa escolhe. O formato e as regras estão em [modulos/LEIAME.md](modulos/LEIAME.md).

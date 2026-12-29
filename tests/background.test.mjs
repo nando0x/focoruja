@@ -62,16 +62,42 @@ const packModules = () => JSON.parse(readFileSync(new URL(EXEMPLOS + 'index.json
 const ownModule = { id: 'meu', title: 'Meu módulo', lessons: [] };
 const plain = (x) => JSON.parse(JSON.stringify(x));
 
-test('quem já usa recebe todos os pacotes sozinho, como sempre', async () => {
+test('quem já usava com módulos próprios: nenhuma trilha pronta entra sozinha', async () => {
   const env = makeEnv();
   env.local.modules = [ownModule];
   await env.bg.setup();
-  const total = packModules().length;
-  assert.equal(env.local.modules.length, total + 1);
-  assert.equal(env.local.packChoice, undefined, 'não vira lista de trilhas escolhidas');
-  assert.equal(Object.keys(env.local.packState).length, total);
+  assert.deepEqual(plain(env.local.modules), [ownModule]);
+  assert.equal(env.local.packChoice, undefined);
   assert.equal(env.calls.alarms.length, 1);
   assert.ok(env.session.devBase);
+});
+
+test('quem já recebeu pacotes: nada some, atualização chega e trilha nova não entra', async () => {
+  const env = makeEnv();
+  const got = packModules().filter((m) => m.track === 'Programação');
+  const first = makeEnv();
+  await first.bg.markInstall();
+  await first.bg.choosePacks(['Programação']);
+  // como uma versão antiga deixava: módulos e versões aplicadas, sem escolha nenhuma
+  env.local.modules = [ownModule, ...plain(first.local.modules)];
+  env.local.packState = Object.fromEntries(got.map((m) => [m.id, first.local.packState[m.id]]));
+  const antes = plain(env.local.modules);
+  await env.bg.setup();
+  assert.deepEqual(plain(env.local.modules), antes);
+  const pack = JSON.parse(readFileSync(new URL(EXEMPLOS + 'exemplo.json', ROOT), 'utf8'));
+  const old = pack.modules.find((m) => m.id === got[0].id);
+  old.title = 'Versão nova';
+  const l = { videoId: 'aaaaaaaaaaa', title: 'Aula' };
+  pack.modules.push({ id: 'novo-mesma', title: 'Novo', track: 'Programação', lessons: [l] }, { id: 'novo-outro', title: 'Outro', track: 'Trilha nova', lessons: [l] });
+  env.files['modulos/exemplo.json'] = JSON.stringify(pack);
+  await env.bg.syncPacks();
+  assert.deepEqual(plain(env.local.modules.map((m) => m.id)), antes.map((m) => m.id));
+  assert.equal(env.local.modules.find((m) => m.id === old.id).title, 'Versão nova');
+  assert.deepEqual(Object.keys(env.local.packState), got.map((m) => m.id), 'trilha não pedida não mexe nos seus dados');
+  // adicionar uma trilha é escolha: entra, e o que já havia continua
+  await env.bg.choosePacks(['Trilha nova']);
+  assert.deepEqual(plain(env.local.modules.map((m) => m.id)), [...antes.map((m) => m.id), 'novo-outro']);
+  assert.deepEqual(plain(env.local.packChoice.tracks), ['Trilha nova']);
 });
 
 test('instalação nova: nada entra antes da escolha nas boas-vindas', async () => {
@@ -194,7 +220,7 @@ test('devAutoReload desligado não recarrega', async () => {
 test('módulo excluído não volta numa nova inicialização', async () => {
   const env = makeEnv();
   env.local.modules = [ownModule];
-  await env.bg.setup();
+  await env.bg.choosePacks(['Programação']);
   const removed = env.local.modules.find((m) => m.id !== 'meu').id;
   env.local.modules = env.local.modules.filter((m) => m.id !== removed);
   await env.bg.setup();
@@ -204,6 +230,7 @@ test('módulo excluído não volta numa nova inicialização', async () => {
 test('ao abrir o navegador com o service worker antigo guardado, recarrega; com o atual, segue', async () => {
   const env = makeEnv();
   env.local.modules = [{ id: 'meu', title: 'Meu módulo', lessons: [{ videoId: 'aaaaaaaaaaa' }] }];
+  env.local.packChoice = { tracks: ['Programação'], at: 1 };
   await env.bg.startup();
   assert.equal(env.calls.reload, 0);
   assert.ok(env.local.modules.length > 1, 'e faz o de sempre');
@@ -213,6 +240,24 @@ test('ao abrir o navegador com o service worker antigo guardado, recarrega; com 
   const loja = makeEnv({ installType: 'normal', files: { 'src/shared.js': 'outro' } });
   await loja.bg.startup();
   assert.equal(loja.calls.reload, 0, 'instalação da loja não se recarrega');
+});
+
+test('trilhas que vêm na extensão: aparecem para escolher e nada entra sem pedir', async () => {
+  const novo = makeEnv({ packs: false });
+  await novo.listeners.installed[0]({ reason: 'install' });
+  await novo.bg.setup();
+  assert.equal(novo.local.modules, undefined);
+  const list = plain(await novo.bg.packList());
+  assert.deepEqual(list.map((t) => t.name), ['Programação do zero', 'Desenvolvimento web', 'Matemática básica', 'Estatística para dados']);
+  assert.ok(list.every((t) => t.lessons >= 8 && t.lessons <= 14 && t.missing === 1));
+  await novo.bg.choosePacks(['Matemática básica']);
+  await novo.bg.syncPacks();
+  assert.deepEqual(plain(novo.local.modules.map((m) => m.track)), ['Matemática básica']);
+
+  const antigo = makeEnv({ packs: false });
+  antigo.local.modules = [ownModule];
+  await antigo.bg.setup();
+  assert.deepEqual(plain(antigo.local.modules), [ownModule]);
 });
 
 test('responde à página com a identidade da aba', () => {
@@ -232,8 +277,9 @@ test('responde à página com a identidade da aba', () => {
   assert.equal(ask({ type: 'outra' }, { tab: { id: 42 } }), undefined);
   assert.equal(ask(null, { tab: { id: 42 } }), undefined);
 });
-test('a extensão vem vazia, e quem já tinha módulos prontos não perde nada', async () => {
-  const novo = makeEnv({ packs: false });
+test('sem pacotes na pasta, quem já tinha módulos prontos não perde nada', async () => {
+  const vazio = () => makeEnv({ packs: false, files: { 'modulos/index.json': '{"packs":[]}' } });
+  const novo = vazio();
   await novo.listeners.installed[0]({ reason: 'install' });
   await novo.bg.setup();
   assert.equal(novo.local.modules, undefined);
@@ -242,9 +288,9 @@ test('a extensão vem vazia, e quem já tinha módulos prontos não perde nada',
   // quem usava a versão com pacotes: módulos, progresso e controle dos pacotes ficam como estavam
   const antigo = makeEnv();
   antigo.local.modules = [ownModule];
-  await antigo.bg.setup();
+  await antigo.bg.choosePacks(['Programação']);
   const antes = plain(antigo.local);
-  const depois = makeEnv({ packs: false });
+  const depois = vazio();
   Object.assign(depois.local, structuredClone(antes), { 'p:aaaaaaaaaaa': { t: 10, d: 20, done: true } });
   await depois.listeners.installed[0]({ reason: 'update' });
   await depois.bg.setup();

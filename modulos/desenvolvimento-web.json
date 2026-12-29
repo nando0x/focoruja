@@ -1,0 +1,115 @@
+{
+  "app": "focoruja",
+  "version": 1,
+  "modules": [
+    {
+      "id": "trilha-web",
+      "title": "Primeiro site com HTML, CSS e JavaScript",
+      "description": "Para quem quer montar as primeiras páginas na web e nunca escreveu código para o navegador.",
+      "track": "Desenvolvimento web",
+      "channelName": "Curso em Vídeo",
+      "channelUrl": "https://www.youtube.com/channel/UCrWvhVmt0Qac3HgsjQK62FQ",
+      "channelAvatar": "",
+      "lessons": [
+        {
+          "id": "trilha-web-01",
+          "videoId": "B4FU3NFRTDw",
+          "title": "A diferença entre HTML, CSS e JavaScript",
+          "section": "HTML",
+          "d": 1592
+        },
+        {
+          "id": "trilha-web-02",
+          "videoId": "UForX7ehChM",
+          "title": "Instalando todas as ferramentas",
+          "section": "HTML",
+          "d": 823
+        },
+        {
+          "id": "trilha-web-03",
+          "videoId": "E6CdIawPTh0",
+          "title": "Seu primeiro código HTML",
+          "section": "HTML",
+          "d": 1053
+        },
+        {
+          "id": "trilha-web-04",
+          "videoId": "f6NTJdtEFOc",
+          "title": "Parágrafos e quebras",
+          "section": "HTML",
+          "d": 625
+        },
+        {
+          "id": "trilha-web-05",
+          "videoId": "CwOmEetWMnU",
+          "title": "A tag img em HTML5",
+          "section": "HTML",
+          "d": 1054
+        },
+        {
+          "id": "trilha-web-06",
+          "videoId": "aiOEBhozEOg",
+          "title": "Hierarquia de títulos",
+          "section": "HTML",
+          "d": 944
+        },
+        {
+          "id": "trilha-web-07",
+          "videoId": "LeOVXQDsAIY",
+          "title": "Links e âncoras em HTML5",
+          "section": "HTML",
+          "d": 749
+        },
+        {
+          "id": "trilha-web-08",
+          "videoId": "byqhpuVpvEI",
+          "title": "Estilos CSS inline",
+          "section": "CSS",
+          "d": 973
+        },
+        {
+          "id": "trilha-web-09",
+          "videoId": "-i1JVMspDJQ",
+          "title": "Estilos CSS externos",
+          "section": "CSS",
+          "d": 1024
+        },
+        {
+          "id": "trilha-web-10",
+          "videoId": "Ptbk2af68e8",
+          "title": "O que o JavaScript é capaz de fazer?",
+          "section": "JavaScript",
+          "d": 1730
+        },
+        {
+          "id": "trilha-web-11",
+          "videoId": "OmmJBfcMJA8",
+          "title": "Criando o seu primeiro script",
+          "section": "JavaScript",
+          "d": 1455
+        },
+        {
+          "id": "trilha-web-12",
+          "videoId": "Vbabsye7mWo",
+          "title": "Variáveis e tipos primitivos",
+          "section": "JavaScript",
+          "d": 1900
+        },
+        {
+          "id": "trilha-web-13",
+          "videoId": "WWZX8RWLxIk",
+          "title": "Introdução ao DOM",
+          "section": "JavaScript",
+          "d": 1685
+        },
+        {
+          "id": "trilha-web-14",
+          "videoId": "wWnBB-mZIvY",
+          "title": "Eventos DOM",
+          "section": "JavaScript",
+          "d": 1734
+        }
+      ]
+    }
+  ]
+}

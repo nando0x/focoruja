@@ -1,5 +1,6 @@
 // Focoruja: service worker.
-// 1) Módulos prontos: os pacotes listados em modulos/index.json (vazio de fábrica) entram e se atualizam sozinhos.
+// 1) Módulos prontos: os pacotes listados em modulos/index.json entram quando a pessoa escolhe a trilha, e o que já
+//    entrou se atualiza sozinho.
 //    Numa instalação nova eles esperam: as boas-vindas do painel perguntam quais trilhas entram, e o
 //    pedido volta para cá (choosePacks). Só este arquivo grava módulos de pacotes, um pedido por vez.
 // 2) Modo desenvolvedor (extensão carregada sem compactação): a cada 30 s compara os arquivos
@@ -56,8 +57,7 @@ function syncPacks() {
     const all = await chrome.storage.local.get(null);
     const mode = YTK.packMode(all);
     if (mode === 'wait') return null; // instalação nova: espera a escolha nas boas-vindas
-    const tracks = mode === 'all' ? null : mode;
-    const r = YTK.syncPackModules(Array.isArray(all.modules) ? all.modules : [], packModules, all.packState || {}, Date.now(), tracks);
+    const r = YTK.syncPackModules(Array.isArray(all.modules) ? all.modules : [], packModules, all.packState || {}, Date.now(), mode);
     if (r.added || r.updated) await YTK.saveModules(r.modules);
     await chrome.storage.local.set({ packState: r.state });
     return r;
@@ -89,8 +89,7 @@ function choosePacks(tracks) {
     const mode = YTK.packMode(all);
     const r = YTK.addPackTracks(Array.isArray(all.modules) ? all.modules : [], packModules, all.packState || {}, want);
     const data = { modules: r.modules, packState: r.state };
-    // quem já usava continua recebendo tudo o que é novo: não vira lista de trilhas escolhidas
-    if (mode !== 'all') data.packChoice = { tracks: [...new Set([...(mode === 'wait' ? [] : mode), ...want])], at: Date.now() };
+    data.packChoice = { tracks: [...new Set([...(mode === 'wait' ? [] : mode), ...want])], at: Date.now() };
     await chrome.storage.local.set(data);
     return { added: r.added };
   });
@@ -303,7 +302,7 @@ chrome.runtime.onMessage.addListener(onMessage);
 chrome.runtime.onConnect.addListener(YTK.serveLock);
 
 chrome.storage.onChanged.addListener((changes, area) => {
-  // Ligou "Carregar pacotes da pasta modulos/": sincroniza na hora.
+  // Ligou "Atualizar as trilhas prontas": sincroniza na hora.
   if (area === 'local' && changes.settings) {
     const a = changes.settings.oldValue || {};
     const b = changes.settings.newValue || {};

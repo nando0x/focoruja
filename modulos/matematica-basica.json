@@ -1,0 +1,115 @@
+{
+  "app": "focoruja",
+  "version": 1,
+  "modules": [
+    {
+      "id": "trilha-mat",
+      "title": "Matemática básica do começo",
+      "description": "Para quem quer rever a base, das operações até a primeira equação, antes de seguir adiante.",
+      "track": "Matemática básica",
+      "channelName": "Gis com Giz",
+      "channelUrl": "https://www.youtube.com/channel/UCCTHtVMXy9gQA8X_HOEJA2A",
+      "channelAvatar": "",
+      "lessons": [
+        {
+          "id": "trilha-mat-01",
+          "videoId": "snSRGsou8xw",
+          "title": "Propriedades da adição",
+          "section": "Operações",
+          "d": 655
+        },
+        {
+          "id": "trilha-mat-02",
+          "videoId": "fy3CBP0lu8M",
+          "title": "Subtração",
+          "section": "Operações",
+          "d": 1005
+        },
+        {
+          "id": "trilha-mat-03",
+          "videoId": "izaSmMXZRgk",
+          "title": "Multiplicação",
+          "section": "Operações",
+          "d": 846
+        },
+        {
+          "id": "trilha-mat-04",
+          "videoId": "61S-Rayhc7c",
+          "title": "Divisão",
+          "section": "Operações",
+          "d": 1361
+        },
+        {
+          "id": "trilha-mat-05",
+          "videoId": "FeEE5sJaUdM",
+          "title": "Operações com números inteiros e negativos",
+          "section": "Operações",
+          "d": 1253
+        },
+        {
+          "id": "trilha-mat-06",
+          "videoId": "PmlNQeBfp7I",
+          "title": "MMC: mínimo múltiplo comum",
+          "section": "Frações e decimais",
+          "d": 804
+        },
+        {
+          "id": "trilha-mat-07",
+          "videoId": "ZU-DAqtVkmI",
+          "title": "Adição e subtração de frações",
+          "section": "Frações e decimais",
+          "d": 1280
+        },
+        {
+          "id": "trilha-mat-08",
+          "videoId": "Jm2iSLnEeJE",
+          "title": "Multiplicação de frações",
+          "section": "Frações e decimais",
+          "d": 1150
+        },
+        {
+          "id": "trilha-mat-09",
+          "videoId": "WmCpmHsBvnU",
+          "title": "Divisão de frações",
+          "section": "Frações e decimais",
+          "d": 557
+        },
+        {
+          "id": "trilha-mat-10",
+          "videoId": "cgHJZsVNqOI",
+          "title": "Adição com números decimais",
+          "section": "Frações e decimais",
+          "d": 864
+        },
+        {
+          "id": "trilha-mat-11",
+          "videoId": "OjOyNmTt7Mw",
+          "title": "Como calcular porcentagem",
+          "section": "Proporção, potência e equação",
+          "d": 1029
+        },
+        {
+          "id": "trilha-mat-12",
+          "videoId": "mnle8NcUYkQ",
+          "title": "Regra de três simples",
+          "section": "Proporção, potência e equação",
+          "d": 808
+        },
+        {
+          "id": "trilha-mat-13",
+          "videoId": "EqSiqXyfaqA",
+          "title": "Potenciação com números naturais",
+          "section": "Proporção, potência e equação",
+          "d": 1827
+        },
+        {
+          "id": "trilha-mat-14",
+          "videoId": "bWJrg5DyuMY",
+          "title": "Equação do 1º grau",
+          "section": "Proporção, potência e equação",
+          "d": 1136
+        }
+      ]
+    }
+  ]
+}

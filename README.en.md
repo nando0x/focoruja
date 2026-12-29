@@ -29,7 +29,7 @@ YouTube has great lessons. It also has everything that makes you forget you came
 
 Focoruja replaces the home feed with your own modules, remembers where you stopped and keeps your notes at the right minute of the video. You stay on YouTube, with the same videos.
 
-It starts empty: you build modules from the videos and playlists you choose.
+You pick ready-made tracks (programming, web, math and statistics, with lessons in Portuguese) or build your own from the videos and playlists you choose. Nothing is added unless you ask.
 
 ## What it does
 

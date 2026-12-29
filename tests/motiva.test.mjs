@@ -258,13 +258,13 @@ test('boas-vindas só sem nenhum dado', () => {
   ]) assert.equal(YTK.needsWelcome(all), false, JSON.stringify(all));
 });
 
-test('packMode: quem já usa recebe tudo; quem escolheu, só as trilhas', () => {
-  assert.equal(YTK.packMode({ modules: [mod('a', 1)] }), 'all');
-  assert.equal(YTK.packMode({ packState: { a: 'h' } }), 'all');
+test('packMode: trilha nova só por escolha, também para quem já usava', () => {
+  assert.deepEqual(plain(YTK.packMode({ modules: [mod('a', 1)] })), []);
+  assert.deepEqual(plain(YTK.packMode({ packState: { a: 'h' } })), []);
   assert.equal(YTK.packMode({}), 'wait');
   assert.equal(YTK.packMode({ modules: [mod('a', 1)], packChoice: { pending: true } }), 'wait');
   // backup de quem já usava, restaurado numa instalação nova
-  assert.equal(YTK.packMode({ modules: [mod('a', 1)], packState: { a: 'h' }, packChoice: { pending: true } }), 'all');
+  assert.deepEqual(plain(YTK.packMode({ modules: [mod('a', 1)], packState: { a: 'h' }, packChoice: { pending: true } })), []);
   assert.deepEqual(plain(YTK.packMode({ packChoice: { tracks: ['X', 3] } })), ['X']);
 });
 

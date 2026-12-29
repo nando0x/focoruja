@@ -688,7 +688,7 @@ var YTKMOTIVA = (() => {
       }
     }
 
-    // Quantas trilhas há na pasta modulos/ (null: ainda não sei). A extensão vem sem nenhuma.
+    // Quantas trilhas há na pasta modulos/ (null: ainda não sei).
     let packCount = null;
     let counting = null;
     async function readTracks(ms) {
@@ -706,7 +706,7 @@ var YTKMOTIVA = (() => {
         await S.withLock('ytk-modules', async (guard) => {
           // já escolheu, ou restaurou um backup em outra aba: não muda o que vale lá
           const all = await chrome.storage.local.get(null);
-          if ((all.packChoice && Array.isArray(all.packChoice.tracks)) || S.packMode(all) === 'all') return;
+          if (S.packMode(all) !== 'wait') return;
           guard();
           await chrome.storage.local.set({ packChoice: { tracks: [], at: Date.now() } });
         });
@@ -773,7 +773,7 @@ var YTKMOTIVA = (() => {
           setKids(body, h('div', { class: 'ytk-packs-none' },
             owl('volta', 'ytk-packs-owl'),
             h('div', null,
-              h('p', null, 'O Focoruja vem sem trilhas prontas: quem escolhe o que estudar é você.'),
+              h('p', null, 'Não há trilhas prontas nesta instalação: monte o seu módulo.'),
               h('p', { class: 'ytk-muted' }, 'Crie um módulo com o link de uma playlist, de um canal ou de vídeos soltos.'),
               make)));
           if (overlay.isConnected) make.focus();
@@ -976,7 +976,7 @@ var YTKMOTIVA = (() => {
         pose: 'foco'
       };
 
-      // sem trilhas na pasta (como a extensão vem): o que é, a meta e o primeiro módulo
+      // sem trilhas na pasta: o que é, a meta e o primeiro módulo
       const own = [
         {
           title: 'Estude pelo YouTube sem se perder no YouTube.',

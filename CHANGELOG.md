@@ -2,6 +2,13 @@
 
 As mudanças que importam para quem usa. As versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## Próxima versão
+
+**Trilhas prontas**
+
+- Quatro trilhas para escolher: Programação do zero, Desenvolvimento web, Matemática básica e Estatística para dados, cada uma com 14 aulas do YouTube em ordem.
+- Trilha pronta agora é sempre escolha: quem já usava a extensão não recebe nenhuma sem pedir, em **Trilhas prontas**. Os módulos que já vieram de um pacote continuam como estavam.
+
 ## 2.1.0 (2026-12-29)
 
 **Organizar a biblioteca ficou rápido**

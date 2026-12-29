@@ -35,7 +35,7 @@ var YTK = (() => {
     resume: true,           // continua o vídeo de onde parou
     moduleSpeed: true,      // lembra a velocidade escolhida em cada módulo
     shortcuts: true,        // atalhos na página do vídeo: N anota, Alt+→ próxima aula, Alt+C conclui
-    autoPacks: true,        // pacotes da pasta modulos/ (se houver) entram e se atualizam sozinhos
+    autoPacks: true,        // módulos prontos já escolhidos se atualizam sozinhos
     devAutoReload: true,    // carregada sem compactação: recarrega quando os arquivos mudam
     backupReminder: true,   // avisa no painel quando o último backup tiver mais de 7 dias
     autoBackup: true,       // uma cópia por dia em Downloads/Focoruja, sem abrir janela
@@ -85,7 +85,7 @@ var YTK = (() => {
     { key: 'autoBackup', group: 'dados', label: 'Backup automático', hint: 'Uma cópia por dia de estudo em Downloads/Focoruja, sem abrir janela. Guarda uma para cada dia da semana.' },
     { key: 'backupReminder', group: 'dados', label: 'Lembrar de fazer backup', hint: 'Avisa no painel quando o último backup tiver mais de 7 dias.' },
     { key: 'quickAdd', group: 'dados', label: 'Adicionar aulas nas listas do YouTube', hint: 'Mostra “+ Estudos” nos vídeos e “Transformar em módulo” nas playlists.' },
-    { key: 'autoPacks', group: 'avancado', label: 'Carregar pacotes da pasta modulos/', hint: 'Para quem põe pacotes de módulos na pasta da extensão: eles entram e se atualizam sozinhos, e o que você excluir não volta. Sem pacotes, este ajuste não faz nada.' },
+    { key: 'autoPacks', group: 'avancado', label: 'Atualizar as trilhas prontas', hint: 'As trilhas que você escolheu recebem as mudanças e os módulos novos delas. Nenhuma outra trilha entra sozinha, e o que você excluir não volta.' },
     { key: 'devAutoReload', group: 'avancado', label: 'Recarregar a extensão sozinha', hint: 'Só para quem carregou a extensão sem compactação: aplica mudanças nos arquivos em cerca de 1 minuto.' }
   ];
 
@@ -749,11 +749,11 @@ var YTK = (() => {
       if (!pm || !pm.id || !pm.title || !Array.isArray(pm.lessons)) continue;
       const h = packModuleHash(pm);
       const prev = next[pm.id];
-      next[pm.id] = h;
       if (prev === h) continue;
       const exists = list.some((m) => m.id === pm.id);
       if (!exists && prev !== undefined) continue; // o usuário excluiu (ou não escolheu a trilha)
-      if (!exists && Array.isArray(tracks) && !tracks.includes(trackOf(pm))) continue;
+      if (!exists && Array.isArray(tracks) && !tracks.includes(trackOf(pm))) continue; // fica sem registro: não mexe nos dados
+      next[pm.id] = h;
       const r = mergeModules(list, [pm], now);
       list = r.modules;
       added += r.added;
@@ -773,8 +773,9 @@ var YTK = (() => {
     return !Object.keys(a).some((k) => k.startsWith('p:') || k.startsWith('n:'));
   }
 
-  // O que a sincronização automática pode trazer: 'all' (quem já usava), 'wait' (instalação nova, ainda
-  // sem escolha) ou a lista de trilhas escolhidas.
+  // O que a sincronização automática pode trazer de novo: 'wait' (instalação nova, ainda sem escolha) ou a
+  // lista de trilhas escolhidas. Quem já usava e nunca escolheu fica com a lista vazia: o que veio de pacote
+  // continua se atualizando, mas trilha nova só entra pedindo.
   function packMode(all) {
     const a = all || {};
     const c = a.packChoice;
@@ -782,7 +783,7 @@ var YTK = (() => {
     if (needsWelcome(a)) return 'wait';
     // criou um módulo próprio antes de escolher: continua esperando (nada entra sem você pedir)
     if (c && c.pending && !Object.keys(a.packState || {}).length) return 'wait';
-    return 'all';
+    return [];
   }
 
   // Trilhas dos pacotes, na ordem deles, com o que você já tem.
@@ -882,8 +883,8 @@ var YTK = (() => {
   const realNote = (x) => !!x && typeof x.text === 'string' && !!x.text.trim();
   const realProgress = (p) => !!p && !!(p.done || p.t > 0 || p.w > 0);
 
-  // Há algo seu que só existe aqui? Progresso, anotações, motivo ou qualquer módulo: a extensão vem sem
-  // pacotes, então nem os que vieram de um têm outra cópia garantida.
+  // Há algo seu que só existe aqui? Progresso, anotações, motivo ou qualquer módulo: um pacote pode sair da
+  // extensão, então nem os que vieram de um têm outra cópia garantida.
   function hasUserData(all) {
     const a = all || {};
     if (Object.entries(a).some(([k, v]) => (k.startsWith('p:') && realProgress(v)) || (k.startsWith('n:') && v && Array.isArray(v.items) && v.items.some(realNote)))) return true;

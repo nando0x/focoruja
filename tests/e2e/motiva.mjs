@@ -86,7 +86,7 @@ await runHarness(async ({ eval: ev, go, check, shot, mouse, key, send, viewport,
   check('sem trilhas: botão "Trilhas prontas" escondido', await ev(`[...document.querySelectorAll('.ytk-packs-btn')].every((b) => !b.checkVisibility())`), true);
   await ev(`document.querySelector('.ytk-packs-btn').click(); true`);
   await until(`!!document.querySelector('.ytk-packs-none')`);
-  check('trilhas prontas sem trilhas: explica e oferece criar', [/vem sem trilhas prontas/.test(await text('.ytk-packs-none')), await focused()], [true, 'Criar módulo']);
+  check('trilhas prontas sem trilhas: explica e oferece criar', [/Não há trilhas prontas/.test(await text('.ytk-packs-none')), await focused()], [true, 'Criar módulo']);
   check('trilhas prontas sem trilhas: legível', await lowContrast('.ytk-packs-none'), []);
   await enter();
   check('trilhas prontas sem trilhas: criar abre o editor', [await until(`!!document.querySelector('.ytk-editor[open]')`), await has('.ytk-packs')], [true, false]);
