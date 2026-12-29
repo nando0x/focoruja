@@ -706,7 +706,7 @@ var YTKMOTIVA = (() => {
         await S.withLock('ytk-modules', async (guard) => {
           // já escolheu, ou restaurou um backup em outra aba: não muda o que vale lá
           const all = await chrome.storage.local.get(null);
-          if ((all.packChoice && Array.isArray(all.packChoice.tracks)) || S.packMode(all) === 'all') return;
+          if (S.packMode(all) !== 'wait') return;
           guard();
           await chrome.storage.local.set({ packChoice: { tracks: [], at: Date.now() } });
         });
