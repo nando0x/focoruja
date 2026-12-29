@@ -2,7 +2,7 @@
 
 As mudanças que importam para quem usa. As versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
-## Próxima versão
+## 2.2.0 (2026-12-29)
 
 **Trilhas prontas**
 

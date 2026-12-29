@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Focoruja",
   "short_name": "Focoruja",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Estude pelo YouTube sem se perder no YouTube: trilhas, progresso, anotações no minuto e modo foco.",
   "permissions": [
     "storage",
