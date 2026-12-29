@@ -1,6 +1,6 @@
 {
   "name": "focoruja",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "Extensão de navegador para estudar pelo YouTube sem se perder no YouTube",
   "license": "GPL-3.0-or-later",
@@ -27,6 +27,7 @@
     "e2e:plano": "node tests/e2e/plano.mjs",
     "e2e:varios-canais": "node tests/e2e/varios-canais.mjs",
     "e2e:editor": "node tests/e2e/editor.mjs",
+    "e2e:biblioteca": "node tests/e2e/biblioteca.mjs",
     "e2e:painel": "node tests/e2e/painel.mjs",
     "e2e:backup": "node tests/e2e/backup-auto.mjs",
     "e2e:anotacoes": "node tests/e2e/anotacoes.mjs",

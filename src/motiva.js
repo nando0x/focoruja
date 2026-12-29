@@ -40,7 +40,7 @@ var YTKMOTIVA = (() => {
     el.setAttribute('role', role);
     el.addEventListener('keydown', (e) => {
       if (e.target !== el || e.isComposing || e.ctrlKey || e.altKey || e.metaKey) return;
-      if (e.key !== 'Enter' && !(role === 'button' && e.key === ' ')) return;
+      if (e.key !== 'Enter' && !(role !== 'link' && e.key === ' ')) return;
       e.preventDefault();
       e.stopPropagation();
       fn(e);

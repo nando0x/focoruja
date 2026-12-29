@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Focoruja",
   "short_name": "Focoruja",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Estude pelo YouTube sem se perder no YouTube: trilhas, progresso, anotações no minuto e modo foco.",
   "permissions": [
     "storage",
@@ -63,6 +63,7 @@
         "src/aba.js",
         "src/settings-ui.js",
         "src/notas.js",
+        "src/biblioteca.js",
         "src/content.js"
       ],
       "run_at": "document_idle"
