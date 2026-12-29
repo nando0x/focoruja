@@ -173,6 +173,7 @@ const YTKLIB = (() => {
 
     function begin(ids) {
       picked = new Set(ids);
+      document.documentElement.classList.add('ytk-picking'); // o aviso sobe para não cobrir a barra
       document.addEventListener('keydown', onKey);
     }
 
@@ -185,6 +186,7 @@ const YTKLIB = (() => {
 
     function stop() {
       picked = null;
+      document.documentElement.classList.remove('ytk-picking');
       document.removeEventListener('keydown', onKey);
     }
 

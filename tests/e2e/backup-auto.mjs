@@ -55,6 +55,8 @@ async function installOld(rig) {
   const from = copyOld(rig.ext);
   await rig.start();
   const id = await rig.load();
+  // a 1.21 aplicava os módulos prontos sozinha; a atual espera a pessoa escolher
+  if (!/^v\d/.test(from)) await rig.inPage(`chrome-extension://${id}/options.html`, `chrome.runtime.sendMessage({ type: 'ytk-packs' }).then((r) => chrome.runtime.sendMessage({ type: 'ytk-packs-add', tracks: r.tracks.map((t) => t.name) })).then(() => 1)`);
   await waitFor(async () => ((await storage(rig, id)).modules || []).length > 0, 30000, 'pacotes da versão antiga');
   await rig.inPage(`chrome-extension://${id}/options.html`, `chrome.storage.local.set(${JSON.stringify(SEED)}).then(() => 1)`);
   const before = await storage(rig, id);
@@ -132,9 +134,12 @@ await scenario('atualização com o navegador aberto (a extensão se recarrega s
   await waitFor(() => yt.eval(`!!document.querySelector('.ytk-tabs')`), 40000, 'painel no youtube.com');
   await yt.eval(`[...document.querySelectorAll('.ytk-tabs button')].find((b) => b.textContent.trim() === 'Ajustes').click(); true`);
   await waitFor(() => yt.eval(`!!document.querySelector('.ytk-backup-now')`), 10000, 'aba Ajustes');
+  // a página registra as conquistas (motiva) ao abrir: espera, para comparar o arquivo com os mesmos dados
+  await waitFor(async () => (await storage(rig, id)).motiva, 15000, 'conquistas registradas');
+  const first = manualFiles(rig);
   m = await manualBackup(rig, id, yt);
   check('backup manual na página do YouTube: o service worker confirma', [/^Backup baixado/.test(m.toast), m.counted, manualFiles(rig).length], [true, true, 2]);
-  check('o arquivo manual tem todos os dados', mine(JSON.parse(readFileSync(join(rig.dl, manualFiles(rig)[0]), 'utf8')).data) === mine(await storage(rig, id)), true);
+  check('o arquivo manual tem todos os dados', mine(JSON.parse(readFileSync(join(rig.dl, manualFiles(rig).find((f) => !first.includes(f))), 'utf8')).data) === mine(await storage(rig, id)), true);
   const pages = async () => (await rig.http('/json')).filter((t) => t.type === 'page' && /youtube\.com/.test(t.url));
   const pop = await rig.open(`chrome-extension://${id}/popup.html`);
   await waitFor(() => pop.eval(`!!document.querySelector('.pop-next')`), 10000, 'ícone');
@@ -169,6 +174,7 @@ await scenario('atualização com o navegador fechado', async (rig) => {
   await checkUpdated(rig, id, before);
   await waitFor(async () => rig.files().length, 20000, 'arquivo do backup automático');
   check('a cópia sai ao abrir o navegador', rig.files().length, 1);
+  const kept = rig.files();
 
   // navegador que pergunta onde salvar cada arquivo: o automático para e explica
   await rig.stop();
@@ -177,7 +183,9 @@ await scenario('atualização com o navegador fechado', async (rig) => {
   await sleep(2000);
   check('com "perguntar onde salvar": percebe e para', await rig.inPage(O, `chrome.runtime.sendMessage({ type: YTK.AUTO_BACKUP_MSG }).then((r) => r.result)`), 'ask');
   check('e explica nos ajustes', /automático está parado.*Perguntar onde salvar/s.test(await rig.inPage(O, `document.querySelector('.ytk-backup-row').innerText`)), true);
-  check('sem perder a cópia que já existia', rig.files().length, 1);
+  // o Chromium cria um arquivo temporário enquanto pergunta, e o apaga logo depois
+  await waitFor(() => rig.files().length < 2, 5000, 'arquivo temporário apagado');
+  check('sem perder a cópia que já existia', rig.files(), kept);
 
   // aqui o navegador cancela a janela "Salvar como" sozinho, como quem aperta Cancelar
   for (const [name, url] of [['opções', O], ['página do YouTube', 'https://www.youtube.com/']]) {

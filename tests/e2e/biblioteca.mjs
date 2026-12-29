@@ -175,6 +175,8 @@ await runHarness(async ({ eval: ev, go, check, shot, mouse, key, viewport, toast
   await mouse(card('a'));
   check('estreita: nada sai para o lado', await ev(`document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('.ytk-pickbar, .ytk-pickbar *')].every((e) => { const r = e.getBoundingClientRect(); return !r.width || (r.left >= 0 && r.right <= innerWidth); })`), true);
   check('estreita: a barra acompanha a rolagem', await ev(`(() => { const r = document.querySelector('.ytk-pickbar').getBoundingClientRect(); return r.bottom <= innerHeight; })()`), true);
+  await ev(`YTKUI.toast('Aviso'); true`);
+  check('estreita: o aviso não cobre a barra', await ev(`document.querySelector('.ytk-toast').getBoundingClientRect().bottom <= document.querySelector('.ytk-pickbar').getBoundingClientRect().top`), true);
   await photo('estreita', 400, 860);
   await viewport(null);
 });
