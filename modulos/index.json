@@ -2,6 +2,7 @@
   "packs": [
     "programacao-do-zero.json",
     "desenvolvimento-web.json",
+    "git-e-github.json",
     "matematica-basica.json",
     "estatistica-para-dados.json"
   ]

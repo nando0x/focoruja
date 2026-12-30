@@ -248,11 +248,13 @@ test('trilhas que vêm na extensão: aparecem para escolher e nada entra sem ped
   await novo.bg.setup();
   assert.equal(novo.local.modules, undefined);
   const list = plain(await novo.bg.packList());
-  assert.deepEqual(list.map((t) => t.name), ['Programação do zero', 'Desenvolvimento web', 'Matemática básica', 'Estatística para dados']);
+  assert.deepEqual(list.map((t) => t.name), ['Programação do zero', 'Desenvolvimento web', 'Git e GitHub', 'Matemática básica', 'Estatística para dados']);
   assert.ok(list.every((t) => t.lessons >= 8 && t.lessons <= 14 && t.missing === 1));
   await novo.bg.choosePacks(['Matemática básica']);
   await novo.bg.syncPacks();
   assert.deepEqual(plain(novo.local.modules.map((m) => m.track)), ['Matemática básica']);
+  await novo.bg.choosePacks(['Git e GitHub']);
+  assert.deepEqual(plain(novo.local.modules.map((m) => m.track)).sort(), ['Git e GitHub', 'Matemática básica']);
 
   const antigo = makeEnv({ packs: false });
   antigo.local.modules = [ownModule];
