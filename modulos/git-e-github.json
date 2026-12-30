@@ -1,0 +1,101 @@
+{
+  "app": "focoruja",
+  "version": 1,
+  "modules": [
+    {
+      "id": "trilha-git",
+      "title": "Git e GitHub na prática",
+      "description": "Para quem já escreve algum código e quer guardar o histórico dos projetos e publicá-los no GitHub, sem depender do terminal.",
+      "track": "Git e GitHub",
+      "channelName": "Curso em Vídeo",
+      "channelUrl": "https://www.youtube.com/channel/UCrWvhVmt0Qac3HgsjQK62FQ",
+      "channelAvatar": "",
+      "lessons": [
+        {
+          "id": "trilha-git-01",
+          "videoId": "xEKo29OWILE",
+          "title": "O que é Git e versionamento",
+          "section": "Começo",
+          "d": 1826
+        },
+        {
+          "id": "trilha-git-02",
+          "videoId": "hcZ0qtwvN1w",
+          "title": "O que é GitHub",
+          "section": "Começo",
+          "d": 2260
+        },
+        {
+          "id": "trilha-git-03",
+          "videoId": "CJtrNuTTs4Q",
+          "title": "A evolução do Git e do GitHub",
+          "section": "Começo",
+          "d": 2606
+        },
+        {
+          "id": "trilha-git-04",
+          "videoId": "gMh6lrXibWY",
+          "title": "Instalações e configurações",
+          "section": "Começo",
+          "d": 2016
+        },
+        {
+          "id": "trilha-git-05",
+          "videoId": "5BYm7UdCrX0",
+          "title": "Criando o primeiro repositório",
+          "section": "Repositórios",
+          "d": 2061
+        },
+        {
+          "id": "trilha-git-06",
+          "videoId": "OlArEishhQg",
+          "title": "Clonando um repositório",
+          "section": "Repositórios",
+          "d": 1655
+        },
+        {
+          "id": "trilha-git-07",
+          "videoId": "065NQCDSMb0",
+          "title": "Versionando projetos antigos",
+          "section": "Repositórios",
+          "d": 1636
+        },
+        {
+          "id": "trilha-git-08",
+          "videoId": "xAOBQtSVI_k",
+          "title": "Branches com exemplo",
+          "section": "Trabalhando no GitHub",
+          "d": 2976
+        },
+        {
+          "id": "trilha-git-09",
+          "videoId": "mUZOySyVcuQ",
+          "title": "Como usar Issues",
+          "section": "Trabalhando no GitHub",
+          "d": 2448
+        },
+        {
+          "id": "trilha-git-10",
+          "videoId": "LntSB-gl-ZI",
+          "title": "Linguagem Markdown",
+          "section": "Trabalhando no GitHub",
+          "d": 3091
+        },
+        {
+          "id": "trilha-git-11",
+          "videoId": "bsI6P_IM_hg",
+          "title": "Segurança da conta no GitHub",
+          "section": "Trabalhando no GitHub",
+          "d": 1944
+        },
+        {
+          "id": "trilha-git-12",
+          "videoId": "2Y0HXnYpn9E",
+          "title": "Hospedagem grátis no GitHub Pages",
+          "section": "Publicação",
+          "d": 2154
+        }
+      ]
+    }
+  ]
+}

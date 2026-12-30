@@ -2,6 +2,10 @@
 
 As mudanças que importam para quem usa. As versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## Próxima versão
+
+- Nova trilha pronta para escolher: Git e GitHub, com 12 aulas do Curso em Vídeo. Ela não entra sozinha: escolha em **Trilhas prontas**.
+
 ## 2.2.0 (2026-12-29)
 
 **Trilhas prontas**
